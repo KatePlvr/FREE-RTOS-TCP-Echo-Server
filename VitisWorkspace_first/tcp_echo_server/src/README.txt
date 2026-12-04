@@ -1,0 +1,1 @@
+Eclypse Z7 FreeRTOS + lwIP TCP Echo Server. See ../../echo_tools/README.txt for setup, source descriptions, client commands and restart instructions. See ../../echo_tools/VALIDATION.txt for physical-board test results.

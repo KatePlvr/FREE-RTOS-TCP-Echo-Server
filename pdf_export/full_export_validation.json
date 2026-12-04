@@ -1,0 +1,16 @@
+{
+  "messages": 97,
+  "user_messages": 38,
+  "assistant_messages": 59,
+  "first_message": "Πως θα ανοιξω ενα pltform project  που εχω ηδη δημιουργησει στο vitis",
+  "last_message": "θελω όλη ολη την παραπάνω συνομιλια. απο την αρχη μεχρι το τελος",
+  "pages": 69,
+  "citation_questions": 17,
+  "code_blocks": 119,
+  "images": 7,
+  "embedded_text_attachments": 1,
+  "checked_text_segments": 1681,
+  "missing_text_segments": [],
+  "missing_code_blocks": [],
+  "replacement_glyphs": 0
+}

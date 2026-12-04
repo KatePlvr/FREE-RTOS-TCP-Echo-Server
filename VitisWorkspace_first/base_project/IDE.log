@@ -1,0 +1,18 @@
+14:05:32 DEBUG : Logs will be stored at 'C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/IDE.log'.
+14:06:15 INFO  : Launching XSCT server: xsct.bat -n  -interactive C:\Users\plevri\VitisWorkspace\VitisWorkspace_first\base_project\temp_xsdb_launch_script.tcl
+14:06:15 INFO  : Registering command handlers for Vitis TCF services
+14:06:17 INFO  : Platform repository initialization has completed.
+14:06:17 INFO  : XSCT server has started successfully.
+14:06:17 INFO  : Successfully done setting XSCT server connection channel  
+14:06:17 INFO  : plnx-install-location is set to ''
+14:06:17 INFO  : Successfully done query RDI_DATADIR 
+14:06:17 INFO  : Successfully done setting workspace for the tool. 
+14:08:19 DEBUG : Logs will be stored at 'C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/IDE.log'.
+14:08:25 INFO  : Launching XSCT server: xsct.bat -n  -interactive C:\Users\plevri\VitisWorkspace\VitisWorkspace_first\base_project\temp_xsdb_launch_script.tcl
+14:08:25 INFO  : Registering command handlers for Vitis TCF services
+14:08:26 INFO  : Platform repository initialization has completed.
+14:08:27 INFO  : XSCT server has started successfully.
+14:08:27 INFO  : plnx-install-location is set to ''
+14:08:27 INFO  : Successfully done setting XSCT server connection channel  
+14:08:27 INFO  : Successfully done setting workspace for the tool. 
+14:08:27 INFO  : Successfully done query RDI_DATADIR 

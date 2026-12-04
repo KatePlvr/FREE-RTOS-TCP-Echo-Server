@@ -1,0 +1,25 @@
+Validation on 2026-12-02 — physical Digilent Eclypse Z7, serial 210393AD763CA
+
+Toolchain: AMD/Xilinx Vitis Classic 2023.1, ARM Cortex-A9, FreeRTOS + lwIP213.
+Board IPv4: 10.10.10.110/24; PC: 10.10.10.101/24; TCP port: 7.
+
+PASS: ARM ELF compiled and linked, including project-local eclypse_phy.o.
+      Verified by make exit status 0 and PHY_BUILD_PASSED in build_phy.log.
+PASS: Board programmed over JTAG with the existing bitstream and new ELF.
+PASS: UART reports completed autonegotiation, 100 Mbps, and TCP READY.
+PASS: 72 TCP echo exchanges using fresh connections (echo_client.py --test).
+      Includes empty stream, 1 byte, short text, literal 'quit', binary NUL/FF,
+      and 65,792-byte payloads repeated across 12 rounds. No mismatches.
+PASS: Four concurrent Python workers; each opened two connections and echoed
+      262,144 bytes per connection. Eight further exchanges, 2 MiB total.
+PASS: Two ICMP ping replies, 0% loss; ARP MAC 02-00-00-00-00-6e.
+PASS: Vitis GUI rebuilt both the application and system project successfully.
+PASS: run_board.cmd restarted the board; a fresh 26-byte echo passed afterward.
+PASS: Four host-side client tests: fragmented binary/large responses,
+      more than eight reconnects, corruption detection and early-close detection.
+
+Evidence: board_test.log, uart.log, build_phy.log, compile.log.
+Note: compile.log includes earlier diagnostic compile errors. The successful
+      final compilation is recorded by build_phy.log and its make exit check.
+Only RAM/FPGA configuration was loaded. No boot image was written to flash/SD.
+Not tested: cable unplug/replug, persistent boot, RF path, BER or throughput.

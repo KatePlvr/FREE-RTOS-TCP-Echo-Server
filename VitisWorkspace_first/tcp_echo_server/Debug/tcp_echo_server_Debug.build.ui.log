@@ -1,0 +1,35 @@
+2026-12-02T15:04:19.70274600255-15:04:19 **** Build of configuration Debug for project tcp_echo_server ****
+000-make all 
+000-make --no-print-directory pre-build
+000-a9-linaro-pre-build-step
+000-' '
+000-make --no-print-directory main-build
+000-'Building file: ../src/echo.c'
+000-'Invoking: ARM v7 gcc compiler'
+000-arm-none-eabi-gcc -Wall -O0 -g3 -IC:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/export/base_project/sw/base_project/freertos_domain/bspinclude/include/lwip -c -fmessage-length=0 -MT"src/echo.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/export/base_project/sw/base_project/freertos_domain/bspinclude/include -MMD -MP -MF"src/echo.d" -MT"src/echo.o" -o "src/echo.o" "../src/echo.c"
+000-'Finished building: ../src/echo.c'
+000-' '
+000-'Building file: ../src/eclypse_phy.c'
+000-'Invoking: ARM v7 gcc compiler'
+000-arm-none-eabi-gcc -Wall -O0 -g3 -IC:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/export/base_project/sw/base_project/freertos_domain/bspinclude/include/lwip -c -fmessage-length=0 -MT"src/eclypse_phy.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/export/base_project/sw/base_project/freertos_domain/bspinclude/include -MMD -MP -MF"src/eclypse_phy.d" -MT"src/eclypse_phy.o" -o "src/eclypse_phy.o" "../src/eclypse_phy.c"
+000-'Finished building: ../src/eclypse_phy.c'
+000-' '
+000-'Building file: ../src/main.c'
+000-'Invoking: ARM v7 gcc compiler'
+000-arm-none-eabi-gcc -Wall -O0 -g3 -IC:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/export/base_project/sw/base_project/freertos_domain/bspinclude/include/lwip -c -fmessage-length=0 -MT"src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IC:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/export/base_project/sw/base_project/freertos_domain/bspinclude/include -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+000-'Finished building: ../src/main.c'
+000-' '
+000-'Building target: tcp_echo_server.elf'
+000-'Invoking: ARM v7 gcc linker'
+000-arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LC:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/export/base_project/sw/base_project/freertos_domain/bsplib/lib -o "tcp_echo_server.elf"  ./src/echo.o ./src/eclypse_phy.o ./src/iic_phyreset.o ./src/main.o   -Wl,--start-group,-lxil,-lfreertos,-lgcc,-lc,--end-group -Wl,--start-group,-lxil,-llwip4,-lgcc,-lc,--end-group
+000-'Finished building target: tcp_echo_server.elf'
+000-' '
+000-'Invoking: ARM v7 Print Size'
+000-arm-none-eabi-size tcp_echo_server.elf  |tee "tcp_echo_server.elf.size"
+000-   text	   data	    bss	    dec	    hex	filename
+000- 182629	   3416	3266624	3452669	 34aefd	tcp_echo_server.elf
+000-'Finished building: tcp_echo_server.elf.size'
+000-' '
+00255-
+15:04:21 Build Finished (took 1s.648ms)
+

@@ -1,0 +1,1042 @@
+[
+  {
+    "kind": "question",
+    "text": "Πως θα ανοιξω ενα pltform project  που εχω ηδη δημιουργησει στο vitis"
+  },
+  {
+    "kind": "timestamp",
+    "text": "12/2 1:49 PM"
+  },
+  {
+    "kind": "paragraph",
+    "text": "7. Στείλε το πρώτο μικρό μήνυμα"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εκτέλεσε:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Hello\""
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό σημαίνει:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Σύνδεση στο board με IP 10.10.10.110."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Χρήση της προεπιλεγμένης θύρας TCP 7."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αποστολή του μηνύματος Hello."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Παραλαβή και σύγκριση της απάντησης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το αναμενόμενο αποτέλεσμα έχει τη μορφή:"
+  },
+  {
+    "kind": "code",
+    "text": "PASS connection 1: 5 bytes, ... s\nAll sent bytes were echoed correctly."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο πραγματικός χρόνος θα διαφέρει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τι αποδεικνύει το PASS: ο client έστειλε τα πέντε bytes του Hello, έλαβε πίσω πέντε ίδια bytes και ολοκλήρωσε σωστά τη σύνδεση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο client δεν τυπώνει το ίδιο το Hello ως απάντηση στην οθόνη. Τυπώνει το αποτέλεσμα της σύγκρισης. Επομένως το PASS είναι το ζητούμενο."
+  },
+  {
+    "kind": "question",
+    "text": "τι σημαινει ο πραγματικός χρόνος θα διαφέρει? τι ειναι ο πραγαμτικός χρόνος και τι αυτός ο χρονος που βλεπουμε?"
+  },
+  {
+    "kind": "timestamp",
+    "text": "12:35 PM"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Με τη φράση «ο πραγματικός χρόνος θα διαφέρει» εννοούσα ότι στη δική σου εκτέλεση θα εμφανιστεί ο χρόνος που μέτρησε ο client, όχι κάποια προκαθορισμένη τιμή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το ... s στο παράδειγμα ήταν απλώς θέση για αυτόν τον αριθμό."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για παράδειγμα, μπορεί να δεις:"
+  },
+  {
+    "kind": "code",
+    "text": "PASS connection 1: 5 bytes, 0.003 s\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό σημαίνει:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στάλθηκαν και επιστράφηκαν σωστά 5 bytes."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η διαδικασία που χρονομέτρησε ο client διήρκεσε περίπου 0,003 δευτερόλεπτα, δηλαδή 3 milliseconds."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τι ακριβώς χρονομετρά ο δικός μας client;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η μέτρηση ξεκινά αφού έχει ήδη δημιουργηθεί η TCP σύνδεση. Περιλαμβάνει:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Την αποστολή των δεδομένων από τον υπολογιστή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τη μεταφορά τους στο board."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τη λήψη και επιστροφή τους από τον server."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Την παραλαβή και σύγκριση στον υπολογιστή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Την ολοκλήρωση της σύνδεσης, αφού ο client δηλώσει ότι δεν θα στείλει άλλα δεδομένα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν περιλαμβάνει τον χρόνο εκκίνησης του board ή δημιουργίας της αρχικής TCP σύνδεσης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επομένως, δεν είναι μόνο ο χρόνος εκτέλεσης του κώδικα στο board, ούτε καθαρή μέτρηση της καθυστέρησης του καλωδίου. Είναι ο συνολικός χρόνος αυτού του ελέγχου από την πλευρά του client."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η τιμή μπορεί να αλλάζει από δοκιμή σε δοκιμή λόγω του δικτύου, της εκτέλεσης των εργασιών στο board και του προγραμματισμού των διεργασιών στα Windows."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επίσης, η λέξη «πραγματικός» εδώ δεν σχετίζεται με το “real-time” του FreeRTOS. Εννοούσα απλώς «ο χρόνος που θα μετρηθεί όταν το εκτελέσεις»."
+  },
+  {
+    "kind": "timestamp",
+    "text": "12:35 PM"
+  },
+  {
+    "kind": "paragraph",
+    "text": "7. Στείλε το πρώτο μικρό μήνυμα"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εκτέλεσε:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Hello\""
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό σημαίνει:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Σύνδεση στο board με IP 10.10.10.110."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Χρήση της προεπιλεγμένης θύρας TCP 7."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αποστολή του μηνύματος Hello."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Παραλαβή και σύγκριση της απάντησης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το αναμενόμενο αποτέλεσμα έχει τη μορφή:"
+  },
+  {
+    "kind": "code",
+    "text": "PASS connection 1: 5 bytes, ... s\nAll sent bytes were echoed correctly."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο πραγματικός χρόνος θα διαφέρει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τι αποδεικνύει το PASS: ο client έστειλε τα πέντε bytes του Hello, έλαβε πίσω πέντε ίδια bytes και ολοκλήρωσε σωστά τη σύνδεση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο client δεν τυπώνει το ίδιο το Hello ως απάντηση στην οθόνη. Τυπώνει το αποτέλεσμα της σύγκρισης. Επομένως το PASS είναι το ζητούμενο."
+  },
+  {
+    "kind": "question",
+    "text": "και τι παει να πει το hello στέλενται σαν bytes? και γιατι bytes? και πως το κείμενο μετατρεπεται σε bytes? Αμα στέλναμε αριθμούς? και τους αριθμούς θα τους στελναμε σε τι μορφή binary, hex decimal?"
+  },
+  {
+    "kind": "timestamp",
+    "text": "12:38 PM"
+  },
+  {
+    "kind": "timestamp",
+    "text": "12:38 PM"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μπορείς επίσης να ελέγξεις τη λέξη που στο αρχικό demo είχε ειδική σημασία:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"quit\""
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στη δική μας υλοποίηση πρέπει να επιστραφεί κανονικά και να εμφανιστεί PASS."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γιατί: ο server μας πρέπει να επιστρέφει το περιεχόμενο που λαμβάνει, χωρίς να αντιμετωπίζει αυτή τη λέξη ως εντολή."
+  },
+  {
+    "kind": "question",
+    "text": "Δεν το καταλαβαινω Γιατί: ο server μας πρέπει να επιστρέφει το περιεχόμενο που λαμβάνει, χωρίς να αντιμετωπίζει αυτή τη λέξη ως εντολή. Επίσης ο client είναι το pc? με την εντολή .\\echo_client ο υπολογιστής καλει το board και του στέλνει ? Και πως καταλαβαίνω ότι το board εστειλε πισω το ίδιο?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "7. Στείλε το πρώτο μικρό μήνυμα"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εκτέλεσε:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Hello\""
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό σημαίνει:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Σύνδεση στο board με IP 10.10.10.110."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Χρήση της προεπιλεγμένης θύρας TCP 7."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αποστολή του μηνύματος Hello."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Παραλαβή και σύγκριση της απάντησης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το αναμενόμενο αποτέλεσμα έχει τη μορφή:"
+  },
+  {
+    "kind": "code",
+    "text": "PASS connection 1: 5 bytes, ... s\nAll sent bytes were echoed correctly."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο πραγματικός χρόνος θα διαφέρει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τι αποδεικνύει το PASS: ο client έστειλε τα πέντε bytes του Hello, έλαβε πίσω πέντε ίδια bytes και ολοκλήρωσε σωστά τη σύνδεση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο client δεν τυπώνει το ίδιο το Hello ως απάντηση στην οθόνη. Τυπώνει το αποτέλεσμα της σύγκρισης. Επομένως το PASS είναι το ζητούμενο."
+  },
+  {
+    "kind": "question",
+    "text": "τι σημαινει ο πραγματικός χρόνος θα διαφέρει? τι ειναι ο πραγαμτικός χρόνος και τι αυτός ο χρονος που βλεπουμε?"
+  },
+  {
+    "kind": "timestamp",
+    "text": "12:44 PM"
+  },
+  {
+    "kind": "paragraph",
+    "text": "7. Στείλε το πρώτο μικρό μήνυμα"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εκτέλεσε:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Hello\""
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό σημαίνει:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Σύνδεση στο board με IP 10.10.10.110."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Χρήση της προεπιλεγμένης θύρας TCP 7."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αποστολή του μηνύματος Hello."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Παραλαβή και σύγκριση της απάντησης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το αναμενόμενο αποτέλεσμα έχει τη μορφή:"
+  },
+  {
+    "kind": "code",
+    "text": "PASS connection 1: 5 bytes, ... s\nAll sent bytes were echoed correctly."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο πραγματικός χρόνος θα διαφέρει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τι αποδεικνύει το PASS: ο client έστειλε τα πέντε bytes του Hello, έλαβε πίσω πέντε ίδια bytes και ολοκλήρωσε σωστά τη σύνδεση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο client δεν τυπώνει το ίδιο το Hello ως απάντηση στην οθόνη. Τυπώνει το αποτέλεσμα της σύγκρισης. Επομένως το PASS είναι το ζητούμενο."
+  },
+  {
+    "kind": "paragraph",
+    "text": "8. Δοκίμασε δικό σου μήνυμα"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για παράδειγμα:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Testing my TCP echo server\""
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μπορείς επίσης να ελέγξεις τη λέξη που στο αρχικό demo είχε ειδική σημασία:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"quit\""
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στη δική μας υλοποίηση πρέπει να επιστραφεί κανονικά και να εμφανιστεί PASS."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γιατί: ο server μας πρέπει να επιστρέφει το περιεχόμενο που λαμβάνει, χωρίς να αντιμετωπίζει αυτή τη λέξη ως εντολή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "9. Έλεγξε τις επανασυνδέσεις"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εκτέλεσε:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Hello\" --repeat 12"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γιατί: αυτό ανοίγει και κλείνει νέα TCP σύνδεση σε κάθε επανάληψη. Ελέγχει ότι ο server συνεχίζει να δέχεται clients μετά τις προηγούμενες αποσυνδέσεις."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Περιμένεις δώδεκα επιτυχημένα αποτελέσματα και στο τέλος:"
+  },
+  {
+    "kind": "code",
+    "text": "All sent bytes were echoed correctly."
+  },
+  {
+    "kind": "paragraph",
+    "text": "10. Εκτέλεσε τον εκτενέστερο έλεγχο"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γράψε:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --test"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό εκτελεί έξι περιπτώσεις επί δώδεκα επαναλήψεις:"
+  },
+  {
+    "kind": "cell",
+    "text": "Περίπτωση"
+  },
+  {
+    "kind": "cell",
+    "text": "Τι ελέγχει"
+  },
+  {
+    "kind": "cell",
+    "text": "Κενή ροή"
+  },
+  {
+    "kind": "cell",
+    "text": "Σύνδεση και καθαρό κλείσιμο χωρίς payload."
+  },
+  {
+    "kind": "cell",
+    "text": "Ένα byte"
+  },
+  {
+    "kind": "cell",
+    "text": "Πολύ μικρή μεταφορά."
+  },
+  {
+    "kind": "cell",
+    "text": "Σύντομο κείμενο"
+  },
+  {
+    "kind": "cell",
+    "text": "Απλή ανταλλαγή δεδομένων."
+  },
+  {
+    "kind": "cell",
+    "text": "quit"
+  },
+  {
+    "kind": "cell",
+    "text": "Ότι επιστρέφεται ως κανονικό περιεχόμενο."
+  },
+  {
+    "kind": "cell",
+    "text": "Δυαδικά bytes"
+  },
+  {
+    "kind": "cell",
+    "text": "Ότι υποστηρίζονται και μη κειμενικά δεδομένα."
+  },
+  {
+    "kind": "cell",
+    "text": "65.792 bytes"
+  },
+  {
+    "kind": "cell",
+    "text": "Μεταφορά μεγαλύτερη από τα buffers της εφαρμογής."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Περιμένεις 72 αποτελέσματα PASS και το τελικό μήνυμα επιτυχίας."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Οι αριθμοί connection 1, connection 2 κ.λπ. που εμφανίζονται εδώ αντιστοιχούν στις επαναλήψεις του εργαλείου· μέσα σε κάθε επανάληψη ανοίγονται ξεχωριστές συνδέσεις για τις έξι περιπτώσεις."
+  },
+  {
+    "kind": "question",
+    "text": "όλες αυτες οι εντολές το τι θα κάνουν έχψεις γράψει κάποιο πρόγραμμα μέσα στον κώδικα που περιλαμβάνει αυτες τις λειτουργίες?"
+  },
+  {
+    "kind": "timestamp",
+    "text": "2:03 PM"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ναι. Έγραψα ένα πρόγραμμα client στον υπολογιστή σου, το οποίο αναγνωρίζει αυτές τις επιλογές και εκτελεί τις αντίστοιχες λειτουργίες. Δεν είναι έτοιμες εντολές των Windows ή του Vitis."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Υπάρχουν δύο σχετικά αρχεία:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "echo_client.cmd: ξεκινά την Python και της περνά τις επιλογές που έγραψες."
+  },
+  {
+    "kind": "paragraph",
+    "text": "echo_client.py: είναι το πραγματικό πρόγραμμα που συνδέεται στο board, στέλνει, λαμβάνει και συγκρίνει δεδομένα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για παράδειγμα:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Hello\" --repeat 12\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το πρόγραμμα διαβάζει τα παρακάτω:"
+  },
+  {
+    "kind": "cell",
+    "text": "Αυτό που γράφεις"
+  },
+  {
+    "kind": "cell",
+    "text": "Τι ζητάς από το πρόγραμμα"
+  },
+  {
+    "kind": "cell",
+    "text": "10.10.10.110"
+  },
+  {
+    "kind": "cell",
+    "text": "Να συνδεθεί σε αυτή την IP."
+  },
+  {
+    "kind": "cell",
+    "text": "--message \"Hello\""
+  },
+  {
+    "kind": "cell",
+    "text": "Να χρησιμοποιήσει το Hello ως δεδομένα αποστολής."
+  },
+  {
+    "kind": "cell",
+    "text": "--repeat 12"
+  },
+  {
+    "kind": "cell",
+    "text": "Να επαναλάβει τη δοκιμή 12 φορές, με νέα σύνδεση κάθε φορά."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πώς ορίζονται αυτές οι επιλογές στον κώδικα;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στην Python χρησιμοποιείται η βιβλιοθήκη argparse. Για παράδειγμα, υπάρχουν γραμμές όπως:"
+  },
+  {
+    "kind": "code",
+    "text": "parser.add_argument(\"host\", help=\"Board IPv4 address\")\nparser.add_argument(\"--repeat\", type=int, default=1)\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτές ορίζουν πώς διαβάζει το πρόγραμμα όσα πληκτρολογείς. Μετά ο υπόλοιπος κώδικας χρησιμοποιεί τις τιμές τους για να κάνει τη δουλειά."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το --test επίσης το ορίσαμε εμείς: επιλέγει τις έξι προκαθορισμένες περιπτώσεις και τις δώδεκα επαναλήψεις. Το PASS είναι μήνυμα που τυπώνει ο κώδικάς μας μετά την επιτυχημένη σύγκριση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το board δεν λαμβάνει την εντολή --message ή --repeat. Αυτές τις διαβάζει ο client στον PC. Το board λαμβάνει τα ίδια τα δεδομένα — για παράδειγμα τα bytes του Hello — και ο δικός του server τα επιστρέφει."
+  },
+  {
+    "kind": "timestamp",
+    "text": "2:04 PM"
+  },
+  {
+    "kind": "question",
+    "text": "θα μπορτούσα να τρέξω τον tcp echo server απο το vitis κατεθειαν και όχιι από το cmd? Επίσηε αυτές τις εντολές για να τιςς τρέξω από το cmd εγώ πως θα μπορόυσα να τις ξερω? τι εντολες ιεναι ?"
+  },
+  {
+    "kind": "timestamp",
+    "text": "2:09 PM"
+  },
+  {
+    "kind": "timestamp",
+    "text": "2:09 PM"
+  },
+  {
+    "kind": "question",
+    "text": "Πρώτον τι είνιαι ο tcp client γιατί τον χρειάζομαι και γιατί. Πως δουλευει εδω και πως τον φτιαξαμε"
+  },
+  {
+    "kind": "timestamp",
+    "text": "2:19 PM"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο TCP client είναι ένα πρόγραμμα που ξεκινά μια σύνδεση TCP με έναν server, για να στείλει και να λάβει δεδομένα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στη δική μας περίπτωση υπάρχουν δύο προγράμματα, σε δύο διαφορετικές συσκευές:"
+  },
+  {
+    "kind": "cell",
+    "text": "Πού εκτελείται"
+  },
+  {
+    "kind": "cell",
+    "text": "Πρόγραμμα"
+  },
+  {
+    "kind": "cell",
+    "text": "Ρόλος"
+  },
+  {
+    "kind": "cell",
+    "text": "Στον υπολογιστή σου"
+  },
+  {
+    "kind": "cell",
+    "text": "TCP client, γραμμένος σε Python"
+  },
+  {
+    "kind": "cell",
+    "text": "Ξεκινά τη σύνδεση, στέλνει δεδομένα και ελέγχει την απάντηση."
+  },
+  {
+    "kind": "cell",
+    "text": "Στο board"
+  },
+  {
+    "kind": "cell",
+    "text": "TCP Echo Server, γραμμένος σε C με FreeRTOS/lwIP"
+  },
+  {
+    "kind": "cell",
+    "text": "Περιμένει συνδέσεις και επιστρέφει τα δεδομένα που λαμβάνει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "1. Γιατί χρειάζεσαι τον client;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο server, όταν ξεκινήσει, περιμένει κάποιον να συνδεθεί."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το μήνυμα:"
+  },
+  {
+    "kind": "code",
+    "text": "READY: TCP echo server listening on 10.10.10.110:7\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "σημαίνει ουσιαστικά:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "«Είμαι διαθέσιμος σε αυτή την IP και σε αυτή τη θύρα και περιμένω σύνδεση»."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για να τον δοκιμάσουμε, χρειαζόμαστε ένα άλλο πρόγραμμα που θα ζητήσει τη σύνδεση και θα στείλει δεδομένα. Αυτός είναι ο client."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η θύρα 7 είναι αριθμός θύρας λογισμικού TCP, όχι φυσική υποδοχή του board."
+  },
+  {
+    "kind": "paragraph",
+    "text": "2. Πώς λειτουργεί εδώ, με το Hello;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Όταν εκτελείς:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Hello\"\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "γίνονται τα εξής:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ξεκινά ο Python client στον υπολογιστή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ζητά σύνδεση TCP με το board στη διεύθυνση 10.10.10.110:7."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μετατρέπει το Hello σε bytes."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στέλνει αυτά τα bytes μέσω Ethernet."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο server στο board τα λαμβάνει και τα επιστρέφει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο client διαβάζει την απάντηση και τη συγκρίνει με τα αρχικά δεδομένα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν είναι ίδια και η δοκιμή ολοκληρωθεί σωστά, εμφανίζει PASS και κλείνει τη σύνδεση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επομένως ο client μας κάνει δύο δουλειές: επικοινωνεί με τον server και ελέγχει ότι ο server απάντησε σωστά."
+  },
+  {
+    "kind": "paragraph",
+    "text": "3. Πώς τον φτιάξαμε;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έγραψα το echo_client.py σε Python, χρησιμοποιώντας έτοιμες βιβλιοθήκες της Python."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν γράψαμε από την αρχή το ίδιο το πρωτόκολλο TCP. Στον υπολογιστή, η υλοποίησή του παρέχεται από το λειτουργικό σύστημα. Η Python μάς δίνει πρόσβαση σε αυτή μέσω της βιβλιοθήκης socket."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο δικός μας κώδικας προσθέτει τη συμπεριφορά που θέλουμε:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "argparse: διαβάζει την IP και επιλογές όπως --message, --repeat και --test."
+  },
+  {
+    "kind": "paragraph",
+    "text": "socket: δημιουργεί τη σύνδεση και επιτρέπει αποστολή/λήψη bytes."
+  },
+  {
+    "kind": "paragraph",
+    "text": "receive_exact(): συγκεντρώνει τις λήψεις μέχρι να επιστραφούν όλα τα αναμενόμενα bytes."
+  },
+  {
+    "kind": "paragraph",
+    "text": "check_echo(): εκτελεί την ανταλλαγή και συγκρίνει την απάντηση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μηνύματα αποτελέσματος: εμφανίζουν PASS ή την αιτία αποτυχίας."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η receive_exact() χρειάζεται επειδή το TCP είναι ροή bytes: δεν εγγυάται ότι ένα recv() θα μας δώσει ολόκληρο το μήνυμα με μία φορά."
+  },
+  {
+    "kind": "paragraph",
+    "text": "4. Τότε τι είναι το echo_client.cmd;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το echo_client.cmd είναι ένα μικρό βοηθητικό αρχείο εκκίνησης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Λέει στα Windows:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "«Χρησιμοποίησε την Python που υπάρχει στην εγκατάσταση του Vitis, άνοιξε το πρόγραμμα echo_client.py και δώσε του τις επιλογές που πληκτρολόγησε η χρήστρια»."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Άρα:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το .cmd ξεκινά το πρόγραμμα. Το .py περιέχει τη λειτουργία του client."
+  },
+  {
+    "kind": "paragraph",
+    "text": "5. Χρειάζεται πάντα ο συγκεκριμένος δικός μας client;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Χρειάζεται κάποιο πρόγραμμα TCP client, αλλά δεν είναι υποχρεωτικό να είναι αυτό που γράψαμε."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γράψαμε δικό μας για να επιλέγουμε εύκολα δεδομένα, να κάνουμε επαναλήψεις και —κυρίως— να ελέγχουμε αυτόματα ότι επέστρεψαν ακριβώς τα ίδια bytes."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το Serial Terminal του Vitis εξυπηρετεί άλλη σύνδεση: εμφανίζει τα μηνύματα UART του board. Η δοκιμή TCP γίνεται μέσω του client και του Ethernet."
+  },
+  {
+    "kind": "timestamp",
+    "text": "2:19 PM"
+  },
+  {
+    "kind": "paragraph",
+    "text": "1. Πώς γίνεται η εκκίνηση από το Vitis;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο Vitis Classic 2023.1 η βασική διαδρομή είναι:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επιλέγεις το Application Project tcp_echo_server."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Κάνεις δεξί κλικ → Run As."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επιλέγεις Launch on Hardware (Single Application Debug)."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτή είναι η προβλεπόμενη λειτουργία εκκίνησης εφαρμογής στο hardware. Οδηγίες AMD"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πρέπει όμως η Launch Configuration, δηλαδή η αποθηκευμένη ρύθμιση εκκίνησης, να δείχνει σωστά:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο συγκεκριμένο board μέσω JTAG."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στον επεξεργαστή ps7_cortexa9_0."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο εκτελέσιμο της εφαρμογής."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο κατάλληλο bitstream και στην αρχικοποίηση του PS."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το Vitis έχει τις αντίστοιχες επιλογές στο Target Setup. Περιγραφή των ρυθμίσεων"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μέχρι τώρα δοκιμάσαμε τη φόρτωση με το script μας. Δεν έχουμε ακόμη ελέγξει μαζί μια αντίστοιχη GUI Launch Configuration. Επομένως δεν θέλω να σου πω ότι αρκεί οποιοδήποτε πράσινο κουμπί Run χωρίς να ελέγξουμε τι εκκινεί."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν χρησιμοποιήσεις Debug As και σταματήσει στη main(), θα χρειάζεται Resume για να συνεχίσει μέχρι την εκκίνηση του server."
+  },
+  {
+    "kind": "question",
+    "text": "to project ετσι όπως το έχεις κανει μπορεί να τρεξει από το vitis? και ποιες ειναι οι ρυθμίσεις μπο μπορώ ν κάνω στο vitis για να τρέχει?"
+  },
+  {
+    "kind": "timestamp",
+    "text": "2:23 PM"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Θα ελέγξω μόνο τα υπάρχοντα αρχεία και τις ρυθμίσεις εκκίνησης, χωρίς να αλλάξω ή να εκτελέσω κάτι, ώστε να σου δώσω τις σωστές τιμές για το δικό σου project."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ναι. Το project όπως είναι μπορεί να εκτελεστεί από το Vitis, χωρίς αλλαγή στον κώδικα C. Χρειάζεται να δημιουργήσεις μια Launch Configuration που να κάνει την προετοιμασία και τη φόρτωση που κάνει τώρα το script μας."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έλεγξα μόνο τα αρχεία: το ELF, το bitstream και το αρχείο αρχικοποίησης υπάρχουν. Δεν άλλαξα ούτε εκτέλεσα κάτι."
+  },
+  {
+    "kind": "paragraph",
+    "text": "1. Άνοιξε τις ρυθμίσεις εκκίνησης"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο Explorer επίλεξε το tcp_echo_server, δηλαδή την εφαρμογή — όχι το platform ή το system project."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Άνοιξε:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Run → Run Configurations…"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο παράθυρο βρες το Launch on Hardware (Single Application Debug) και δημιούργησε νέα configuration, π.χ. με όνομα:"
+  },
+  {
+    "kind": "code",
+    "text": "tcp_echo_server_hardware\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Παρά το όνομα που περιέχει τη λέξη Debug, αυτός ο τύπος configuration χρησιμοποιείται και από το Run As στο Vitis Classic. Τεκμηρίωση AMD"
+  },
+  {
+    "kind": "paragraph",
+    "text": "2. Επίλεξε το hardware και τη σύνδεση"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στα αντίστοιχα πεδία της configuration θέλεις:"
+  },
+  {
+    "kind": "cell",
+    "text": "Πεδίο"
+  },
+  {
+    "kind": "cell",
+    "text": "Τι να επιλέξεις"
+  },
+  {
+    "kind": "cell",
+    "text": "Hardware platform"
+  },
+  {
+    "kind": "cell",
+    "text": "base_project"
+  },
+  {
+    "kind": "cell",
+    "text": "Σύνδεση hardware server"
+  },
+  {
+    "kind": "cell",
+    "text": "Τοπική σύνδεση, localhost:3121"
+  },
+  {
+    "kind": "cell",
+    "text": "Board/cable, όπου προσφέρεται επιλογή"
+  },
+  {
+    "kind": "cell",
+    "text": "Digilent Eclypse Z7 210393AD763CA"
+  },
+  {
+    "kind": "cell",
+    "text": "Επεξεργαστής εφαρμογής"
+  },
+  {
+    "kind": "cell",
+    "text": "ps7_cortexa9_0, δηλαδή Cortex-A9 #0"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η IP 10.10.10.110 δεν μπαίνει στη σύνδεση προγραμματισμού. Εκεί επικοινωνούμε με το board μέσω JTAG. Η IP χρησιμοποιείται αργότερα από τον TCP client."
+  },
+  {
+    "kind": "paragraph",
+    "text": "3. Στην καρτέλα Application επίλεξε το εκτελέσιμο"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έλεγξε ότι το application είναι το tcp_echo_server και το ELF είναι:"
+  },
+  {
+    "kind": "code",
+    "text": "C:\\Users\\plevri\\VitisWorkspace\\VitisWorkspace_first\\tcp_echo_server\\Debug\\tcp_echo_server.elf\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό είναι το πρόγραμμα που θα φορτωθεί στον ARM. Η επιλογή του ELF γίνεται στην καρτέλα Application. Τεκμηρίωση AMD"
+  },
+  {
+    "kind": "paragraph",
+    "text": "4. Στο Target Setup ρύθμισε την προετοιμασία"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για να ακολουθήσεις τη διαδικασία που έχουμε δοκιμάσει με το script:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ενεργοποίησε Reset Entire System."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ενεργοποίησε Program FPGA."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επίλεξε το παρακάτω bitstream:"
+  },
+  {
+    "kind": "code",
+    "text": "C:\\Users\\plevri\\VitisWorkspace\\VitisWorkspace_first\\base_project\\hw\\design_1_wrapper.bit\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για την αρχικοποίηση του PS, επίλεξε τη ροή με Initialization File. Αν είναι τσεκαρισμένο το Use FSBL Flow for Initialization, αποεπίλεξέ το ώστε να χρησιμοποιήσεις το αρχείο αρχικοποίησης:"
+  },
+  {
+    "kind": "code",
+    "text": "C:\\Users\\plevri\\VitisWorkspace\\VitisWorkspace_first\\base_project\\hw\\ps7_init.tcl\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό αντιστοιχεί στην αρχικοποίηση PS/DDR που εκτελεί το script μας. Το Vitis διαθέτει επιλογή μεταξύ FSBL και initialization file, καθώς και επιλογές reset και προγραμματισμού FPGA. Περιγραφή Target Setup"
+  },
+  {
+    "kind": "paragraph",
+    "text": "5. Ρύθμισε αν θέλεις να σταματά στην αρχή"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για απλή εκτέλεση του server, δεν θέλεις να μείνει σταματημένος στη main()."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν χρησιμοποιήσεις Debug και είναι ενεργό το Stop At Main, το πρόγραμμα θα φορτωθεί αλλά θα περιμένει εκεί. Θα πρέπει να πατήσεις Resume για να ξεκινήσει η αρχικοποίηση του δικτύου."
+  },
+  {
+    "kind": "paragraph",
+    "text": "6. Αποθήκευσε και εκκίνησε"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Άνοιξε πρώτα το Serial Terminal στη COM7 / 115200 / 8N1, μετά πάτησε:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Apply → Run"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Περίμενε στο UART το:"
+  },
+  {
+    "kind": "code",
+    "text": "READY: TCP echo server listening on 10.10.10.110:7\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τότε μπορείς να δοκιμάσεις τον Python client από τον υπο"
+  }
+]

@@ -1,0 +1,212 @@
+
+
+Eclypse Z7: FreeRTOS + lwIP TCP Echo Server
+Board IP: 10.10.10.110
+Netmask: 255.255.255.0
+Gateway: 0.0.0.0
+MAC: 02:00:00:00:00:6E
+Start PHY autonegotiation 
+Waiting for PHY to complete autonegotiation.
+
+Eclypse Z7: FreeRTOS + lwIP TCP Echo Server
+Board IP: 10.10.10.110
+Netmask: 255.255.255.0
+Gateway: 0.0.0.0
+MAC: 02:00:00:00:00:6E
+Start PHY autonegotiation 
+Waiting for PHY to complete autonegotiation.
+Auto negotiation error 
+Phy setup error 
+Phy setup failure init_emacps 
+READY: TCP echo server listening on 10.10.10.110:7 (up to 4 clients).
+
+Eclypse Z7: FreeRTOS + lwIP TCP Echo Server
+Board IP: 10.10.10.110
+Netmask: 255.255.255.0
+Gateway: 0.0.0.0
+MAC: 02:00:00:00:00:6E
+Start PHY autonegotiation 
+Waiting for PHY to complete autonegotiation.
+Auto negotiation error 
+Phy setup error 
+Phy setup failure init_emacps 
+Ethernet Link down
+Waiting for Ethernet link. Check cable and switch.
+Start PHY autonegotiation 
+Waiting for PHY to complete autonegotiation.
+Auto negotiation error 
+Phy setup error 
+
+Eclypse Z7: FreeRTOS + lwIP TCP Echo Server
+Board IP: 10.10.10.110
+Netmask: 255.255.255.0
+Gateway: 0.0.0.0
+MAC: 02:00:00:00:00:6E
+Start PHY autonegotiation 
+Waiting for PHY to complete autonegotiation.
+Auto negotiation error 
+Phy setup error 
+Phy setup failure init_emacps 
+Ethernet Link down
+Waiting for Ethernet link. Check cable and switch.
+Start PHY autonegotiation 
+Waiting for PHY to complete autonegotiation.
+Auto negotiation error 
+Phy setup error 
+
+Eclypse Z7: FreeRTOS + lwIP TCP Echo Server
+Board IP: 10.10.10.110
+Netmask: 255.255.255.0
+Gateway: 0.0.0.0
+MAC: 02:00:00:00:00:6E
+Realtek PHY: waiting up to 30 seconds for autonegotiation.
+Waiting for PHY to complete autonegotiation.
+autonegotiation complete 
+link speed for phy address 1: 100
+READY: TCP echo server listening on 10.10.10.110:7 (up to 4 clients).
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.
+Client 1 connected.
+Client 1 disconnected.

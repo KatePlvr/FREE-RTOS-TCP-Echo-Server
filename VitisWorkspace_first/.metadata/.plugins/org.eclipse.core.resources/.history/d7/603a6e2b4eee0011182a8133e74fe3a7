@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="tcp_echo_server" location="C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/tcp_echo_server" platform="C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/export/base_project/base_project.xpfm" platformUID="xilinx:::0.0(custom)" systemProject="tcp_echo_server_system" sysConfig="base_project" runtime="C/C++" cpu="freertos_domain" cpuInstance="ps7_cortexa9_0" os="freertos10_xilinx" mssSignature="6d3e055455eb0c5e21e509808a383295">
+  <configuration name="Debug" id="xilinx.gnu.armv7.exe.debug.2036334981" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.armv7.exe.release.1395254306" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="freertos_lwip_echo_server" hasBspSettings="true"/>
+</sdkproject:SdkProject>

@@ -1,0 +1,533 @@
+<!doctype html><html lang="el"><head><meta charset="utf-8"><title>Vitis — TCP Echo Server</title><style>
+@page {size:A4; margin:17mm 17mm 18mm;}
+* {box-sizing:border-box; -webkit-print-color-adjust:exact; print-color-adjust:exact;}
+body {font-family:"Segoe UI",Arial,sans-serif; font-size:10.5pt; line-height:1.55; color:#202124; margin:0;}
+p {margin:0 0 11px; orphans:3; widows:3;}
+p:has(>strong:only-child) {break-after:avoid; margin-top:17px;}
+strong {font-weight:650;}
+ul,ol {padding-left:24px; margin:8px 0 14px;}
+li {padding-left:3px; margin:5px 0; orphans:2; widows:2;}
+li p {margin-bottom:5px;}
+a {color:#185abc; text-decoration:none; overflow-wrap:anywhere;}
+code {font-family:Consolas,"Segoe UI",monospace; font-size:.94em; background:#eff1f4; border-radius:3px; padding:1px 3px; overflow-wrap:anywhere;}
+.codebox {background:#0d1117; color:#e6edf3; border:1px solid #30363d; border-radius:7px; padding:12px 14px; margin:11px 0 16px; break-inside:avoid;}
+pre {font-family:Consolas,"Segoe UI",monospace; font-size:9pt; line-height:1.5; margin:0; white-space:pre-wrap; overflow-wrap:anywhere; tab-size:4;}
+pre code {background:transparent; color:inherit; font:inherit; padding:0; border-radius:0;}
+table {border-collapse:collapse; width:100%; margin:12px 0 18px; font-size:9.6pt;}
+th,td {border:1px solid #d5d9de; text-align:left; padding:8px 10px; vertical-align:top; overflow-wrap:anywhere;}
+th {background:#f1f3f5; font-weight:650;}
+tr {break-inside:avoid;}
+thead {display:table-header-group;}
+blockquote,.quoted {border-left:3px solid #c3c9d1; padding:2px 0 2px 14px; margin:12px 0; color:#454b54;}
+.quoted {font-size:10pt;}
+.question {background:#f0f2f5; border:1px solid #dce0e5; border-radius:12px; padding:13px 16px; margin:15px 0 18px;}
+.question p:last-child,.quoted p:last-child {margin-bottom:0;}
+.timestamp {font-size:8.5pt; color:#737a84; margin:16px 0 13px;}
+pre { line-height: 125%; }
+td.linenos .normal { color: #6e7681; background-color: #0d1117; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: #6e7681; background-color: #0d1117; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #e6edf3; background-color: #6e7681; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #e6edf3; background-color: #6e7681; padding-left: 5px; padding-right: 5px; }
+pre .hll { background-color: #6e7681 }
+pre { background: #0d1117; color: #E6EDF3 }
+pre .c { color: #8B949E; font-style: italic } /* Comment */
+pre .err { color: #F85149 } /* Error */
+pre .esc { color: #E6EDF3 } /* Escape */
+pre .g { color: #E6EDF3 } /* Generic */
+pre .k { color: #FF7B72 } /* Keyword */
+pre .l { color: #A5D6FF } /* Literal */
+pre .n { color: #E6EDF3 } /* Name */
+pre .o { color: #FF7B72; font-weight: bold } /* Operator */
+pre .x { color: #E6EDF3 } /* Other */
+pre .p { color: #E6EDF3 } /* Punctuation */
+pre .ch { color: #8B949E; font-style: italic } /* Comment.Hashbang */
+pre .cm { color: #8B949E; font-style: italic } /* Comment.Multiline */
+pre .cp { color: #8B949E; font-weight: bold; font-style: italic } /* Comment.Preproc */
+pre .cpf { color: #8B949E; font-style: italic } /* Comment.PreprocFile */
+pre .c1 { color: #8B949E; font-style: italic } /* Comment.Single */
+pre .cs { color: #8B949E; font-weight: bold; font-style: italic } /* Comment.Special */
+pre .gd { color: #FFA198; background-color: #490202 } /* Generic.Deleted */
+pre .ge { color: #E6EDF3; font-style: italic } /* Generic.Emph */
+pre .ges { color: #E6EDF3; font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+pre .gr { color: #FFA198 } /* Generic.Error */
+pre .gh { color: #79C0FF; font-weight: bold } /* Generic.Heading */
+pre .gi { color: #56D364; background-color: #0F5323 } /* Generic.Inserted */
+pre .go { color: #8B949E } /* Generic.Output */
+pre .gp { color: #8B949E } /* Generic.Prompt */
+pre .gs { color: #E6EDF3; font-weight: bold } /* Generic.Strong */
+pre .gu { color: #79C0FF } /* Generic.Subheading */
+pre .gt { color: #FF7B72 } /* Generic.Traceback */
+pre .g-Underline { color: #E6EDF3; text-decoration: underline } /* Generic.Underline */
+pre .kc { color: #79C0FF } /* Keyword.Constant */
+pre .kd { color: #FF7B72 } /* Keyword.Declaration */
+pre .kn { color: #FF7B72 } /* Keyword.Namespace */
+pre .kp { color: #79C0FF } /* Keyword.Pseudo */
+pre .kr { color: #FF7B72 } /* Keyword.Reserved */
+pre .kt { color: #FF7B72 } /* Keyword.Type */
+pre .ld { color: #79C0FF } /* Literal.Date */
+pre .m { color: #A5D6FF } /* Literal.Number */
+pre .s { color: #A5D6FF } /* Literal.String */
+pre .na { color: #E6EDF3 } /* Name.Attribute */
+pre .nb { color: #E6EDF3 } /* Name.Builtin */
+pre .nc { color: #F0883E; font-weight: bold } /* Name.Class */
+pre .no { color: #79C0FF; font-weight: bold } /* Name.Constant */
+pre .nd { color: #D2A8FF; font-weight: bold } /* Name.Decorator */
+pre .ni { color: #FFA657 } /* Name.Entity */
+pre .ne { color: #F0883E; font-weight: bold } /* Name.Exception */
+pre .nf { color: #D2A8FF; font-weight: bold } /* Name.Function */
+pre .nl { color: #79C0FF; font-weight: bold } /* Name.Label */
+pre .nn { color: #FF7B72 } /* Name.Namespace */
+pre .nx { color: #E6EDF3 } /* Name.Other */
+pre .py { color: #79C0FF } /* Name.Property */
+pre .nt { color: #7EE787 } /* Name.Tag */
+pre .nv { color: #79C0FF } /* Name.Variable */
+pre .ow { color: #FF7B72; font-weight: bold } /* Operator.Word */
+pre .pm { color: #E6EDF3 } /* Punctuation.Marker */
+pre .w { color: #6E7681 } /* Text.Whitespace */
+pre .mb { color: #A5D6FF } /* Literal.Number.Bin */
+pre .mf { color: #A5D6FF } /* Literal.Number.Float */
+pre .mh { color: #A5D6FF } /* Literal.Number.Hex */
+pre .mi { color: #A5D6FF } /* Literal.Number.Integer */
+pre .mo { color: #A5D6FF } /* Literal.Number.Oct */
+pre .sa { color: #79C0FF } /* Literal.String.Affix */
+pre .sb { color: #A5D6FF } /* Literal.String.Backtick */
+pre .sc { color: #A5D6FF } /* Literal.String.Char */
+pre .dl { color: #79C0FF } /* Literal.String.Delimiter */
+pre .sd { color: #A5D6FF } /* Literal.String.Doc */
+pre .s2 { color: #A5D6FF } /* Literal.String.Double */
+pre .se { color: #79C0FF } /* Literal.String.Escape */
+pre .sh { color: #79C0FF } /* Literal.String.Heredoc */
+pre .si { color: #A5D6FF } /* Literal.String.Interpol */
+pre .sx { color: #A5D6FF } /* Literal.String.Other */
+pre .sr { color: #79C0FF } /* Literal.String.Regex */
+pre .s1 { color: #A5D6FF } /* Literal.String.Single */
+pre .ss { color: #A5D6FF } /* Literal.String.Symbol */
+pre .bp { color: #E6EDF3 } /* Name.Builtin.Pseudo */
+pre .fm { color: #D2A8FF; font-weight: bold } /* Name.Function.Magic */
+pre .vc { color: #79C0FF } /* Name.Variable.Class */
+pre .vg { color: #79C0FF } /* Name.Variable.Global */
+pre .vi { color: #79C0FF } /* Name.Variable.Instance */
+pre .vm { color: #79C0FF } /* Name.Variable.Magic */
+pre .il { color: #A5D6FF } /* Literal.Number.Integer.Long */</style></head><body><section class="citation"><div class="quoted"><p>Στο PowerShell εκτέλεσε:</p>
+<div class="codebox"><pre><code><span class="p">.\</span><span class="n">run_board</span><span class="p">.</span><span class="n">cmd</span></code></pre></div></div><div class="question"><p>Γιατί πρέπει να τρέξω αυτό το αρχείο για να τρεξει το προγραμμα μου?</p></div></section>
+<p class="timestamp">12:29 PM</p>
+<section class="citation"><div class="quoted"><p>Μπορείς επίσης να ελέγξεις τη λέξη που στο αρχικό demo είχε ειδική σημασία:</p>
+<div class="codebox"><pre><code><span class="p">.\</span><span class="n">echo_client</span><span class="p">.</span><span class="n">cmd</span> <span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">110</span> <span class="p">-</span><span class="n">-message</span> <span class="s2">&quot;quit&quot;</span></code></pre></div>
+<p>Στη δική μας υλοποίηση πρέπει να επιστραφεί κανονικά και να εμφανιστεί PASS.</p>
+<p>Γιατί: ο server μας πρέπει να επιστρέφει το περιεχόμενο που λαμβάνει, χωρίς να αντιμετωπίζει αυτή τη λέξη ως εντολή.</p></div><div class="question"><p>Δεν το καταλαβαινω <strong>Γιατί:</strong> ο server μας πρέπει να επιστρέφει το περιεχόμενο που λαμβάνει, χωρίς να αντιμετωπίζει αυτή τη λέξη ως εντολή. Επίσης ο client είναι το pc? με την εντολή .\echo_client ο υπολογιστής καλει το board και του στέλνει ? Και πως καταλαβαίνω ότι το board εστειλε πισω το ίδιο?</p></div></section>
+<section class="citation"><div class="quoted"><ol start="7">
+<li>Στείλε το πρώτο μικρό μήνυμα</li>
+</ol>
+<p>Εκτέλεσε:</p>
+<div class="codebox"><pre><code><span class="p">.\</span><span class="n">echo_client</span><span class="p">.</span><span class="n">cmd</span> <span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">110</span> <span class="p">-</span><span class="n">-message</span> <span class="s2">&quot;Hello&quot;</span></code></pre></div>
+<p>Αυτό σημαίνει:</p>
+<p>Σύνδεση στο board με IP 10.10.10.110.</p>
+<p>Χρήση της προεπιλεγμένης θύρας TCP 7.</p>
+<p>Αποστολή του μηνύματος Hello.</p>
+<p>Παραλαβή και σύγκριση της απάντησης.</p>
+<p>Το αναμενόμενο αποτέλεσμα έχει τη μορφή:</p>
+<div class="codebox"><pre><code>PASS connection 1: 5 bytes, ... s
+All sent bytes were echoed correctly.</code></pre></div>
+<p>Ο πραγματικός χρόνος θα διαφέρει.</p>
+<p>Τι αποδεικνύει το PASS: ο client έστειλε τα πέντε bytes του Hello, έλαβε πίσω πέντε ίδια bytes και ολοκλήρωσε σωστά τη σύνδεση.</p>
+<p>Ο client δεν τυπώνει το ίδιο το Hello ως απάντηση στην οθόνη. Τυπώνει το αποτέλεσμα της σύγκρισης. Επομένως το PASS είναι το ζητούμενο.</p></div><div class="question"><p>τι σημαινει ο πραγματικός χρόνος θα διαφέρει? τι ειναι ο πραγαμτικός χρόνος και τι αυτός ο χρονος που βλεπουμε?</p></div></section>
+<p class="timestamp">12:44 PM</p>
+<p>Ναι, έχεις καταλάβει σωστά τη βασική διαδρομή. Ας ξεχωρίσουμε τους ρόλους και το τι ακριβώς ελέγχουμε.</p>
+<p><strong>1. Ο client είναι ο υπολογιστής;</strong></p>
+<p>Πιο συγκεκριμένα, <strong>client είναι το πρόγραμμα που τρέχει στον υπολογιστή σου</strong>.</p>
+<p>Αντίστοιχα, <strong>server είναι το πρόγραμμα που τρέχει στον ARM του board</strong>.</p>
+<p>Όταν γράφεις στο PowerShell:</p>
+<div class="codebox"><pre><code><span class="p">.\</span><span class="n">echo_client</span><span class="p">.</span><span class="n">cmd</span> <span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">110</span> <span class="p">-</span><span class="n">-message</span> <span class="s2">&quot;Hello&quot;</span></code></pre></div>
+<p>ξεκινάς το πρόγραμμα του client. Αυτό ζητά σύνδεση TCP με τον server στη διεύθυνση <code>10.10.10.110</code>, στη θύρα <code>7</code>, και στέλνει το <code>Hello</code>.</p>
+<p>Το PowerShell είναι απλώς το παράθυρο από το οποίο εκκινείς τον client.</p>
+<p><strong>2. Τι κάνει το board όταν λάβει το μήνυμα;</strong></p>
+<p>Ο δικός μας server έχει προγραμματιστεί να:</p>
+<ol>
+<li>Λαμβάνει δεδομένα από τη σύνδεση.</li>
+<li>Επιστρέφει τα ίδια δεδομένα στην ίδια σύνδεση.</li>
+</ol>
+<p>Αυτός είναι ο ορισμός της λειτουργίας <strong>echo</strong>, δηλαδή «ηχώ».</p>
+<p>Δεν αποφασίζει μόνο του το board ότι πρέπει να επιστρέψει το μήνυμα. <strong>Αυτή τη συμπεριφορά την έχουμε γράψει στον κώδικά του.</strong></p>
+<p><strong>3. Τι εννοούσα με τη λέξη <code>quit</code>;</strong></p>
+<p>Η λέξη <code>quit</code> από μόνη της <strong>δεν έχει κάποια ειδική σημασία για το TCP</strong>.</p>
+<p>Στο αρχικό παράδειγμα της Xilinx υπήρχε όμως κώδικας που ουσιαστικά έλεγε:</p>
+<blockquote>
+<p>«Αν λάβεις δεδομένα που αρχίζουν με <code>quit</code>, κλείσε τη σύνδεση».</p>
+</blockquote>
+<p>Εμείς αφαιρέσαμε αυτόν τον ειδικό χειρισμό. Θέλουμε η συγκεκριμένη εφαρμογή να επιστρέφει οποιοδήποτε περιεχόμενο λάβει.</p>
+<p>Άρα τώρα:</p>
+<div class="codebox"><pre><code>PC στέλνει Hello → board επιστρέφει Hello
+PC στέλνει quit  → board επιστρέφει quit</code></pre></div>
+<p>Το τεστ με το <code>quit</code> ελέγχει ότι δεν έχει παραμείνει εκείνος ο ειδικός χειρισμός του αρχικού demo.</p>
+<p><strong>4. Πώς ξέρεις ότι το board επέστρεψε το ίδιο μήνυμα;</strong></p>
+<p>Ο client κρατά τα bytes που έστειλε και, ξεχωριστά, διαβάζει τα bytes που φτάνουν πίσω από τη δικτυακή σύνδεση.</p>
+<p>Μετά τα συγκρίνει:</p>
+<div class="codebox"><pre><code>Αρχικά δεδομένα:    Hello
+Ληφθέντα δεδομένα:  Hello
+Σύγκριση:          ίδια → PASS</code></pre></div>
+<p>Αν λάμβανε:</p>
+<div class="codebox"><pre><code>Αρχικά δεδομένα:    Hello
+Ληφθέντα δεδομένα:  Hallo
+Σύγκριση:          διαφορετικά → FAIL</code></pre></div>
+<p>Θα αποτύγχανε <strong>παρότι και τα δύο έχουν πέντε bytes</strong>. Ελέγχουμε το περιεχόμενο, όχι μόνο το μήκος.</p>
+<p>Αν δεν επέστρεφε τίποτα, ο client θα περίμενε μέχρι το χρονικό όριο ή μέχρι να κλείσει η σύνδεση και θα ανέφερε αποτυχία. Δεν εμφανίζει <code>PASS</code> απλώς επειδή κατάφερε να στείλει.</p>
+<p>Ο έλεγχος αυτός βρίσκεται στο <a href="/C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/echo_tools/echo_client.py">πρόγραμμα του client</a>. Προς το παρόν εμφανίζει το αποτέλεσμα της σύγκρισης, χωρίς να τυπώνει το ίδιο το ληφθέν <code>Hello</code>.</p>
+<p><strong>5. Και ο χρόνος δίπλα στο <code>PASS</code>;</strong></p>
+<p>Είναι η διάρκεια του συγκεκριμένου ελέγχου από τον client: αποστολή, επιστροφή, σύγκριση και ολοκλήρωση της σύνδεσης, αφού έχει ήδη δημιουργηθεί η TCP σύνδεση.</p>
+<p>Το <code>... s</code> ήταν θέση για τον αριθμό που θα μετρηθεί στη δική σου εκτέλεση. Δεν υπάρχει δεύτερος, διαφορετικός «πραγματικός χρόνος» που πρέπει να αναζητήσεις.</p>
+<p class="timestamp">12:45 PM</p>
+<section class="citation"><div class="quoted"><ol start="7">
+<li>Στείλε το πρώτο μικρό μήνυμα</li>
+</ol>
+<p>Εκτέλεσε:</p>
+<div class="codebox"><pre><code><span class="p">.\</span><span class="n">echo_client</span><span class="p">.</span><span class="n">cmd</span> <span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">110</span> <span class="p">-</span><span class="n">-message</span> <span class="s2">&quot;Hello&quot;</span></code></pre></div>
+<p>Αυτό σημαίνει:</p>
+<p>Σύνδεση στο board με IP 10.10.10.110.</p>
+<p>Χρήση της προεπιλεγμένης θύρας TCP 7.</p>
+<p>Αποστολή του μηνύματος Hello.</p>
+<p>Παραλαβή και σύγκριση της απάντησης.</p>
+<p>Το αναμενόμενο αποτέλεσμα έχει τη μορφή:</p>
+<div class="codebox"><pre><code>PASS connection 1: 5 bytes, ... s
+All sent bytes were echoed correctly.</code></pre></div>
+<p>Ο πραγματικός χρόνος θα διαφέρει.</p>
+<p>Τι αποδεικνύει το PASS: ο client έστειλε τα πέντε bytes του Hello, έλαβε πίσω πέντε ίδια bytes και ολοκλήρωσε σωστά τη σύνδεση.</p>
+<p>Ο client δεν τυπώνει το ίδιο το Hello ως απάντηση στην οθόνη. Τυπώνει το αποτέλεσμα της σύγκρισης. Επομένως το PASS είναι το ζητούμενο.</p>
+<ol start="8">
+<li>Δοκίμασε δικό σου μήνυμα</li>
+</ol>
+<p>Για παράδειγμα:</p>
+<div class="codebox"><pre><code><span class="p">.\</span><span class="n">echo_client</span><span class="p">.</span><span class="n">cmd</span> <span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">110</span> <span class="p">-</span><span class="n">-message</span> <span class="s2">&quot;Testing my TCP echo server&quot;</span></code></pre></div>
+<p>Μπορείς επίσης να ελέγξεις τη λέξη που στο αρχικό demo είχε ειδική σημασία:</p>
+<div class="codebox"><pre><code><span class="p">.\</span><span class="n">echo_client</span><span class="p">.</span><span class="n">cmd</span> <span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">110</span> <span class="p">-</span><span class="n">-message</span> <span class="s2">&quot;quit&quot;</span></code></pre></div>
+<p>Στη δική μας υλοποίηση πρέπει να επιστραφεί κανονικά και να εμφανιστεί PASS.</p>
+<p>Γιατί: ο server μας πρέπει να επιστρέφει το περιεχόμενο που λαμβάνει, χωρίς να αντιμετωπίζει αυτή τη λέξη ως εντολή.</p>
+<ol start="9">
+<li>Έλεγξε τις επανασυνδέσεις</li>
+</ol>
+<p>Εκτέλεσε:</p>
+<div class="codebox"><pre><code><span class="p">.\</span><span class="n">echo_client</span><span class="p">.</span><span class="n">cmd</span> <span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">110</span> <span class="p">-</span><span class="n">-message</span> <span class="s2">&quot;Hello&quot;</span> <span class="p">-</span><span class="n">-repeat</span> <span class="n">12</span></code></pre></div>
+<p>Γιατί: αυτό ανοίγει και κλείνει νέα TCP σύνδεση σε κάθε επανάληψη. Ελέγχει ότι ο server συνεχίζει να δέχεται clients μετά τις προηγούμενες αποσυνδέσεις.</p>
+<p>Περιμένεις δώδεκα επιτυχημένα αποτελέσματα και στο τέλος:</p>
+<div class="codebox"><pre><code>All sent bytes were echoed correctly.</code></pre></div>
+<ol start="10">
+<li>Εκτέλεσε τον εκτενέστερο έλεγχο</li>
+</ol>
+<p>Γράψε:</p>
+<div class="codebox"><pre><code><span class="p">.\</span><span class="n">echo_client</span><span class="p">.</span><span class="n">cmd</span> <span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">110</span> <span class="p">-</span><span class="n">-test</span></code></pre></div>
+<p>Αυτό εκτελεί έξι περιπτώσεις επί δώδεκα επαναλήψεις:</p>
+<p>Περίπτωση
+Τι ελέγχει
+Κενή ροή
+Σύνδεση και καθαρό κλείσιμο χωρίς payload.
+Ένα byte
+Πολύ μικρή μεταφορά.
+Σύντομο κείμενο
+Απλή ανταλλαγή δεδομένων.
+quit
+Ότι επιστρέφεται ως κανονικό περιεχόμενο.
+Δυαδικά bytes
+Ότι υποστηρίζονται και μη κειμενικά δεδομένα.
+65.792 bytes
+Μεταφορά μεγαλύτερη από τα buffers της εφαρμογής.</p>
+<p>Περιμένεις 72 αποτελέσματα PASS και το τελικό μήνυμα επιτυχίας.</p>
+<p>Οι αριθμοί connection 1, connection 2 κ.λπ. που εμφανίζονται εδώ αντιστοιχούν στις επαναλήψεις του εργαλείου· μέσα σε κάθε επανάληψη ανοίγονται ξεχωριστές συνδέσεις για τις έξι περιπτώσεις.</p></div><div class="question"><p>όλες αυτες οι εντολές το τι θα κάνουν έχψεις γράψει κάποιο πρόγραμμα μέσα στον κώδικα που περιλαμβάνει αυτες τις λειτουργίες?</p></div></section>
+<p class="timestamp">2:03 PM</p>
+<p>Ναι. <strong>Έγραψα ένα πρόγραμμα client στον υπολογιστή σου, το οποίο αναγνωρίζει αυτές τις επιλογές και εκτελεί τις αντίστοιχες λειτουργίες.</strong> Δεν είναι έτοιμες εντολές των Windows ή του Vitis.</p>
+<p>Υπάρχουν δύο σχετικά αρχεία:</p>
+<ul>
+<li><a href="/C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/echo_tools/echo_client.cmd">echo_client.cmd</a>: ξεκινά την Python και της περνά τις επιλογές που έγραψες.</li>
+<li><a href="/C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/echo_tools/echo_client.py">echo_client.py</a>: είναι το πραγματικό πρόγραμμα που συνδέεται στο board, στέλνει, λαμβάνει και συγκρίνει δεδομένα.</li>
+</ul>
+<p>Για παράδειγμα:</p>
+<div class="codebox"><pre><code><span class="p">.\</span><span class="n">echo_client</span><span class="p">.</span><span class="n">cmd</span> <span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">110</span> <span class="p">-</span><span class="n">-message</span> <span class="s2">&quot;Hello&quot;</span> <span class="p">-</span><span class="n">-repeat</span> <span class="n">12</span></code></pre></div>
+<p>Το πρόγραμμα διαβάζει τα παρακάτω:</p>
+<table>
+<thead>
+<tr>
+<th>Αυτό που γράφεις</th>
+<th>Τι ζητάς από το πρόγραμμα</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>10.10.10.110</code></td>
+<td>Να συνδεθεί σε αυτή την IP.</td>
+</tr>
+<tr>
+<td><code>--message "Hello"</code></td>
+<td>Να χρησιμοποιήσει το <code>Hello</code> ως δεδομένα αποστολής.</td>
+</tr>
+<tr>
+<td><code>--repeat 12</code></td>
+<td>Να επαναλάβει τη δοκιμή 12 φορές, με νέα σύνδεση κάθε φορά.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Πώς ορίζονται αυτές οι επιλογές στον κώδικα;</strong></p>
+<p>Στην Python χρησιμοποιείται η βιβλιοθήκη <code>argparse</code>. Για παράδειγμα, υπάρχουν γραμμές όπως:</p>
+<div class="codebox"><pre><code><span class="n">parser</span><span class="o">.</span><span class="n">add_argument</span><span class="p">(</span><span class="s2">&quot;host&quot;</span><span class="p">,</span> <span class="n">help</span><span class="o">=</span><span class="s2">&quot;Board IPv4 address&quot;</span><span class="p">)</span>
+<span class="n">parser</span><span class="o">.</span><span class="n">add_argument</span><span class="p">(</span><span class="s2">&quot;--repeat&quot;</span><span class="p">,</span> <span class="nb">type</span><span class="o">=</span><span class="nb">int</span><span class="p">,</span> <span class="n">default</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span></code></pre></div>
+<p>Αυτές ορίζουν πώς διαβάζει το πρόγραμμα όσα πληκτρολογείς. Μετά ο υπόλοιπος κώδικας χρησιμοποιεί τις τιμές τους για να κάνει τη δουλειά.</p>
+<p>Το <strong><code>--test</code></strong> επίσης το ορίσαμε εμείς: επιλέγει τις έξι προκαθορισμένες περιπτώσεις και τις δώδεκα επαναλήψεις. Το <strong><code>PASS</code></strong> είναι μήνυμα που τυπώνει ο κώδικάς μας μετά την επιτυχημένη σύγκριση.</p>
+<p><strong>Το board δεν λαμβάνει την εντολή <code>--message</code> ή <code>--repeat</code>.</strong> Αυτές τις διαβάζει ο client στον PC. Το board λαμβάνει τα ίδια τα δεδομένα — για παράδειγμα τα bytes του <code>Hello</code> — και ο δικός του server τα επιστρέφει.</p>
+<p class="timestamp">2:04 PM</p>
+<div class="question"><p>θα μπορτούσα να τρέξω τον tcp echo server απο το vitis κατεθειαν και όχιι από το cmd? Επίσηε αυτές τις εντολές για να τιςς τρέξω από το cmd εγώ πως θα μπορόυσα να τις ξερω? τι εντολες ιεναι ?</p></div>
+<p class="timestamp">2:09 PM</p>
+<p>2:09 PM
+Ναι, <strong>μπορείς να φορτώσεις και να ξεκινήσεις τον TCP Echo Server απευθείας από το Vitis</strong>, χωρίς το <code>run_board.cmd</code>.</p>
+<p>Και για τις εντολές: <strong>δεν θα μπορούσες να γνωρίζεις από μόνη σου τα ονόματα και τις επιλογές των εργαλείων που έγραψα εγώ</strong>. Χρειάζεται να σου δοθούν οδηγίες ή να διαβάσεις τη βοήθειά τους.</p>
+<p><strong>1. Πώς γίνεται η εκκίνηση από το Vitis;</strong></p>
+<p>Στο Vitis Classic 2023.1 η βασική διαδρομή είναι:</p>
+<ol>
+<li>Επιλέγεις το <strong>Application Project <code>tcp_echo_server</code></strong>.</li>
+<li>Κάνεις δεξί κλικ → <strong>Run As</strong>.</li>
+<li>Επιλέγεις <strong>Launch on Hardware (Single Application Debug)</strong>.</li>
+</ol>
+<p>Αυτή είναι η προβλεπόμενη λειτουργία εκκίνησης εφαρμογής στο hardware. <a href="https://docs.amd.com/r/2023.1-English/ug1400-vitis-embedded/Creating-or-Editing-a-Launch-Configuration">Οδηγίες AMD</a></p>
+<p>Πρέπει όμως η <strong>Launch Configuration</strong>, δηλαδή η αποθηκευμένη ρύθμιση εκκίνησης, να δείχνει σωστά:</p>
+<ul>
+<li>Στο συγκεκριμένο board μέσω JTAG.</li>
+<li>Στον επεξεργαστή <code>ps7_cortexa9_0</code>.</li>
+<li>Στο εκτελέσιμο της εφαρμογής.</li>
+<li>Στο κατάλληλο bitstream και στην αρχικοποίηση του PS.</li>
+</ul>
+<p>Το Vitis έχει τις αντίστοιχες επιλογές στο <strong>Target Setup</strong>. <a href="https://docs.amd.com/r/2023.1-English/ug1400-vitis-embedded/Target-Setup-Page">Περιγραφή των ρυθμίσεων</a></p>
+<p><strong>Μέχρι τώρα δοκιμάσαμε τη φόρτωση με το script μας. Δεν έχουμε ακόμη ελέγξει μαζί μια αντίστοιχη GUI Launch Configuration.</strong> Επομένως δεν θέλω να σου πω ότι αρκεί οποιοδήποτε πράσινο κουμπί Run χωρίς να ελέγξουμε τι εκκινεί.</p>
+<p>Αν χρησιμοποιήσεις <strong>Debug As</strong> και σταματήσει στη <code>main()</code>, θα χρειάζεται <strong>Resume</strong> για να συνεχίσει μέχρι την εκκίνηση του server.</p>
+<p><strong>2. Τότε γιατί έγραψα το <code>run_board.cmd</code>;</strong></p>
+<p>Για να συγκεντρώσω την προετοιμασία και τη φόρτωση σε μία επαναλήψιμη διαδικασία.</p>
+<p>Μπορείς να πετύχεις τον ίδιο στόχο:</p>
+<ul>
+<li>Από το γραφικό περιβάλλον του Vitis, με σωστή ρύθμιση εκκίνησης.</li>
+<li>Από το script, με μία εντολή.</li>
+</ul>
+<p>Δεν είναι υποχρεωτικό να χρησιμοποιήσεις το script.</p>
+<p><strong>3. Από πού προέρχονται οι εντολές που σου έδωσα;</strong></p>
+<p>Δεν ανήκουν όλες στην ίδια κατηγορία:</p>
+<table>
+<thead>
+<tr>
+<th>Παράδειγμα</th>
+<th>Τι είναι</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>cd ...</code></td>
+<td>Εντολή του PowerShell για αλλαγή φακέλου.</td>
+</tr>
+<tr>
+<td><code>ping ...</code></td>
+<td>Εργαλείο των Windows για έλεγχο IP επικοινωνίας.</td>
+</tr>
+<tr>
+<td><code>.\run_board.cmd</code></td>
+<td>Δικό μας αρχείο που αυτοματοποιεί τη φόρτωση στο board.</td>
+</tr>
+<tr>
+<td><code>.\echo_client.cmd</code></td>
+<td>Δικό μας αρχείο που εκκινεί τον Python client στον PC.</td>
+</tr>
+<tr>
+<td><code>--message</code>, <code>--repeat</code>, <code>--test</code></td>
+<td>Επιλογές που ορίσαμε στο πρόγραμμα του client.</td>
+</tr>
+</tbody>
+</table>
+<p>Για παράδειγμα:</p>
+<div class="codebox"><pre><code><span class="p">.\</span><span class="n">echo_client</span><span class="p">.</span><span class="n">cmd</span> <span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">110</span> <span class="p">-</span><span class="n">-message</span> <span class="s2">&quot;Hello&quot;</span></code></pre></div>
+<p>σημαίνει:</p>
+<blockquote>
+<p>«Εκτέλεσε αυτό το πρόγραμμα, με προορισμό αυτή την IP και μήνυμα το Hello».</p>
+</blockquote>
+<p><strong>4. Πώς θα μάθαινες τις διαθέσιμες επιλογές;</strong></p>
+<p>Από τις οδηγίες του προγράμματος ή από τη βοήθειά του. Στον φάκελο <code>echo_tools</code> μπορείς να γράψεις:</p>
+<div class="codebox"><pre><code><span class="p">.\</span><span class="n">echo_client</span><span class="p">.</span><span class="n">cmd</span> <span class="p">-</span><span class="n">-help</span></code></pre></div>
+<p>Αυτό εμφανίζει τις επιλογές και τις περιγραφές τους. <strong>Δεν συνδέεται στο board και δεν στέλνει δεδομένα.</strong></p>
+<p>Τέλος, ξεχώρισε τα δύο προγράμματα: το <strong>Vitis μπορεί να ξεκινήσει τον server στο board</strong>, αλλά για να τον δοκιμάσεις χρειάζεσαι και έναν <strong>client στον PC</strong>. Το Serial Terminal του Vitis εμφανίζει τα μηνύματα UART· δεν αντικαθιστά τον TCP client.</p>
+<p class="timestamp">2:10 PM</p>
+<p>Ο <strong>TCP client είναι ένα πρόγραμμα που ξεκινά μια σύνδεση TCP με έναν server</strong>, για να στείλει και να λάβει δεδομένα.</p>
+<p>Στη δική μας περίπτωση υπάρχουν δύο προγράμματα, σε δύο διαφορετικές συσκευές:</p>
+<table>
+<thead>
+<tr>
+<th>Πού εκτελείται</th>
+<th>Πρόγραμμα</th>
+<th>Ρόλος</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Στον υπολογιστή σου</td>
+<td>TCP client, γραμμένος σε Python</td>
+<td>Ξεκινά τη σύνδεση, στέλνει δεδομένα και ελέγχει την απάντηση.</td>
+</tr>
+<tr>
+<td>Στο board</td>
+<td>TCP Echo Server, γραμμένος σε C με FreeRTOS/lwIP</td>
+<td>Περιμένει συνδέσεις και επιστρέφει τα δεδομένα που λαμβάνει.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>1. Γιατί χρειάζεσαι τον client;</strong></p>
+<p>Ο server, όταν ξεκινήσει, περιμένει κάποιον να συνδεθεί.</p>
+<p>Το μήνυμα:</p>
+<div class="codebox"><pre><code>READY: TCP echo server listening on 10.10.10.110:7</code></pre></div>
+<p>σημαίνει ουσιαστικά:</p>
+<blockquote>
+<p>«Είμαι διαθέσιμος σε αυτή την IP και σε αυτή τη θύρα και περιμένω σύνδεση».</p>
+</blockquote>
+<p>Για να τον δοκιμάσουμε, χρειαζόμαστε ένα άλλο πρόγραμμα που θα ζητήσει τη σύνδεση και θα στείλει δεδομένα. <strong>Αυτός είναι ο client.</strong></p>
+<p>Η θύρα <code>7</code> είναι αριθμός θύρας λογισμικού TCP, όχι φυσική υποδοχή του board.</p>
+<p><strong>2. Πώς λειτουργεί εδώ, με το <code>Hello</code>;</strong></p>
+<p>Όταν εκτελείς:</p>
+<div class="codebox"><pre><code><span class="p">.\</span><span class="n">echo_client</span><span class="p">.</span><span class="n">cmd</span> <span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">110</span> <span class="p">-</span><span class="n">-message</span> <span class="s2">&quot;Hello&quot;</span></code></pre></div>
+<p>γίνονται τα εξής:</p>
+<ol>
+<li><strong>Ξεκινά ο Python client στον υπολογιστή.</strong></li>
+<li>Ζητά σύνδεση TCP με το board στη διεύθυνση <strong><code>10.10.10.110:7</code></strong>.</li>
+<li>Μετατρέπει το <code>Hello</code> σε bytes.</li>
+<li>Στέλνει αυτά τα bytes μέσω Ethernet.</li>
+<li>Ο server στο board τα λαμβάνει και τα επιστρέφει.</li>
+<li>Ο client διαβάζει την απάντηση και τη συγκρίνει με τα αρχικά δεδομένα.</li>
+<li>Αν είναι ίδια και η δοκιμή ολοκληρωθεί σωστά, εμφανίζει <strong><code>PASS</code></strong> και κλείνει τη σύνδεση.</li>
+</ol>
+<p>Επομένως ο client μας κάνει δύο δουλειές: <strong>επικοινωνεί με τον server και ελέγχει ότι ο server απάντησε σωστά</strong>.</p>
+<p><strong>3. Πώς τον φτιάξαμε;</strong></p>
+<p>Έγραψα το <a href="/C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/echo_tools/echo_client.py">echo_client.py</a> σε Python, χρησιμοποιώντας έτοιμες βιβλιοθήκες της Python.</p>
+<p>Δεν γράψαμε από την αρχή το ίδιο το πρωτόκολλο TCP. Στον υπολογιστή, η υλοποίησή του παρέχεται από το λειτουργικό σύστημα. Η Python μάς δίνει πρόσβαση σε αυτή μέσω της βιβλιοθήκης <strong><code>socket</code></strong>.</p>
+<p>Ο δικός μας κώδικας προσθέτει τη συμπεριφορά που θέλουμε:</p>
+<ul>
+<li><strong><code>argparse</code>:</strong> διαβάζει την IP και επιλογές όπως <code>--message</code>, <code>--repeat</code> και <code>--test</code>.</li>
+<li><strong><code>socket</code>:</strong> δημιουργεί τη σύνδεση και επιτρέπει αποστολή/λήψη bytes.</li>
+<li><strong><code>receive_exact()</code>:</strong> συγκεντρώνει τις λήψεις μέχρι να επιστραφούν όλα τα αναμενόμενα bytes.</li>
+<li><strong><code>check_echo()</code>:</strong> εκτελεί την ανταλλαγή και συγκρίνει την απάντηση.</li>
+<li><strong>Μηνύματα αποτελέσματος:</strong> εμφανίζουν <code>PASS</code> ή την αιτία αποτυχίας.</li>
+</ul>
+<p>Η <code>receive_exact()</code> χρειάζεται επειδή το TCP είναι ροή bytes: <strong>δεν εγγυάται ότι ένα <code>recv()</code> θα μας δώσει ολόκληρο το μήνυμα με μία φορά</strong>.</p>
+<p><strong>4. Τότε τι είναι το <code>echo_client.cmd</code>;</strong></p>
+<p>Το <a href="/C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/echo_tools/echo_client.cmd">echo_client.cmd</a> είναι ένα μικρό βοηθητικό αρχείο εκκίνησης.</p>
+<p>Λέει στα Windows:</p>
+<blockquote>
+<p>«Χρησιμοποίησε την Python που υπάρχει στην εγκατάσταση του Vitis, άνοιξε το πρόγραμμα <code>echo_client.py</code> και δώσε του τις επιλογές που πληκτρολόγησε η χρήστρια».</p>
+</blockquote>
+<p>Άρα:</p>
+<p><strong>Το <code>.cmd</code> ξεκινά το πρόγραμμα. Το <code>.py</code> περιέχει τη λειτουργία του client.</strong></p>
+<p><strong>5. Χρειάζεται πάντα ο συγκεκριμένος δικός μας client;</strong></p>
+<p>Χρειάζεται <strong>κάποιο πρόγραμμα TCP client</strong>, αλλά δεν είναι υποχρεωτικό να είναι αυτό που γράψαμε.</p>
+<p>Γράψαμε δικό μας για να επιλέγουμε εύκολα δεδομένα, να κάνουμε επαναλήψεις και —κυρίως— <strong>να ελέγχουμε αυτόματα ότι επέστρεψαν ακριβώς τα ίδια bytes</strong>.</p>
+<p>Το Serial Terminal του Vitis εξυπηρετεί άλλη σύνδεση: εμφανίζει τα μηνύματα UART του board. Η δοκιμή TCP γίνεται μέσω του client και του Ethernet.</p>
+<p class="timestamp">2:19 PM</p>
+<section class="citation"><div class="quoted"><ol>
+<li>Πώς γίνεται η εκκίνηση από το Vitis;</li>
+</ol>
+<p>Στο Vitis Classic 2023.1 η βασική διαδρομή είναι:</p>
+<p>Επιλέγεις το Application Project tcp_echo_server.</p>
+<p>Κάνεις δεξί κλικ → Run As.</p>
+<p>Επιλέγεις Launch on Hardware (Single Application Debug).</p>
+<p>Αυτή είναι η προβλεπόμενη λειτουργία εκκίνησης εφαρμογής στο hardware. Οδηγίες AMD</p>
+<p>Πρέπει όμως η Launch Configuration, δηλαδή η αποθηκευμένη ρύθμιση εκκίνησης, να δείχνει σωστά:</p>
+<p>Στο συγκεκριμένο board μέσω JTAG.</p>
+<p>Στον επεξεργαστή ps7_cortexa9_0.</p>
+<p>Στο εκτελέσιμο της εφαρμογής.</p>
+<p>Στο κατάλληλο bitstream και στην αρχικοποίηση του PS.</p>
+<p>Το Vitis έχει τις αντίστοιχες επιλογές στο Target Setup. Περιγραφή των ρυθμίσεων</p>
+<p>Μέχρι τώρα δοκιμάσαμε τη φόρτωση με το script μας. Δεν έχουμε ακόμη ελέγξει μαζί μια αντίστοιχη GUI Launch Configuration. Επομένως δεν θέλω να σου πω ότι αρκεί οποιοδήποτε πράσινο κουμπί Run χωρίς να ελέγξουμε τι εκκινεί.</p>
+<p>Αν χρησιμοποιήσεις Debug As και σταματήσει στη main(), θα χρειάζεται Resume για να συνεχίσει μέχρι την εκκίνηση του server.</p></div><div class="question"><p>to project ετσι όπως το έχεις κανει μπορεί να τρεξει από το vitis? και ποιες ειναι οι ρυθμίσεις μπο μπορώ ν κάνω στο vitis για να τρέχει?</p></div></section>
+<p class="timestamp">2:23 PM</p>
+<p>Θα ελέγξω μόνο τα υπάρχοντα αρχεία και τις ρυθμίσεις εκκίνησης, χωρίς να αλλάξω ή να εκτελέσω κάτι, ώστε να σου δώσω τις σωστές τιμές για το δικό σου project.</p>
+<p>Ναι. <strong>Το project όπως είναι μπορεί να εκτελεστεί από το Vitis, χωρίς αλλαγή στον κώδικα C.</strong> Χρειάζεται να δημιουργήσεις μια <strong>Launch Configuration</strong> που να κάνει την προετοιμασία και τη φόρτωση που κάνει τώρα το script μας.</p>
+<p>Έλεγξα μόνο τα αρχεία: το ELF, το bitstream και το αρχείο αρχικοποίησης υπάρχουν. <strong>Δεν άλλαξα ούτε εκτέλεσα κάτι.</strong></p>
+<p><strong>1. Άνοιξε τις ρυθμίσεις εκκίνησης</strong></p>
+<p>Στο Explorer επίλεξε το <strong><code>tcp_echo_server</code></strong>, δηλαδή την εφαρμογή — όχι το platform ή το system project.</p>
+<p>Άνοιξε:</p>
+<p><strong>Run → Run Configurations…</strong></p>
+<p>Στο παράθυρο βρες το <strong>Launch on Hardware (Single Application Debug)</strong> και δημιούργησε νέα configuration, π.χ. με όνομα:</p>
+<div class="codebox"><pre><code>tcp_echo_server_hardware</code></pre></div>
+<p>Παρά το όνομα που περιέχει τη λέξη <em>Debug</em>, αυτός ο τύπος configuration χρησιμοποιείται και από το <strong>Run As</strong> στο Vitis Classic. <a href="https://docs.amd.com/r/2023.1-English/ug1400-vitis-embedded/Creating-or-Editing-a-Launch-Configuration">Τεκμηρίωση AMD</a></p>
+<p><strong>2. Επίλεξε το hardware και τη σύνδεση</strong></p>
+<p>Στα αντίστοιχα πεδία της configuration θέλεις:</p>
+<table>
+<thead>
+<tr>
+<th>Πεδίο</th>
+<th>Τι να επιλέξεις</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hardware platform</td>
+<td><code>base_project</code></td>
+</tr>
+<tr>
+<td>Σύνδεση hardware server</td>
+<td>Τοπική σύνδεση, <code>localhost:3121</code></td>
+</tr>
+<tr>
+<td>Board/cable, όπου προσφέρεται επιλογή</td>
+<td><code>Digilent Eclypse Z7 210393AD763CA</code></td>
+</tr>
+<tr>
+<td>Επεξεργαστής εφαρμογής</td>
+<td><code>ps7_cortexa9_0</code>, δηλαδή Cortex-A9 #0</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Η IP <code>10.10.10.110</code> δεν μπαίνει στη σύνδεση προγραμματισμού.</strong> Εκεί επικοινωνούμε με το board μέσω JTAG. Η IP χρησιμοποιείται αργότερα από τον TCP client.</p>
+<p><strong>3. Στην καρτέλα Application επίλεξε το εκτελέσιμο</strong></p>
+<p>Έλεγξε ότι το application είναι το <code>tcp_echo_server</code> και το ELF είναι:</p>
+<div class="codebox"><pre><code>C:\Users\plevri\VitisWorkspace\VitisWorkspace_first\tcp_echo_server\Debug\tcp_echo_server.elf</code></pre></div>
+<p>Αυτό είναι το πρόγραμμα που θα φορτωθεί στον ARM. Η επιλογή του ELF γίνεται στην καρτέλα <strong>Application</strong>. <a href="https://docs.amd.com/r/2023.1-English/ug1400-vitis-embedded/Application-Page">Τεκμηρίωση AMD</a></p>
+<p><strong>4. Στο Target Setup ρύθμισε την προετοιμασία</strong></p>
+<p>Για να ακολουθήσεις τη διαδικασία που έχουμε δοκιμάσει με το script:</p>
+<ul>
+<li>Ενεργοποίησε <strong>Reset Entire System</strong>.</li>
+<li>Ενεργοποίησε <strong>Program FPGA</strong>.</li>
+<li>Επίλεξε το παρακάτω bitstream:</li>
+</ul>
+<div class="codebox"><pre><code>C:\Users\plevri\VitisWorkspace\VitisWorkspace_first\base_project\hw\design_1_wrapper.bit</code></pre></div>
+<p>Για την αρχικοποίηση του PS, επίλεξε τη <strong>ροή με Initialization File</strong>. Αν είναι τσεκαρισμένο το <strong>Use FSBL Flow for Initialization</strong>, αποεπίλεξέ το ώστε να χρησιμοποιήσεις το αρχείο αρχικοποίησης:</p>
+<div class="codebox"><pre><code>C:\Users\plevri\VitisWorkspace\VitisWorkspace_first\base_project\hw\ps7_init.tcl</code></pre></div>
+<p>Αυτό αντιστοιχεί στην αρχικοποίηση PS/DDR που εκτελεί το script μας. Το Vitis διαθέτει επιλογή μεταξύ FSBL και initialization file, καθώς και επιλογές reset και προγραμματισμού FPGA. <a href="https://docs.amd.com/r/2023.1-English/ug1400-vitis-embedded/Target-Setup-Page">Περιγραφή Target Setup</a></p>
+<p><strong>5. Ρύθμισε αν θέλεις να σταματά στην αρχή</strong></p>
+<p>Για απλή εκτέλεση του server, δεν θέλεις να μείνει σταματημένος στη <code>main()</code>.</p>
+<p>Αν χρησιμοποιήσεις Debug και είναι ενεργό το <strong>Stop At Main</strong>, το πρόγραμμα θα φορτωθεί αλλά θα περιμένει εκεί. Θα πρέπει να πατήσεις <strong>Resume</strong> για να ξεκινήσει η αρχικοποίηση του δικτύου.</p>
+<p><strong>6. Αποθήκευσε και εκκίνησε</strong></p>
+<p>Άνοιξε πρώτα το Serial Terminal στη <strong>COM7 / 115200 / 8N1</strong>, μετά πάτησε:</p>
+<p><strong>Apply → Run</strong></p>
+<p>Περίμενε στο UART το:</p>
+<div class="codebox"><pre><code>READY: TCP echo server listening on 10.10.10.110:7</code></pre></div>
+<p>Τότε μπορείς να δοκιμάσεις τον Python client από τον υπο</p>
+<p class="timestamp">2:24 PM</p>
+<p>Steer</p>
+<section class="citation"><div class="quoted"><p>Και για τις εντολές: δεν θα μπορούσες να γνωρίζεις από μόνη σου τα ονόματα και τις επιλογές των εργαλείων που έγραψα εγώ. Χρειάζεται να σου δοθούν οδηγίες ή να διαβάσεις τη βοήθειά τους.</p></div><div class="question"><p>και εάν δεν μου τις ειχες δωσει εσύ εγω τι θα μπορούσα ν ακναω για να μπορέσω να σκεςφτω οτι τις χρειάζομια και πως θ; εψαχνα; για να τιε βρω</p></div></section>
+<p class="timestamp">2:24 PM</p>
+<p>Run interrupted· Stopped by user
+Context handoff6.1 Sol6.1 Sol
+Συνεχίζω από το σημείο <strong>«Τότε μπορείς να δοκιμάσεις τον Python client από τον υπολογιστή»</strong>.</p>
+<p>Αφού πατήσεις <strong>Apply → Run</strong> στο Vitis και εμφανιστεί στο Serial Terminal:</p>
+<div class="codebox"><pre><code>READY: TCP echo server listening on 10.10.10.110:7</code></pre></div>
+<p>ο server στο board είναι έτοιμος να δεχτεί σύνδεση.</p>
+<p><strong>7. Άνοιξε PowerShell στον υπολογιστή</strong></p>
+<p>Το Serial Terminal το αφήνεις ανοιχτό για να βλέπεις τα μηνύματα του board. Σε ξεχωριστό παράθυρο <strong>PowerShell</strong> γράψε:</p>
+<div class="codebox"><pre><code><span class="nb">cd </span><span class="n">C</span><span class="p">:\</span><span class="n">Users</span><span class="p">\</span><span class="n">plevri</span><span class="p">\</span><span class="n">VitisWorkspace</span><span class="p">\</span><span class="n">VitisWorkspace_first</span><span class="p">\</span><span class="n">echo_tools</span></code></pre></div>
+<p>Μετά εκτέλεσε:</p>
+<div class="codebox"><pre><code><span class="p">.\</span><span class="n">echo_client</span><span class="p">.</span><span class="n">cmd</span> <span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">110</span> <span class="p">-</span><span class="n">-message</span> <span class="s2">&quot;Hello Eclypse Z7!&quot;</span></code></pre></div>
+<p>Η εντολή σημαίνει:</p>
+<ul>
+<li><code>.\echo_client.cmd</code>: εκτέλεσε τον client που έχουμε φτιάξει. Καλεί το Python πρόγραμμα χρησιμοποιώντας την Python του Vitis.</li>
+<li><code>10.10.10.110</code>: συνδέσου στην IP του board. Η θύρα είναι εξ ορισμού <code>7</code>.</li>
+<li><code>--message "Hello Eclypse Z7!"</code>: στείλε αυτό το κείμενο.</li>
+</ul>
+<p><strong>8. Έλεγξε το αποτέλεσμα στο PowerShell</strong></p>
+<p>Αν η δοκιμή πετύχει, θα εμφανιστεί κάτι όπως:</p>
+<div class="codebox"><pre><code>PASS connection 1: 17 bytes, 0.003 s
+All sent bytes were echoed correctly.</code></pre></div>
+<p>Ο χρόνος μπορεί να διαφέρει. Το <code>PASS</code> σημαίνει ότι ο client <strong>έστειλε το μήνυμα, έλαβε την απάντηση και επιβεβαίωσε ότι τα bytes ήταν ίδια</strong>.</p>
+<p>Το αποτέλεσμα της δοκιμής εμφανίζεται στο PowerShell. Δεν είναι απαραίτητο να εμφανιστεί το ίδιο το μήνυμα στο Serial Terminal.</p>
+<p><strong>9. Προαιρετικά, κάνε πιο εκτεταμένο έλεγχο</strong></p>
+<p>Στο ίδιο PowerShell:</p>
+<div class="codebox"><pre><code><span class="p">.\</span><span class="n">echo_client</span><span class="p">.</span><span class="n">cmd</span> <span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">10</span><span class="p">.</span><span class="n">110</span> <span class="p">-</span><span class="n">-test</span></code></pre></div>
+<p>Αυτό δοκιμάζει διαφορετικά μεγέθη δεδομένων, δυαδικά δεδομένα και επανασυνδέσεις. Αν ολοκληρωθεί επιτυχώς, θα εμφανιστεί ξανά:</p>
+<div class="codebox"><pre><code>All sent bytes were echoed correctly.</code></pre></div>
+<p>Με αυτή τη διαδικασία, <strong>το Vitis φορτώνει και εκκινεί τον server στο board</strong>, ενώ <strong>το PowerShell εκτελεί τον client στον υπολογιστή</strong>. Εφόσον ο server έχει ήδη ξεκινήσει από το Vitis, δεν χρειάζεται να εκτελέσεις και το <code>run_board.cmd</code>.</p></body></html>

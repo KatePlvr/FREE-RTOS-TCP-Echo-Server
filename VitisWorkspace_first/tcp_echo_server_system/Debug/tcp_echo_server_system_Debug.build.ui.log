@@ -1,0 +1,10 @@
+2026-12-02T15:04:21.737695300255-15:04:21 **** Build of configuration Debug for project tcp_echo_server_system ****
+000-make all 
+000-Generating bif file for the system project
+000-generate_system_bif.bat 62046 C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/export/base_project/base_project.xpfm freertos_domain C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/tcp_echo_server_system/Debug/system.bif
+000-sdcard_gen --xpfm C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/export/base_project/base_project.xpfm --sys_config base_project --bif C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/tcp_echo_server_system/Debug/system.bif --bitstream C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/tcp_echo_server/_ide/bitstream/design_1_wrapper.bit --elf C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/tcp_echo_server/Debug/tcp_echo_server.elf,ps7_cortexa9_0
+000-creating BOOT.BIN using C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/tcp_echo_server/_ide/bitstream/design_1_wrapper.bit
+000-Running D:/Xilinx/Vitis/2023.1/bin/bootgen  -image C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/tcp_echo_server_system/Debug/sd_card_temp/boot.bif -w -o i BOOT.BIN
+00255-
+15:04:28 Build Finished (took 6s.463ms)
+

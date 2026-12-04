@@ -1,0 +1,16 @@
+{
+  "source_sha256": "db7fb4123a531cace2a6d7e935ce1f14c46478ffb205dd6c58461f3e91ebafd7",
+  "source_bytes": 46736,
+  "pages": 10,
+  "decoded_quotes": 6,
+  "question_blocks": 9,
+  "code_boxes": 24,
+  "tables": 4,
+  "timestamps": 13,
+  "ordered_content_units": 260,
+  "ordered_text_mismatches": [],
+  "original_txt_embedded": true,
+  "source_ends_mid_sentence": true,
+  "original_colors_present_in_source": false,
+  "pdf_bytes": 302005
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="ASCII"?>
+<systemproject:SystemProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdsproject="http://www.xilinx.com/sdsproject" xmlns:systemproject="http://www.xilinx.com/systemproject" name="tcp_echo_server_system" platform="C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/export/base_project/base_project.xpfm" platformUID="xilinx:::0.0(custom)" sysConfig="base_project" runtime="C/C++">
+  <configuration name="Debug" id="com.xilinx.sdx.system.managedbuilder.debugConfiguration.253802341">
+    <configBuildOptions xsi:type="systemproject:SystemOptions">
+      <applications name="tcp_echo_server" domainName="freertos_domain" domainPrettyName="freertos_domain" appBuildConfig="Debug"/>
+      <options xsi:type="sdsproject:Option" gensdcard="true" dmclkid="0"/>
+    </configBuildOptions>
+    <lastBuildOptions xsi:type="systemproject:SystemOptions">
+      <applications name="tcp_echo_server" domainName="freertos_domain" domainPrettyName="freertos_domain" appBuildConfig="Debug"/>
+      <options xsi:type="sdsproject:Option" gensdcard="true" dmclkid="0"/>
+    </lastBuildOptions>
+  </configuration>
+  <configuration name="Release" id="com.xilinx.sdx.system.managedbuilder.releaseConfiguration.1735389958">
+    <configBuildOptions xsi:type="systemproject:SystemOptions">
+      <applications name="tcp_echo_server" domainName="freertos_domain" domainPrettyName="freertos_domain" appBuildConfig="Release"/>
+      <options xsi:type="sdsproject:Option" gensdcard="true" dmclkid="0"/>
+    </configBuildOptions>
+  </configuration>
+</systemproject:SystemProject>

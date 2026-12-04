@@ -1,0 +1,146 @@
+15:31:38 DEBUG : Logs will be stored at 'C:/Users/plevri/Vitis/VitisWorkspace_first/IDE.log'.
+15:31:42 INFO  : Launching XSCT server: xsct.bat -n  -interactive C:\Users\plevri\Vitis\VitisWorkspace_first\temp_xsdb_launch_script.tcl
+15:31:42 INFO  : Registering command handlers for Vitis TCF services
+15:31:43 INFO  : Platform repository initialization has completed.
+15:31:44 INFO  : XSCT server has started successfully.
+15:31:44 INFO  : Successfully done setting XSCT server connection channel  
+15:31:44 INFO  : plnx-install-location is set to ''
+15:31:44 INFO  : Successfully done setting workspace for the tool. 
+15:31:44 INFO  : Successfully done query RDI_DATADIR 
+15:33:39 INFO  : Result from executing command 'getProjects': base_project
+15:33:39 INFO  : Result from executing command 'getPlatforms': xilinx_vck190_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vck190_base_202310_1/xilinx_vck190_base_202310_1.xpfm;xilinx_vck190_base_dfx_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vck190_base_dfx_202310_1/xilinx_vck190_base_dfx_202310_1.xpfm;xilinx_vek280_es1_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vek280_es1_base_202310_1/xilinx_vek280_es1_base_202310_1.xpfm;xilinx_vmk180_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vmk180_base_202310_1/xilinx_vmk180_base_202310_1.xpfm;xilinx_zcu102_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_202310_1/xilinx_zcu102_base_202310_1.xpfm;xilinx_zcu102_base_dfx_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_dfx_202310_1/xilinx_zcu102_base_dfx_202310_1.xpfm;xilinx_zcu104_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu104_base_202310_1/xilinx_zcu104_base_202310_1.xpfm
+17:26:50 INFO  : Result from executing command 'getProjects': base_project
+17:26:50 INFO  : Result from executing command 'getPlatforms': xilinx_vck190_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vck190_base_202310_1/xilinx_vck190_base_202310_1.xpfm;xilinx_vck190_base_dfx_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vck190_base_dfx_202310_1/xilinx_vck190_base_dfx_202310_1.xpfm;xilinx_vek280_es1_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vek280_es1_base_202310_1/xilinx_vek280_es1_base_202310_1.xpfm;xilinx_vmk180_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vmk180_base_202310_1/xilinx_vmk180_base_202310_1.xpfm;xilinx_zcu102_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_202310_1/xilinx_zcu102_base_202310_1.xpfm;xilinx_zcu102_base_dfx_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_dfx_202310_1/xilinx_zcu102_base_dfx_202310_1.xpfm;xilinx_zcu104_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu104_base_202310_1/xilinx_zcu104_base_202310_1.xpfm
+17:27:34 INFO  : Result from executing command 'getProjects': base_project
+17:27:34 INFO  : Result from executing command 'getPlatforms': base_project|C:/Users/plevri/Vitis/VitisWorkspace_first/base_project/export/base_project/base_project.xpfm;xilinx_vck190_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vck190_base_202310_1/xilinx_vck190_base_202310_1.xpfm;xilinx_vck190_base_dfx_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vck190_base_dfx_202310_1/xilinx_vck190_base_dfx_202310_1.xpfm;xilinx_vek280_es1_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vek280_es1_base_202310_1/xilinx_vek280_es1_base_202310_1.xpfm;xilinx_vmk180_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vmk180_base_202310_1/xilinx_vmk180_base_202310_1.xpfm;xilinx_zcu102_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_202310_1/xilinx_zcu102_base_202310_1.xpfm;xilinx_zcu102_base_dfx_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_dfx_202310_1/xilinx_zcu102_base_dfx_202310_1.xpfm;xilinx_zcu104_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu104_base_202310_1/xilinx_zcu104_base_202310_1.xpfm
+14:40:00 DEBUG : Logs will be stored at 'C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/IDE.log'.
+14:40:01 INFO  : Registering command handlers for Vitis TCF services
+14:40:01 INFO  : Result from executing command 'getProjects': base_project
+14:40:02 INFO  : Platform repository initialization has completed.
+14:40:02 INFO  : Result from executing command 'getPlatforms': xilinx_vck190_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vck190_base_202310_1/xilinx_vck190_base_202310_1.xpfm;xilinx_vck190_base_dfx_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vck190_base_dfx_202310_1/xilinx_vck190_base_dfx_202310_1.xpfm;xilinx_vek280_es1_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vek280_es1_base_202310_1/xilinx_vek280_es1_base_202310_1.xpfm;xilinx_vmk180_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vmk180_base_202310_1/xilinx_vmk180_base_202310_1.xpfm;xilinx_zcu102_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_202310_1/xilinx_zcu102_base_202310_1.xpfm;xilinx_zcu102_base_dfx_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_dfx_202310_1/xilinx_zcu102_base_dfx_202310_1.xpfm;xilinx_zcu104_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu104_base_202310_1/xilinx_zcu104_base_202310_1.xpfm
+14:40:04 ERROR : xsct server communication channel has closed unexpectedly.
+java.net.SocketException: Connection reset
+	at java.net.SocketInputStream.read(SocketInputStream.java:186) ~[?:?]
+	at java.net.SocketInputStream.read(SocketInputStream.java:140) ~[?:?]
+	at java.io.BufferedInputStream.read1(BufferedInputStream.java:290) ~[?:?]
+	at java.io.BufferedInputStream.read(BufferedInputStream.java:351) ~[?:?]
+	at java.io.FilterInputStream.read(FilterInputStream.java:107) ~[?:?]
+	at org.eclipse.tcf.core.ChannelTCP.get(ChannelTCP.java:186) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+	at org.eclipse.tcf.core.StreamChannel.read(StreamChannel.java:85) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+	at org.eclipse.tcf.core.AbstractChannel$1.run(AbstractChannel.java:329) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+14:41:23 DEBUG : Logs will be stored at 'C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/IDE.log'.
+14:41:24 INFO  : Registering command handlers for Vitis TCF services
+14:41:24 INFO  : Result from executing command 'getProjects': base_project
+14:41:25 INFO  : Platform repository initialization has completed.
+14:41:25 INFO  : Result from executing command 'getPlatforms': base_project|C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/export/base_project/base_project.xpfm;xilinx_vck190_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vck190_base_202310_1/xilinx_vck190_base_202310_1.xpfm;xilinx_vck190_base_dfx_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vck190_base_dfx_202310_1/xilinx_vck190_base_dfx_202310_1.xpfm;xilinx_vek280_es1_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vek280_es1_base_202310_1/xilinx_vek280_es1_base_202310_1.xpfm;xilinx_vmk180_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vmk180_base_202310_1/xilinx_vmk180_base_202310_1.xpfm;xilinx_zcu102_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_202310_1/xilinx_zcu102_base_202310_1.xpfm;xilinx_zcu102_base_dfx_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_dfx_202310_1/xilinx_zcu102_base_dfx_202310_1.xpfm;xilinx_zcu104_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu104_base_202310_1/xilinx_zcu104_base_202310_1.xpfm
+14:41:27 INFO  : Result from executing command 'reportPlatform': {base_project={standalone_domain={Os=standalone, DomainName=standalone_domain, CpuType=cortex-a9, CpuInstance=ps7_cortexa9_0}, freertos_domain={Os=freertos10_xilinx, DomainName=freertos_domain, CpuType=cortex-a9, CpuInstance=ps7_cortexa9_0}}}
+14:41:27 INFO  : Result from executing command 'reportPlatform': {base_project={standalone_domain={Os=standalone, DomainName=standalone_domain, CpuType=cortex-a9, CpuInstance=ps7_cortexa9_0}, freertos_domain={Os=freertos10_xilinx, DomainName=freertos_domain, CpuType=cortex-a9, CpuInstance=ps7_cortexa9_0}}}
+14:41:27 INFO  : Result from executing command 'reportPlatform': {base_project={standalone_domain={Os=standalone, DomainName=standalone_domain, CpuType=cortex-a9, CpuInstance=ps7_cortexa9_0}, freertos_domain={Os=freertos10_xilinx, DomainName=freertos_domain, CpuType=cortex-a9, CpuInstance=ps7_cortexa9_0}}}
+14:41:38 INFO  : plnx-install-location is set to ''
+14:41:39 INFO  : Successfully done query RDI_DATADIR 
+14:41:46 ERROR : xsct server communication channel has closed unexpectedly.
+java.net.SocketException: Connection reset
+	at java.net.SocketInputStream.read(SocketInputStream.java:186) ~[?:?]
+	at java.net.SocketInputStream.read(SocketInputStream.java:140) ~[?:?]
+	at java.io.BufferedInputStream.read1(BufferedInputStream.java:290) ~[?:?]
+	at java.io.BufferedInputStream.read(BufferedInputStream.java:351) ~[?:?]
+	at java.io.FilterInputStream.read(FilterInputStream.java:107) ~[?:?]
+	at org.eclipse.tcf.core.ChannelTCP.get(ChannelTCP.java:186) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+	at org.eclipse.tcf.core.StreamChannel.read(StreamChannel.java:85) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+	at org.eclipse.tcf.core.AbstractChannel$1.run(AbstractChannel.java:329) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+14:44:26 DEBUG : Logs will be stored at 'C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/IDE.log'.
+14:44:27 INFO  : Registering command handlers for Vitis TCF services
+14:44:27 INFO  : Result from executing command 'getProjects': base_project
+14:44:29 INFO  : Platform repository initialization has completed.
+14:44:29 INFO  : Result from executing command 'getPlatforms': base_project|C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/export/base_project/base_project.xpfm;xilinx_vck190_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vck190_base_202310_1/xilinx_vck190_base_202310_1.xpfm;xilinx_vck190_base_dfx_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vck190_base_dfx_202310_1/xilinx_vck190_base_dfx_202310_1.xpfm;xilinx_vek280_es1_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vek280_es1_base_202310_1/xilinx_vek280_es1_base_202310_1.xpfm;xilinx_vmk180_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vmk180_base_202310_1/xilinx_vmk180_base_202310_1.xpfm;xilinx_zcu102_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_202310_1/xilinx_zcu102_base_202310_1.xpfm;xilinx_zcu102_base_dfx_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_dfx_202310_1/xilinx_zcu102_base_dfx_202310_1.xpfm;xilinx_zcu104_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu104_base_202310_1/xilinx_zcu104_base_202310_1.xpfm
+14:44:30 INFO  : Result from executing command 'reportApp': {fsblpath=C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/export/base_project/sw/base_project/boot/fsbl.elf, Platform Path=C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/export/base_project/base_project.xpfm, Domain=freertos_domain, platform=base_project}
+14:44:30 INFO  : Result from executing command 'reportPlatform': {base_project={standalone_domain={Os=standalone, DomainName=standalone_domain, CpuType=cortex-a9, CpuInstance=ps7_cortexa9_0}, freertos_domain={Os=freertos10_xilinx, DomainName=freertos_domain, CpuType=cortex-a9, CpuInstance=ps7_cortexa9_0}}}
+14:44:30 INFO  : Result from executing command 'getDefinitions': {assembler-flags={description=Miscellaneous flags for assembler , props=add set}, build-config={values=Debug,Release, description=Get/set build configuration, props=set}, library-search-path={description=Search path for the libraries added, props=add remove}, compiler-misc={description=Compiler miscellaneous flags, props=add set}, define-compiler-symbols={description=Define symbols. Ex. MYSYMBOL, props=add remove}, compiler-optimization={values=None (-O0), Optimize (-O1), Optimize more (-O2), Optimize most (-O3), Optimize for size (-Os), description=Optimization level, props=set}, libraries={description=Libraries to be added while linking, props=add remove}, undef-compiler-symbols={description=Undefine symbols. Ex. MYSYMBOL, props=add remove}, linker-misc={description=Linker miscellaneous flags, props=add set}, include-path={description=Include path for header files, props=add remove}, linker-script={description=Linker script for linking the program sections, props=set}}
+14:44:30 INFO  : Result from executing command 'getProjects': RemoteSystemsTempFiles;base_project;tcp_echo_server;tcp_echo_server_system
+14:44:30 INFO  : Result from executing command 'set': null
+14:44:31 INFO  : plnx-install-location is set to ''
+14:44:39 INFO  : Checking for BSP changes to sync application flags for project 'tcp_echo_server'...
+14:44:49 INFO  : Updating application flags with new BSP settings...
+14:44:49 INFO  : Successfully done query RDI_DATADIR 
+14:44:49 INFO  : Successfully updated application flags for project tcp_echo_server.
+14:44:53 ERROR : xsct server communication channel has closed unexpectedly.
+java.net.SocketException: Connection reset
+	at java.net.SocketInputStream.read(SocketInputStream.java:186) ~[?:?]
+	at java.net.SocketInputStream.read(SocketInputStream.java:140) ~[?:?]
+	at java.io.BufferedInputStream.read1(BufferedInputStream.java:290) ~[?:?]
+	at java.io.BufferedInputStream.read(BufferedInputStream.java:351) ~[?:?]
+	at java.io.FilterInputStream.read(FilterInputStream.java:107) ~[?:?]
+	at org.eclipse.tcf.core.ChannelTCP.get(ChannelTCP.java:186) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+	at org.eclipse.tcf.core.StreamChannel.read(StreamChannel.java:85) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+	at org.eclipse.tcf.core.AbstractChannel$1.run(AbstractChannel.java:329) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+14:52:41 DEBUG : Logs will be stored at 'C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/IDE.log'.
+14:52:42 INFO  : Registering command handlers for Vitis TCF services
+14:52:43 INFO  : plnx-install-location is set to ''
+14:52:43 INFO  : Platform repository initialization has completed.
+14:53:01 INFO  : Checking for BSP changes to sync application flags for project 'tcp_echo_server'...
+14:53:13 ERROR : xsct server communication channel has closed unexpectedly.
+java.net.SocketException: Connection reset
+	at java.net.SocketInputStream.read(SocketInputStream.java:186) ~[?:?]
+	at java.net.SocketInputStream.read(SocketInputStream.java:140) ~[?:?]
+	at java.io.BufferedInputStream.read1(BufferedInputStream.java:290) ~[?:?]
+	at java.io.BufferedInputStream.read(BufferedInputStream.java:351) ~[?:?]
+	at java.io.FilterInputStream.read(FilterInputStream.java:107) ~[?:?]
+	at org.eclipse.tcf.core.ChannelTCP.get(ChannelTCP.java:186) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+	at org.eclipse.tcf.core.StreamChannel.read(StreamChannel.java:85) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+	at org.eclipse.tcf.core.AbstractChannel$1.run(AbstractChannel.java:329) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+14:55:24 DEBUG : Logs will be stored at 'C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/IDE.log'.
+14:55:25 INFO  : Registering command handlers for Vitis TCF services
+14:55:25 INFO  : plnx-install-location is set to ''
+14:55:26 INFO  : Platform repository initialization has completed.
+14:55:44 INFO  : Checking for BSP changes to sync application flags for project 'tcp_echo_server'...
+14:55:56 ERROR : xsct server communication channel has closed unexpectedly.
+java.net.SocketException: Connection reset
+	at java.net.SocketInputStream.read(SocketInputStream.java:186) ~[?:?]
+	at java.net.SocketInputStream.read(SocketInputStream.java:140) ~[?:?]
+	at java.io.BufferedInputStream.read1(BufferedInputStream.java:290) ~[?:?]
+	at java.io.BufferedInputStream.read(BufferedInputStream.java:351) ~[?:?]
+	at java.io.FilterInputStream.read(FilterInputStream.java:107) ~[?:?]
+	at org.eclipse.tcf.core.ChannelTCP.get(ChannelTCP.java:186) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+	at org.eclipse.tcf.core.StreamChannel.read(StreamChannel.java:85) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+	at org.eclipse.tcf.core.AbstractChannel$1.run(AbstractChannel.java:329) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+14:59:39 DEBUG : Logs will be stored at 'C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/IDE.log'.
+14:59:40 INFO  : Registering command handlers for Vitis TCF services
+14:59:42 INFO  : Platform repository initialization has completed.
+14:59:42 INFO  : Result from executing command 'reportApp': {fsblpath=C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/export/base_project/sw/base_project/boot/fsbl.elf, Platform Path=C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/export/base_project/base_project.xpfm, Domain=freertos_domain, platform=base_project}
+14:59:42 INFO  : Result from executing command 'reportPlatform': {base_project={standalone_domain={Os=standalone, DomainName=standalone_domain, CpuType=cortex-a9, CpuInstance=ps7_cortexa9_0}, freertos_domain={Os=freertos10_xilinx, DomainName=freertos_domain, CpuType=cortex-a9, CpuInstance=ps7_cortexa9_0}}}
+14:59:42 INFO  : Result from executing command 'getDefinitions': {assembler-flags={description=Miscellaneous flags for assembler , props=add set}, build-config={values=Debug,Release, description=Get/set build configuration, props=set}, library-search-path={description=Search path for the libraries added, props=add remove}, compiler-misc={description=Compiler miscellaneous flags, props=add set}, define-compiler-symbols={description=Define symbols. Ex. MYSYMBOL, props=add remove}, compiler-optimization={values=None (-O0), Optimize (-O1), Optimize more (-O2), Optimize most (-O3), Optimize for size (-Os), description=Optimization level, props=set}, libraries={description=Libraries to be added while linking, props=add remove}, undef-compiler-symbols={description=Undefine symbols. Ex. MYSYMBOL, props=add remove}, linker-misc={description=Linker miscellaneous flags, props=add set}, include-path={description=Include path for header files, props=add remove}, linker-script={description=Linker script for linking the program sections, props=set}}
+14:59:42 INFO  : Result from executing command 'getProjects': RemoteSystemsTempFiles;base_project;tcp_echo_server;tcp_echo_server_system
+14:59:42 INFO  : Result from executing command 'add': null
+14:59:42 INFO  : plnx-install-location is set to ''
+15:00:00 INFO  : Checking for BSP changes to sync application flags for project 'tcp_echo_server'...
+15:00:13 ERROR : xsct server communication channel has closed unexpectedly.
+java.net.SocketException: Connection reset
+	at java.net.SocketInputStream.read(SocketInputStream.java:186) ~[?:?]
+	at java.net.SocketInputStream.read(SocketInputStream.java:140) ~[?:?]
+	at java.io.BufferedInputStream.read1(BufferedInputStream.java:290) ~[?:?]
+	at java.io.BufferedInputStream.read(BufferedInputStream.java:351) ~[?:?]
+	at java.io.FilterInputStream.read(FilterInputStream.java:107) ~[?:?]
+	at org.eclipse.tcf.core.ChannelTCP.get(ChannelTCP.java:186) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+	at org.eclipse.tcf.core.StreamChannel.read(StreamChannel.java:85) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+	at org.eclipse.tcf.core.AbstractChannel$1.run(AbstractChannel.java:329) ~[org.eclipse.tcf.core_1.7.0.202305040745.jar:?]
+15:02:17 DEBUG : Logs will be stored at 'C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/IDE.log'.
+15:02:17 INFO  : Launching XSCT server: xsct.bat -n  -interactive C:\Users\plevri\VitisWorkspace\VitisWorkspace_first\temp_xsdb_launch_script.tcl
+15:02:19 INFO  : XSCT server has started successfully.
+15:02:19 INFO  : plnx-install-location is set to ''
+15:02:19 INFO  : Successfully done setting XSCT server connection channel  
+15:02:19 INFO  : Successfully done setting workspace for the tool. 
+15:02:19 INFO  : Successfully done query RDI_DATADIR 
+15:03:10 INFO  : Registering command handlers for Vitis TCF services
+15:03:11 INFO  : Platform repository initialization has completed.
+15:04:08 INFO  : Result from executing command 'getProjects': base_project
+15:04:08 INFO  : Result from executing command 'getPlatforms': base_project|C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/base_project/export/base_project/base_project.xpfm;xilinx_vck190_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vck190_base_202310_1/xilinx_vck190_base_202310_1.xpfm;xilinx_vck190_base_dfx_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vck190_base_dfx_202310_1/xilinx_vck190_base_dfx_202310_1.xpfm;xilinx_vek280_es1_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vek280_es1_base_202310_1/xilinx_vek280_es1_base_202310_1.xpfm;xilinx_vmk180_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_vmk180_base_202310_1/xilinx_vmk180_base_202310_1.xpfm;xilinx_zcu102_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_202310_1/xilinx_zcu102_base_202310_1.xpfm;xilinx_zcu102_base_dfx_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu102_base_dfx_202310_1/xilinx_zcu102_base_dfx_202310_1.xpfm;xilinx_zcu104_base_202310_1|D:/Xilinx/Vitis/2023.1/base_platforms/xilinx_zcu104_base_202310_1/xilinx_zcu104_base_202310_1.xpfm
+15:04:09 INFO  : Checking for BSP changes to sync application flags for project 'tcp_echo_server'...
+11:15:34 DEBUG : Logs will be stored at 'C:/Users/plevri/VitisWorkspace/VitisWorkspace_first/IDE.log'.
+11:15:37 INFO  : Launching XSCT server: xsct.bat -n  -interactive C:\Users\plevri\VitisWorkspace\VitisWorkspace_first\temp_xsdb_launch_script.tcl
+11:15:46 INFO  : XSCT server has started successfully.
+11:15:51 INFO  : Registering command handlers for Vitis TCF services
+11:15:55 INFO  : Successfully done setting XSCT server connection channel  
+11:15:55 INFO  : plnx-install-location is set to ''
+11:15:55 INFO  : Successfully done query RDI_DATADIR 
+11:15:55 INFO  : Successfully done setting workspace for the tool. 
+11:15:56 INFO  : Platform repository initialization has completed.

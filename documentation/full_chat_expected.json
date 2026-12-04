@@ -1,0 +1,5034 @@
+[
+  {
+    "kind": "question",
+    "text": "Πως θα ανοιξω ενα pltform project  που εχω ηδη δημιουργησει στο vitis"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Θα ελέγξω τα βήματα για το Vitis, γιατί διαφέρουν ανάμεσα στο Classic και στο Unified IDE."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για να ανοίξεις ένα Platform Project που έχεις ήδη δημιουργήσει, άνοιξε το workspace μέσα στο οποίο το δημιούργησες."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν χρησιμοποιείς Vitis Classic (περιβάλλον Eclipse):"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πήγαινε File → Switch Workspace → Other…"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Διάλεξε τον φάκελο του αρχικού workspace, π.χ. C:\\Users\\plevri\\VitisWorkspace."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πάτησε Launch. Το platform θα εμφανιστεί στο Explorer."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν εμφανίζεται κλειστό, κάνε δεξί κλικ πάνω του → Open Project."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν το project βρίσκεται σε άλλον φάκελο, χρησιμοποίησε File → Import → General → Existing Projects into Workspace, επίλεξε τον φάκελό του και πάτησε Finish. Οδηγίες AMD για εισαγωγή projects"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν χρησιμοποιείς Vitis Unified IDE:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Από την αρχική οθόνη επίλεξε Open Workspace και άνοιξε το αρχικό workspace. Μπορείς επίσης να το ξεκινήσεις με:"
+  },
+  {
+    "kind": "code",
+    "text": "vitis -w \"C:\\Users\\plevri\\VitisWorkspace\"\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Οδηγίες AMD για άνοιγμα workspace"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ποια έκδοση Vitis χρησιμοποιείς, π.χ. 2022.2, 2023.2 ή 2024.2, και είναι Classic ή Unified;"
+  },
+  {
+    "kind": "question",
+    "text": "μου βγαζει αυτο αλλα εγω εχω ηδη δημιουργησει το platform project"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό που βλέπεις είναι η αρχική οθόνη Welcome του Vitis Classic, όχι κάποιο σφάλμα. Δεν χρειάζεται να ξαναδημιουργήσεις το platform."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πάτησε το Χ δίπλα στο “Welcome”, πάνω αριστερά."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στα αριστερά θα πρέπει να εμφανιστεί το Explorer με τα projects σου. Αν δεν εμφανίζεται, πήγαινε Window → Show View → Explorer."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν βρεις το platform σου, άνοιξέ το με διπλό κλικ. Αν είναι κλειστό: δεξί κλικ → Open Project."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν το Explorer είναι άδειο, έλεγξε το workspace: στην εικόνα έχεις ανοιχτό το VitisWorkspace_first. Αν είχες δημιουργήσει το platform σε άλλο workspace, πήγαινε File → Switch Workspace → Other… και διάλεξε εκείνον τον φάκελο."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν και πάλι δεν εμφανίζεται, στείλε μου εικόνα αφού κλείσεις το Welcome, για να δούμε το Explorer."
+  },
+  {
+    "kind": "question",
+    "text": "Λοιπόν, πήγα και άνοιξα το path αυτό"
+  },
+  {
+    "kind": "question",
+    "text": "στο vvitis"
+  },
+  {
+    "kind": "question",
+    "text": "και ο φακελος μέσα που αντιστοιχει σ εαυτό το path εχει μέσα αυτά,"
+  },
+  {
+    "kind": "question",
+    "text": ", αλλά δεν μου εμφανίζει κατι πέρα από αυτο στο vitis"
+  },
+  {
+    "kind": "question",
+    "text": ".  Και ούτε στον explorer εμφανίζει κατι"
+  },
+  {
+    "kind": "question",
+    "text": ".Έχω ανοίξει κάτι λάθος?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ναι — από τις εικόνες φαίνεται ότι επέλεξες τον φάκελο του project ως workspace, ένα επίπεδο πιο μέσα από εκεί που πρέπει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το base_project περιέχει τα .project, .cproject και platform.spr, άρα το platform σου υπάρχει. Ως workspace διάλεξε τον γονικό φάκελο:"
+  },
+  {
+    "kind": "code",
+    "text": "C:\\Users\\plevri\\VitisWorkspace\\VitisWorkspace_first\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Κάνε τα εξής:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "File → Switch Workspace → Other…"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Βάλε την παραπάνω διαδρομή, χωρίς το \\base_project στο τέλος."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πάτησε Launch και κλείσε την καρτέλα Welcome."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν το Explorer παραμένει άδειο, πρόσθεσε το υπάρχον project στο workspace:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "File → Import → General → Existing Projects into Workspace → Next."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο Select root directory, διάλεξε:"
+  },
+  {
+    "kind": "code",
+    "text": "C:\\Users\\plevri\\VitisWorkspace\\VitisWorkspace_first\\base_project\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επίλεξε το base_project που θα εμφανιστεί."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Άφησε ξετσεκαρισμένο το “Copy projects into workspace” και πάτησε Finish."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μετά θα πρέπει να εμφανιστεί το platform στο Explorer· άνοιξε το platform.spr με διπλό κλικ για τις ρυθμίσεις του."
+  },
+  {
+    "kind": "question",
+    "text": "Μπορείς να το κανεις εσυ για μένα?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Θα ελέγξω το workspace και το project σου και θα προσπαθήσω να το ανοίξω στο Vitis."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το base_project υπάρχει κανονικά και είναι ήδη καταχωρισμένο στο αρχικό workspace. Το Vitis έχει ανοίξει τον εσωτερικό φάκελο ως ξεχωριστό, άδειο workspace. Θα το γυρίσω στο σωστό."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Άνοιξα το σωστό workspace, αλλά το Explorer παραμένει άδειο. Θα κάνω εισαγωγή του υπάρχοντος base_project από τον φάκελό του."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έγινε. Άνοιξα το σωστό workspace και εισήγαγα το υπάρχον base_project."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τώρα εμφανίζεται στο Explorer και έχει ανοίξει το platform.spr με τις ρυθμίσεις του platform. Η αρχικοποίησή του ολοκληρώθηκε κανονικά."
+  },
+  {
+    "kind": "question",
+    "text": "Άρα τι εκανα λαθοε γω και δεν ανοιγε/"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Είχες επιλέξει τον φάκελο του project ως workspace:"
+  },
+  {
+    "kind": "code",
+    "text": "...\\VitisWorkspace_first\\base_project\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το σωστό workspace είναι ο γονικός φάκελος:"
+  },
+  {
+    "kind": "code",
+    "text": "...\\VitisWorkspace_first\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το Vitis αντιμετώπισε το base_project σαν νέο, άδειο workspace. Τα αρχεία σου υπήρχαν, αλλά δεν είχαν φορτωθεί ως project."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εγώ άνοιξα τον γονικό φάκελο και έκανα Import το υπάρχον base_project. Την επόμενη φορά επιλέγεις το VitisWorkspace_first και θα το βλέπεις κανονικά."
+  },
+  {
+    "kind": "question",
+    "text": "και μετα τι άλλο άνοιξες?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μετά το σωστό workspace, έκανα αυτά:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "File → Import."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επέλεξα Eclipse workspace or zip file → Next."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο Select root directory έβαλα τον φάκελο ...\\VitisWorkspace_first\\base_project."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ξετσέκαρα το Copy projects into workspace, επέλεξα το base_project και πάτησα Finish."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο Explorer άνοιξα το base_project και μέσα του το platform.spr — αυτό εμφανίζει τις ρυθμίσεις του platform."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν δημιούργησα νέο project· φόρτωσα αυτό που είχες ήδη."
+  },
+  {
+    "kind": "paragraph",
+    "text": "...\\VitisWorkspace_first\\base_project."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ξετσέκαρα το Copy projects into workspace, επέλεξα το base_project και πάτησα Finis"
+  },
+  {
+    "kind": "question",
+    "text": "Αυτο γιατι το ξεκλικαρες, νόμζα πως χριαζοταν"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το ξετσέκαρα επειδή το base_project βρισκόταν ήδη μέσα στο σωστό workspace. Χρειαζόταν μόνο να το καταχωρίσουμε στο Vitis για να εμφανιστεί στο Explorer."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το Copy projects into workspace χρειάζεται όταν θέλεις να αντιγράψεις ένα project από άλλη τοποθεσία, π.χ. από USB ή άλλον φάκελο, μέσα στο workspace σου."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στη δική σου περίπτωση χρησιμοποιήσαμε τα αρχεία εκεί που ήδη βρίσκονταν, οπότε δεν χρειαζόταν αντιγραφή."
+  },
+  {
+    "kind": "question",
+    "text": "οκ. Ο γενικότερος σκοπός της διπλωματικής μου είναι η σχεδίαση ενός ψηφιακού συστήματος πομποδέκτη και μελέτηη των συνθηκών μετάδωσεις.  προς το παρον σαν ενα μικρότερο task ο καθηγητής μου έχει δώσει να φτιάξω εναν tcp echo server,που απ ότι έχω καταλάβει είναι να στέλνω δεδομένα bits από τον υπολογιστή στο board και μετα αυτο να τα λαμβανει και να ττα ξαναστέλνει πίσω? Εάν δεν έχω καταλάβει και σωστα πες μου.  Λοιπόν, τώρα θέλω να φτιάξω τον TCP Echo Server. Έχω ένα board digilent ecllypse Z7 και θέλω να φτιάξω έναν tcp echo server. ο καθγητής μου εχει δωσει κάποιες λέξεις κλειδιά όπως tcp/ip connection, lwIP, free rtos. ωστοσο σχετικά με το rtos μίλησα με εναν σοιμφοιτητητ μου και μου είπε πως το zephyr ειναι το νεο πιο καλο αντί για το free rtos και δεν ξέρω όμως εαν το zwphyr ειναι κατάλληλο για την διπλωματικη η όχι. επίσης δενε χω καταλάβει τι ειναι καν το free rtos.Έχω τις ip για το board το to pc και το switch του εργαστηρθιου. δεν ξερω πως να προχωρησω παρακατω για να τον φτιαξω το tcoecho serrver"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Σωστά έχεις καταλάβει τη βασική λειτουργία του echo server. Θα ελέγξω τι υποστηρίζει το Eclypse Z7 και τι περιέχει το υπάρχον platform σου, ώστε να σου δώσω συγκεκριμένα επόμενα βήματα στο Vitis και να ξεκαθαρίσουμε πού χρειάζονται το lwIP και το FreeRTOS."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ναι, έχεις καταλάβει σωστά τον TCP Echo Server: ο υπολογιστής στέλνει δεδομένα στο board και το board επιστρέφει τα ίδια δεδομένα πίσω, μέσω μιας σύνδεσης TCP."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για παράδειγμα, στέλνεις Hello και περιμένεις να λάβεις Hello. Αργότερα μπορείς να στέλνεις και δυαδικά δεδομένα, όχι μόνο κείμενο. Το TCP μεταφέρει ροή από bytes: μία αποστολή δεν αντιστοιχεί απαραίτητα σε μία λήψη, οπότε ο client πρέπει να συνεχίζει να διαβάζει μέχρι να συγκεντρώσει όσα bytes περιμένει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τι είναι το lwIP και το FreeRTOS;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Είναι διαφορετικά κομμάτια του προγράμματος:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "lwIP: μια βιβλιοθήκη που υλοποιεί πρωτόκολλα δικτύου, όπως IP και TCP. Αναλαμβάνει τη δικτυακή επικοινωνία, ώστε να μη χρειάζεται να γράψεις εσύ το TCP."
+  },
+  {
+    "kind": "paragraph",
+    "text": "FreeRTOS: ένας μικρός πυρήνας λειτουργικού συστήματος για embedded συστήματα. Οργανώνει το πρόγραμμα σε εργασίες, τα λεγόμενα tasks, και αποφασίζει ποια εκτελείται κάθε στιγμή. Έτσι μπορεί μια εργασία να χειρίζεται την επικοινωνία και μια άλλη να επεξεργάζεται δεδομένα. Το «real time» αφορά τον έλεγχο του χρονισμού και των προτεραιοτήτων, όχι απλώς την ταχύτητα. Τεκμηρίωση FreeRTOS"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ένας echo server μπορεί να λειτουργήσει και χωρίς RTOS. Όμως, αφού ο καθηγητής σου ανέφερε το FreeRTOS και υπάρχει έτοιμο σχετικό παράδειγμα στο Vitis, προτείνω να ξεκινήσουμε με FreeRTOS + lwIP. Η AMD παρέχει συγκεκριμένα το template FreeRTOS lwIP Echo Server. Παραδείγματα AMD"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Και το Zephyr;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το «νεότερο και καλύτερο» δεν αρκεί για να επιλέξουμε λειτουργικό. Για τη δική σου εργασία μετράνε η υποστήριξη του board, των οδηγών Ethernet και η συμβατότητα με το περιβάλλον ανάπτυξης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για το συγκεκριμένο πρώτο βήμα, το FreeRTOS έχει πρακτικό πλεονέκτημα: το Vitis 2023.1 που έχεις εγκατεστημένο περιέχει ήδη το κατάλληλο template. Το επιβεβαίωσα στον υπολογιστή σου. Η επιλογή αυτή αρκεί για να ξεκινήσεις τη διπλωματική· δεν χρειάζεται να λύσεις τώρα την επιλογή λειτουργικού για ολόκληρο το μελλοντικό σύστημα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πού βρισκόμαστε με το δικό σου project;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έλεγξα το base_project και βρήκα:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επεξεργαστή ps7_cortexa9_0, δηλαδή τον ARM του Zynq."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Υπάρχον domain standalone, χωρίς RTOS."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ethernet controller και UART δηλωμένα στο BSP."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτή είναι καλή αφετηρία, αλλά μένει να επιβεβαιώσουμε στην πράξη τη σωστή λειτουργία του Ethernet στο board. Ο echo server θα εκτελείται ως πρόγραμμα C στον ARM· σε αυτό το στάδιο δεν χρειάζεται να γράψεις τον TCP server σε VHDL/Verilog."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τα επόμενα βήματα είναι συγκεκριμένα:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Προσθέτουμε FreeRTOS domain στο base_project, για τον ps7_cortexa9_0, με λειτουργικό freertos10_xilinx."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δημιουργούμε Application Project με όνομα π.χ. tcp_echo_server, επιλέγοντας αυτό το domain και το template FreeRTOS lwIP Echo Server."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ρυθμίζουμε IP του board, subnet mask και gateway. Αφού έχεις συγκεκριμένη IP για το board, θα ρυθμίσουμε στατική διεύθυνση αντί για DHCP."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Κάνουμε build και εκτελούμε την εφαρμογή στο board μέσω JTAG. Παρακολουθούμε τα μηνύματα εκκίνησης από το USB-UART."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Από τον υπολογιστή τρέχουμε έναν μικρό Python TCP client, στέλνουμε δεδομένα και ελέγχουμε ότι επιστρέφουν ίδια. Το εγκατεστημένο template ακούει αρχικά στη θύρα 7."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η IP διαχείρισης του switch συνήθως δεν χρειάζεται στον κώδικα. Δεν είναι απαραίτητα το gateway. Για απλή επικοινωνία στο ίδιο τοπικό δίκτυο, PC και board πρέπει να έχουν συμβατές IP/μάσκες και να βρίσκονται στο ίδιο VLAN."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Σχετικά με τη διπλωματική σου, αυτό το task θα επιβεβαιώσει ότι μπορείς να μεταφέρεις δεδομένα μεταξύ PC και board. Δεν μετρά από μόνο του τα σφάλματα ενός καναλιού μετάδοσης, επειδή το TCP χρησιμοποιεί επαναμεταδόσεις και παραδίδει τα δεδομένα με τη σωστή σειρά στην εφαρμογή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για να προχωρήσουμε στη ρύθμιση, στείλε μου:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "IP του board"
+  },
+  {
+    "kind": "paragraph",
+    "text": "IP του PC"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Subnet mask και gateway, αν σου έχουν δοθεί"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν το board και το PC είναι τώρα συνδεδεμένα στο switch και αν έχεις συνδέσει USB-JTAG και USB-UART."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν έχεις μόνο τις τρεις IP, στείλε τες όπως ακριβώς σου τις έδωσαν και θα ξεκαθαρίσουμε ποια χρησιμοποιείται πού."
+  },
+  {
+    "kind": "question",
+    "text": "μπορεις να τα φτιαξεις όλα τα παραπάνω?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Θα ετοιμάσω το FreeRTOS domain, τον TCP Echo Server και έναν Python client, και θα ελέγξω ότι γίνονται build. Για να ολοκληρώσω τη ρύθμιση δικτύου και τη δοκιμή στο board, χρειάζομαι τις διευθύνσεις του εργαστηρίου."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Κράτησα αντίγραφο ασφαλείας του platform και έκλεισα προσωρινά το Vitis για να προσθέσω το FreeRTOS domain. Εντόπισα και το έτοιμο παράδειγμα lwIP· θα προσαρμόσω τον echo server ώστε να χειρίζεται δυαδικά δεδομένα και επανασυνδέσεις."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Προς το παρόν δεν εμφανίζεται USB-UART του board στα Windows, οπότε η τελική δοκιμή ίσως χρειαστεί να περιμένει τη σύνδεσή του."
+  },
+  {
+    "kind": "question",
+    "text": "Στείλε την IP του board, την IP του PC, τη subnet mask και το gateway που σου έδωσαν (όσα γνωρίζεις). Είναι τώρα συνδεδεμένα το board και το PC στο switch, και το board με USB-JTAG/USB-UART στον υπολογιστή; είναι συνδεδεμένα ναι αλλά το board το έχω κλειστό. Να το ανοίξω?"
+  },
+  {
+    "kind": "question",
+    "text": "Attached image \"image.png\": \"C:\\Users\\plevri\\.t3\\userdata\\attachments\\c48491f1-1251-4299-bc77-0a9f2afe6ad1-d8f3d0ed-108a-42ab-8dea-1f15d9c58e22.png\""
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ναι, άνοιξε το board τώρα, με τα καλώδια Ethernet και USB συνδεδεμένα. Δεν χρειάζεται να ανοίξεις κάποιο πρόγραμμα· θα ελέγξω αν το αναγνωρίζουν τα Windows."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Από την εικόνα σου πήρα τις ρυθμίσεις: board 10.10.10.110, PC 10.10.10.101, μάσκα 255.255.255.0. Τις πέρασα στην εφαρμογή. Για την επικοινωνία τους στο ίδιο subnet δεν χρειάζεται gateway."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο κώδικας του server και ο Python client είναι έτοιμοι. Τώρα ελέγχω το build και αν είναι διαθέσιμη η σύνδεση JTAG."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το build ολοκληρώθηκε επιτυχώς και πέρασαν οι τέσσερις έλεγχοι του Python client. Το board εμφανίστηκε επίσης στο JTAG και το UART του είναι στη COM7."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Θα φορτώσω τώρα την εφαρμογή στο board και θα δοκιμάσω την πραγματική ανταλλαγή δεδομένων στη 10.10.10.110:7."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η εφαρμογή ξεκίνησε στο board και τυπώνει τις σωστές ρυθμίσεις στο UART. Η πρώτη δοκιμή TCP όμως έληξε χωρίς απάντηση. Ελέγχω την αρχικοποίηση του Ethernet και το link με το switch πριν προχωρήσω στις δοκιμές δεδομένων."
+  },
+  {
+    "kind": "question",
+    "text": "Το UART αναφέρει αποτυχία Ethernet autonegotiation (δεν έχει αποκατασταθεί το φυσικό link). Ανάβει ή αναβοσβήνει κάποιο LED στην υποδοχή Ethernet του Eclypse και στην αντίστοιχη θύρα του switch; Έλεγξε ότι το switch είναι αναμμένο και ότι το καλώδιο Ethernet του board είναι κουμπωμένο και στις δύο άκρες. ναι ειναιολα ενταξει"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αφού τα καλώδια και τα LED φαίνονται εντάξει, θα ελέγξω απευθείας την κατάσταση του Ethernet PHY μέσω JTAG. Έτσι θα δούμε αν το πρόβλημα είναι στη διαπραγμάτευση της σύνδεσης ή στην αρχικοποίησή της από το λογισμικό."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο έλεγχος του PHY δείχνει ότι το Ethernet link έχει πλέον αποκατασταθεί. Βρήκα όμως ότι το BSP που δημιουργήθηκε δεν ξεκινούσε την εργασία παρακολούθησης του link, οπότε η εφαρμογή δεν ανακάμπτει σωστά όταν η αρχική διαπραγμάτευση καθυστερεί."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πρόσθεσα αυτή την εργασία και ξανακάνω build για να ελέγξω τη διόρθωση στο board."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η διόρθωση περιλαμβάνει πλέον και προσαρμογή για τον Realtek PHY του Eclypse: διατηρεί ένα link που έχει ήδη διαπραγματευτεί και δίνει περισσότερο χρόνο στην αρχική σύνδεση. Το νέο build πέρασε. Το φόρτωσα στο board και ελέγχω την εκκίνηση και την απάντηση του server."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο server λειτουργεί πλέον στο πραγματικό board. Πέρασαν 72 δοκιμές TCP, με κείμενο, δυαδικά δεδομένα, blocks περίπου 65 KB και επανασυνδέσεις. Τα δεδομένα επέστρεψαν ίδια."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η σύνδεση Ethernet διαπραγματεύτηκε στα 100 Mbps. Ολοκληρώνω τον έλεγχο με ταυτόχρονους clients και αφήνω έτοιμες τις εντολές για τις επόμενες δοκιμές σου."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έτοιμο — ο TCP Echo Server λειτουργεί στο board σου, στη διεύθυνση 10.10.10.110:7."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έφτιαξα το FreeRTOS domain, την εφαρμογή lwIP, τον Python client και διόρθωσα την αρχικοποίηση του Ethernet PHY. Πέρασαν 80 ανταλλαγές δεδομένων, με δυαδικά δεδομένα, επανασυνδέσεις και τέσσερις ταυτόχρονους clients."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το Vitis είναι ανοιχτό με το project tcp_echo_server."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για να στείλεις μόνος σου ένα μήνυμα, άνοιξε PowerShell και εκτέλεσε:"
+  },
+  {
+    "kind": "code",
+    "text": "cd C:\\Users\\plevri\\VitisWorkspace\\VitisWorkspace_first\\echo_tools\n.\\echo_client.cmd 10.10.10.110 --message \"Hello\"\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το PASS σημαίνει ότι επέστρεψαν ακριβώς τα ίδια δεδομένα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έγραψα οδηγίες χρήσης και επανεκκίνησης. Αν κλείσεις το board, χρειάζεται ξανά φόρτωση με .\\run_board.cmd, επειδή η εφαρμογή φορτώθηκε προσωρινά μέσω JTAG."
+  },
+  {
+    "kind": "question",
+    "text": "εξήγησε μου αναλυτικά ενα ενα τα βηματα που εκανες. πως σκεφτηκεςνα ξεκινησεις τι εκανες τι προβληματα βρηκε πως τα ελυσες πως ελεγξες τηνλειτουργια πως εστησες το bittis, ρι συνδεσεις έλεγξες, όλα όλα όλαόλα"
+  },
+  {
+    "kind": "question",
+    "text": "εξήγησε μου αναλυτικά ενα ενα τα βηματα που εκανες. πως σκεφτηκεςνα ξεκινησεις τι εκανες τι προβληματα βρηκε πως τα ελυσες πως ελεγξες τηνλειτουργια πως εστησες το bittis, ρι συνδεσεις έλεγξες, όλα όλα όλαόλα και μετα γραψτα και σε ενα pdf file"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Θα εξηγήσω τη διαδικασία βήμα προς βήμα, από το άνοιγμα του workspace μέχρι τη δοκιμή στο board, και θα τη γράψω σε PDF. Πρώτα θα διαβάσω τα τελικά αρχεία και τα logs, ώστε να ξεχωρίσω ακριβώς τι άλλαξα, ποια προβλήματα εμφανίστηκαν και τι επιβεβαιώθηκε στις δοκιμές."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τα logs επιβεβαιώνουν δύο διαφορετικά θέματα στην εκκίνηση: η διαπραγμάτευση του PHY δεν ολοκληρωνόταν μέσα στο αρχικό timeout και το συγκεκριμένο BSP δεν ξεκινούσε αυτόματα την εργασία παρακολούθησης του link. Θα εξηγήσω και τα δύο, μαζί με τα αποδεικτικά που οδήγησαν στις διορθώσεις."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Θα ξεχωρίσω επίσης τις δοκιμές στον υπολογιστή από τις δοκιμές στο πραγματικό board, και θα διευκρινίσω τι αποδεικνύει καθεμία."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η αναφορά έχει γραφτεί σε 24 ενότητες: περιλαμβάνει τις συνδέσεις, τη ρύθμιση του Vitis, τη λειτουργία του κώδικα, τις αποτυχημένες προσπάθειες και τις διορθώσεις, καθώς και τις πραγματικές δοκιμές στο board."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το PDF δημιουργήθηκε. Ελέγχω τώρα ότι τα ελληνικά, οι πίνακες, οι εντολές και τα περιεχόμενα εμφανίζονται σωστά."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έγραψα την πλήρη διαδικασία σε PDF 18 σελίδων, με 24 ενότητες, διάγραμμα συνδέσεων, εντολές, προβλήματα, διορθώσεις και αποτελέσματα:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Κατέβασε τον αναλυτικό οδηγό σε PDF"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Παρακάτω σου εξηγώ τη διαδικασία βήμα προς βήμα, με τη σειρά που χρειάζεται για να την καταλάβεις."
+  },
+  {
+    "kind": "paragraph",
+    "text": "1. Πρώτα ξεκαθάρισα τι θέλουμε να κατασκευάσουμε"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο πρώτος στόχος ήταν συγκεκριμένος:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο υπολογιστής ανοίγει μία σύνδεση TCP με το board, στέλνει δεδομένα και το board επιστρέφει ακριβώς τα ίδια δεδομένα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για παράδειγμα:"
+  },
+  {
+    "kind": "code",
+    "text": "PC στέλνει:       Hello\nBoard επιστρέφει: Hello\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό ισχύει και για δυαδικά δεδομένα, όπως:"
+  },
+  {
+    "kind": "code",
+    "text": "00 FF 00 80\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν χρειάζεται τα δεδομένα να είναι κείμενο."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το πρόγραμμα του server εκτελείται στον ARM επεξεργαστή του Zynq. Σε αυτό το task δεν γράψαμε τον TCP server σε VHDL ή Verilog μέσα στο FPGA."
+  },
+  {
+    "kind": "paragraph",
+    "text": "2. Δεν ξεκίνησα δημιουργώντας νέο project από το μηδέν"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Είχες ήδη σημαντικά κομμάτια έτοιμα:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το hardware design που είχε δημιουργηθεί στο Vivado."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το hardware export, δηλαδή το αρχείο XSA."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το bitstream για το FPGA."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το platform project base_project."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επομένως, το πρώτο βήμα ήταν να ελέγξω αν μπορούσαμε να χρησιμοποιήσουμε αυτά που υπήρχαν."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν εγκατέστησα νέο Vitis και δεν ξαναέτρεξα synthesis ή implementation στο Vivado."
+  },
+  {
+    "kind": "paragraph",
+    "text": "3. Διόρθωσα το άνοιγμα του workspace"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το πρώτο πρόβλημα ήταν ότι είχες επιλέξει ως workspace τον φάκελο:"
+  },
+  {
+    "kind": "code",
+    "text": "...\\VitisWorkspace_first\\base_project\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτός είναι ο φάκελος του project."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το σωστό workspace ήταν:"
+  },
+  {
+    "kind": "code",
+    "text": "...\\VitisWorkspace_first\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το workspace είναι ο χώρος μέσα στον οποίο το Vitis κρατά τις καταχωρίσεις των projects και τις ρυθμίσεις του περιβάλλοντος."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Άνοιξα τον σωστό γονικό φάκελο. Επειδή το Explorer παρέμενε άδειο, έκανα:"
+  },
+  {
+    "kind": "code",
+    "text": "File → Import → Eclipse workspace or zip file\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επέλεξα τον φάκελο base_project και ολοκλήρωσα την εισαγωγή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Άφησα ξετσεκαρισμένο το Copy projects into workspace, επειδή τα αρχεία βρίσκονταν ήδη μέσα στο σωστό workspace."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έπειτα άνοιξα το platform.spr, που εμφανίζει τις ρυθμίσεις του platform."
+  },
+  {
+    "kind": "paragraph",
+    "text": "4. Έλεγξα τι περιγράφει το υπάρχον platform"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πριν προσθέσω λογισμικό δικτύου, έλεγξα ότι το hardware περιλαμβάνει τις απαραίτητες συσκευές."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επιβεβαίωσα:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Vitis Classic 2023.1."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επεξεργαστή ps7_cortexa9_0."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ethernet controller του Processing System."
+  },
+  {
+    "kind": "paragraph",
+    "text": "UART για τα μηνύματα του προγράμματος."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στα παραγόμενα hardware headers υπήρχε ένας Ethernet controller XEmacPs στη διεύθυνση 0xE000B000."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό είναι σημαντικό: ένα έτοιμο Ethernet παράδειγμα δεν μπορεί να λειτουργήσει αν το hardware που του δίνουμε δεν περιλαμβάνει κατάλληλο Ethernet controller."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Είδα επίσης ότι το υπάρχον κύριο domain ήταν standalone, δηλαδή χωρίς RTOS."
+  },
+  {
+    "kind": "paragraph",
+    "text": "5. Κράτησα αντίγραφο ασφαλείας"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πριν αλλάξω το platform, κράτησα ZIP αντίγραφο του base_project."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το αντίγραφο βρίσκεται στον φάκελο backups του workspace."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό μας δίνει συγκεκριμένη αρχική κατάσταση για επαναφορά ή σύγκριση. Δεν βασιζόμαστε μόνο στο ότι «θυμόμαστε τι αλλάξαμε»."
+  },
+  {
+    "kind": "paragraph",
+    "text": "6. Επέλεξα FreeRTOS μαζί με lwIP"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εδώ χρειάζεται να ξεχωρίσεις δύο διαφορετικούς ρόλους."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το FreeRTOS οργανώνει την εκτέλεση του προγράμματος σε εργασίες, τα λεγόμενα tasks. Διαχειρίζεται προτεραιότητες, αναμονές και συγχρονισμό."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το lwIP υλοποιεί τη δικτυακή επικοινωνία: IP, TCP, ARP και άλλα πρωτόκολλα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στη δική μας εφαρμογή:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το FreeRTOS εκτελεί και οργανώνει τις εργασίες."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το lwIP χειρίζεται το TCP/IP."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο δικός μας κώδικας διαβάζει και επιστρέφει δεδομένα μέσω sockets."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επέλεξα αυτή τη διαδρομή επειδή η εγκατάστασή σου περιείχε ήδη FreeRTOS BSP και έτοιμο FreeRTOS lwIP Echo Server template."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν δοκίμασα Zephyr. Επομένως δεν κάναμε σύγκριση για το ποιο λειτουργικό είναι γενικά καλύτερο. Επιλέξαμε τη διαδρομή που είχε άμεση υποστήριξη στο υπάρχον περιβάλλον σου."
+  },
+  {
+    "kind": "paragraph",
+    "text": "7. Πρόσθεσα νέο FreeRTOS domain"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν διέγραψα το υπάρχον standalone domain."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πρόσθεσα ένα δεύτερο domain:"
+  },
+  {
+    "kind": "code",
+    "text": "Όνομα:       freertos_domain\nΕπεξεργαστής: ps7_cortexa9_0\nΛειτουργικό: freertos10_xilinx\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ένα domain περιγράφει τον συνδυασμό:"
+  },
+  {
+    "kind": "code",
+    "text": "Επεξεργαστής + λειτουργικό + BSP/βιβλιοθήκες\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το BSP είναι το σύνολο οδηγών, headers και ρυθμίσεων που επιτρέπουν στο λογισμικό να χρησιμοποιεί το συγκεκριμένο hardware."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τα δύο domains είναι εναλλακτικά περιβάλλοντα ανάπτυξης για το ίδιο core. Δεν σημαίνει ότι τα δύο προγράμματα τρέχουν ταυτόχρονα στον ίδιο ARM."
+  },
+  {
+    "kind": "paragraph",
+    "text": "8. Τη δημιουργία την αυτοματοποίησα με XSCT"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τα επόμενα βήματα δεν έγιναν όλα με χειροκίνητα κλικ."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Χρησιμοποίησα το XSCT, το εργαλείο εντολών της Xilinx/AMD, με Tcl scripts."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Οι βασικές ενέργειες ήταν:"
+  },
+  {
+    "kind": "code",
+    "text": "platform active base_project\n\ndomain create -name freertos_domain \\\n    -os freertos10_xilinx \\\n    -proc ps7_cortexa9_0\n\ndomain active freertos_domain\n\nbsp setlib -name lwip213\nbsp config api_mode SOCKET_API\nbsp config lwip_dhcp false\nbsp config stdin ps7_uart_0\nbsp config stdout ps7_uart_0\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Με αυτές τις ρυθμίσεις:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Προστέθηκε η βιβλιοθήκη lwIP."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επιλέχθηκε η χρήση sockets."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Απενεργοποιήθηκε το DHCP για να χρησιμοποιήσουμε στατική IP."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τα μηνύματα της εφαρμογής κατευθύνθηκαν στην UART0."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αύξησα επίσης τη δυναμική μνήμη του FreeRTOS από 64 KiB σε 256 KiB, για τις εργασίες δικτύου και τους clients."
+  },
+  {
+    "kind": "paragraph",
+    "text": "9. Δημιούργησα την εφαρμογή από το υπάρχον template"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Χρησιμοποίησα το template:"
+  },
+  {
+    "kind": "code",
+    "text": "FreeRTOS lwIP Echo Server\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δημιουργήθηκαν:"
+  },
+  {
+    "kind": "code",
+    "text": "tcp_echo_server\ntcp_echo_server_system\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το πρώτο περιέχει την εφαρμογή C και παράγει το εκτελέσιμο ELF."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το δεύτερο είναι το system project που συγκεντρώνει τα στοιχεία του συστήματος."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το template ήταν η αφετηρία. Στη συνέχεια προσάρμοσα τον κώδικα για τη δική σου χρήση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "10. Έλεγξα τις τρεις διαφορετικές συνδέσεις"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό είναι ιδιαίτερα σημαντικό, γιατί καθεμία εξυπηρετεί διαφορετική λειτουργία."
+  },
+  {
+    "kind": "cell",
+    "text": "Σύνδεση"
+  },
+  {
+    "kind": "cell",
+    "text": "Χρήση"
+  },
+  {
+    "kind": "cell",
+    "text": "Ethernet"
+  },
+  {
+    "kind": "cell",
+    "text": "Μεταφέρει τα δεδομένα TCP μεταξύ PC και board μέσω switch."
+  },
+  {
+    "kind": "cell",
+    "text": "USB–JTAG"
+  },
+  {
+    "kind": "cell",
+    "text": "Φορτώνει και εκκινεί το πρόγραμμα και επιτρέπει debugging."
+  },
+  {
+    "kind": "cell",
+    "text": "USB–UART"
+  },
+  {
+    "kind": "cell",
+    "text": "Εμφανίζει τα μηνύματα εκκίνησης και τα σφάλματα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αρχικά το board ήταν κλειστό και δεν εμφανιζόταν η σειριακή του θύρα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Όταν το άνοιξες, εντόπισα:"
+  },
+  {
+    "kind": "code",
+    "text": "JTAG: Digilent Eclypse Z7\nSerial: 210393AD763CA\n\nUART: COM7\nΡυθμίσεις: 115200 baud, 8N1\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν επέλεξα τυχαία τη COM7. Συνέκρινα τα αναγνωριστικά των USB interfaces με το JTAG serial."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Υπήρχαν και άλλες σειριακές θύρες και άλλο Xilinx cable. Το script περιορίστηκε στο συγκεκριμένο Eclypse, ώστε να μη φορτωθεί κατά λάθος άλλη συσκευή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "11. Πέρασα τις σωστές διευθύνσεις δικτύου"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Από την εικόνα σου πήρα:"
+  },
+  {
+    "kind": "code",
+    "text": "PC:          10.10.10.101\nBoard:       10.10.10.110\nSubnet mask: 255.255.255.0\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ρύθμισα:"
+  },
+  {
+    "kind": "code",
+    "text": "Gateway: 0.0.0.0\nTCP port: 7\nMAC: 02:00:00:00:00:6e\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν χρειαζόμασταν gateway για την επικοινωνία των δύο συσκευών στο ίδιο subnet."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η IP διαχείρισης του switch δεν είναι αυτομάτως gateway."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Οι τιμές βρίσκονται στο network_config.h."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν άλλαξα τις ρυθμίσεις δικτύου των Windows ή του switch."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η MAC είναι τοπικά εκχωρημένη για τη δοκιμή· δεν τη διάβασα από το εργοστασιακό αναγνωριστικό του board. Αν προστεθούν άλλα boards, πρέπει να έχουν διαφορετικές IP και MAC."
+  },
+  {
+    "kind": "paragraph",
+    "text": "12. Έστησα τη διαδικασία εκκίνησης της εφαρμογής"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η εκκίνηση υλοποιείται στο main.c."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η βασική ακολουθία είναι:"
+  },
+  {
+    "kind": "code",
+    "text": "Reset του Ethernet PHY\n        ↓\nΔημιουργία startup task\n        ↓\nΈναρξη scheduler του FreeRTOS\n        ↓\nΑρχικοποίηση lwIP\n        ↓\nΡύθμιση Ethernet interface\n        ↓\nΈναρξη εργασιών λήψης και παρακολούθησης link\n        ↓\nΑναμονή για ενεργό Ethernet link\n        ↓\nΈναρξη TCP listener\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το reset του PHY γίνεται μέσω του MIO9."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δημιουργούνται διαφορετικές εργασίες για τη λήψη Ethernet δεδομένων, την παρακολούθηση του link και την εξυπηρέτηση TCP συνδέσεων."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στον συγκεκριμένο ARM core αυτές οι εργασίες εναλλάσσονται υπό τον scheduler του FreeRTOS."
+  },
+  {
+    "kind": "paragraph",
+    "text": "13. Προσάρμοσα τον ίδιο τον echo server"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η λειτουργία του server βρίσκεται στο echo.c."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο listener:"
+  },
+  {
+    "kind": "code",
+    "text": "Δημιουργεί TCP socket\n        ↓\nΚάνει bind στη θύρα 7\n        ↓\nΚάνει listen\n        ↓\nΠεριμένει σύνδεση με accept\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Κάθε νέα σύνδεση αποκτά δικό της socket και δικό της worker task."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο worker:"
+  },
+  {
+    "kind": "code",
+    "text": "Λαμβάνει δεδομένα\n        ↓\nΕπιστρέφει όλα τα bytes που έλαβε\n        ↓\nΕπαναλαμβάνει μέχρι να κλείσει η σύνδεση\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έβαλα όριο τεσσάρων ταυτόχρονων clients, με counting semaphore."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Όταν ένας client αποσυνδέεται, η θέση του ελευθερώνεται και μπορεί να χρησιμοποιηθεί ξανά."
+  },
+  {
+    "kind": "paragraph",
+    "text": "14. Διόρθωσα περιορισμούς του αρχικού παραδείγματος"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το αρχικό template δεν ήταν ιδανικό για επαναλαμβανόμενη εργαστηριακή χρήση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Είχε συνολικό μετρητή συνδέσεων και σταματούσε να δέχεται νέες αφού έφτανε τις οκτώ."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επίσης αντιμετώπιζε τη λέξη quit ως ειδική εντολή κλεισίματος."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τα άλλαξα ώστε:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Να επιτρέπονται επανασυνδέσεις χωρίς εκείνο το συνολικό όριο."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το quit να επιστρέφεται κανονικά ως δεδομένα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Να υποστηρίζονται δυαδικά δεδομένα, ακόμη και bytes 00."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Να επιστρέφονται όλα τα bytes ακόμη και αν μία αποστολή ολοκληρωθεί μερικώς."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Να απελευθερώνονται sockets, μνήμη και θέσεις clients μετά το τέλος τους."
+  },
+  {
+    "kind": "paragraph",
+    "text": "15. Έγραψα τον Python client για να έχουμε πραγματικό έλεγχο"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο client βρίσκεται στο echo_client.py."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν αρκεί να συνδεθεί επιτυχώς ο PC. Πρέπει να ελέγξουμε ότι επιστρέφουν σωστά τα δεδομένα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο client:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Συνδέεται στη διεύθυνση του board."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στέλνει δεδομένα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Συγκεντρώνει τις απαντήσεις."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Συγκρίνει τα επιστρεφόμενα bytes με τα αρχικά."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εμφανίζει PASS μόνο αν ο έλεγχος πετύχει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το TCP είναι ροή bytes. Ένα send δεν αντιστοιχεί απαραίτητα σε ένα recv."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γι’ αυτό ο client συνεχίζει να διαβάζει μέχρι να συγκεντρώσει όσα bytes περιμένει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για μεγάλα payloads στέλνει και διαβάζει σε blocks, ώστε να μη γεμίσουν τα buffers και προς τις δύο κατευθύνσεις."
+  },
+  {
+    "kind": "paragraph",
+    "text": "16. Έκανα build και έλεγξα το πραγματικό εκτελέσιμο"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το build δημιουργεί:"
+  },
+  {
+    "kind": "code",
+    "text": "tcp_echo_server/Debug/tcp_echo_server.elf\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εδώ χρειάζεται διάκριση:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το .bit ρυθμίζει το FPGA."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το .elf είναι το πρόγραμμα που εκτελείται στον ARM."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το XSA περιγράφει το hardware προς το περιβάλλον ανάπτυξης λογισμικού."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Βρήκα ότι σε ορισμένες αποτυχημένες προσπάθειες η εντολή XSCT επέστρεφε χωρίς να μεταφέρει σωστά την αποτυχία του compiler ως Tcl exception."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επομένως πρόσθεσα έλεγχο του πραγματικού exit status του make."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έλεγξα επίσης ότι το τελικό ELF περιείχε τη νέα προσαρμογή του PHY. Δεν αρκούσε να υπάρχει κάποιο παλιό ELF στον φάκελο."
+  },
+  {
+    "kind": "paragraph",
+    "text": "17. Φόρτωσα το πρόγραμμα στο board μέσω JTAG"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η ακολουθία ήταν:"
+  },
+  {
+    "kind": "code",
+    "text": "Σύνδεση στον hw_server\n        ↓\nΕπιλογή του συγκεκριμένου Eclypse\n        ↓\nSystem reset\n        ↓\nΦόρτωση bitstream\n        ↓\nΑρχικοποίηση PS και DDR\n        ↓\nΦόρτωση ELF\n        ↓\nΕκκίνηση ARM\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η αρχικοποίηση PS/DDR έγινε με το υπάρχον ps7_init.tcl του hardware export."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο hw_server χρησιμοποιεί τη θύρα 3121 στον υπολογιστή. Αυτή δεν έχει σχέση με τη θύρα 7 του echo server στο board."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν έγραψα την εφαρμογή σε flash ή SD."
+  },
+  {
+    "kind": "paragraph",
+    "text": "18. Το βασικό πρόβλημα εμφανίστηκε στην αρχικοποίηση Ethernet"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η πρώτη πραγματική εκτέλεση έδειχνε σωστές IP, αλλά ο client έκανε timeout."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο UART εμφανίζονταν:"
+  },
+  {
+    "kind": "code",
+    "text": "Waiting for PHY to complete autonegotiation.\nAuto negotiation error\nPhy setup error\nPhy setup failure init_emacps\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το autonegotiation είναι η διαδικασία με την οποία ο PHY του board και η θύρα του switch συμφωνούν την Ethernet σύνδεση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Άρα το πρόβλημα εμφανιζόταν πριν φτάσουμε στην κανονική ανταλλαγή TCP δεδομένων."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έλεγξα την κατάσταση του adapter του PC και σου ζήτησα επιβεβαίωση για τροφοδοσία, καλώδια και LED."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Όταν επιβεβαίωσες ότι ήταν εντάξει, συνέχισα με έλεγχο του ίδιου του hardware."
+  },
+  {
+    "kind": "paragraph",
+    "text": "19. Έκανα διάγνωση μέσω JTAG, αντί να αλλάζω τυχαία IP"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Διάβασα τους MDIO καταχωρητές του PHY."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Οι αναγνώσεις έδειξαν ότι ο Realtek PHY ήταν προσβάσιμος και ότι το link μπορούσε να έχει ολοκληρωθεί, ενώ ο driver είχε ήδη αναφέρει αποτυχία αρχικοποίησης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έλεγξα επίσης ότι το xTickCount του FreeRTOS αυξανόταν και ότι ο timer λειτουργούσε."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό απέκλεισε την υπόθεση ενός γενικού παγώματος του scheduler."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν μετρήσαμε ανεξάρτητα την ακριβή αιτία της καθυστέρησης του switch. Το τεκμηριωμένο εύρημα ήταν η διαφορά μεταξύ της αποτυχίας που ανέφερε η αρχικοποίηση και της κατάστασης που έδειχναν αργότερα οι καταχωρητές του PHY."
+  },
+  {
+    "kind": "paragraph",
+    "text": "20. Έκανα δύο στοχευμένες διορθώσεις για το Ethernet"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η πρώτη ήταν η παρακολούθηση του link."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο συγκεκριμένο παραγόμενο BSP δεν ξεκινούσε αυτόματα η εργασία link_detect_thread. Πρόσθεσα ρητά την εκκίνησή της στην εφαρμογή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πρόσθεσα επίσης ανανέωση της αρχικής κατάστασης link και αναμονή πριν ξεκινήσει ο listener."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η δεύτερη ήταν η προσαρμογή της Realtek αρχικοποίησης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο eclypse_phy.c:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Διατηρείται ένα ήδη ολοκληρωμένο link."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αποφεύγεται η άσκοπη επανεκκίνησή του."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η αρχική διαπραγμάτευση έχει περιθώριο έως 30 δευτερόλεπτα αντί για το αρχικό σύντομο timeout."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η αλλαγή έμεινε μέσα στο project, με διατήρηση της αρχικής άδειας του module. Δεν άλλαξα το εγκατεστημένο SDK."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μετά τη διόρθωση εμφανίστηκε:"
+  },
+  {
+    "kind": "code",
+    "text": "autonegotiation complete\nlink speed for phy address 1: 100\nREADY: TCP echo server listening on 10.10.10.110:7\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τα 100 Mbps ήταν η διαπραγματευμένη ταχύτητα της συγκεκριμένης σύνδεσης, όχι μέτρηση του throughput της εφαρμογής."
+  },
+  {
+    "kind": "paragraph",
+    "text": "21. Διόρθωσα και μικρότερα προβλήματα των εργαλείων"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στην πορεία εμφανίστηκαν επίσης:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μη υποστηριζόμενη μορφή εντολής bsp list-params."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Λανθασμένο quoting σε φίλτρο επιλογής στόχου JTAG."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ελλιπή include paths για headers του lwIP."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Compiler errors κατά την πρώτη ενσωμάτωση του PHY module."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Παλιότερα κόκκινα error markers στο Vitis."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πρόβλημα κωδικοποίησης σε log που αναμίγνυε UTF-16 και UTF-8."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τα διόρθωσα και επανέλεγξα το τελικό build."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτά καταγράφονται αναλυτικά στο PDF. Δεν ήταν όλα σφάλματα του board ή του TCP· αρκετά αφορούσαν τη διαδικασία ανάπτυξης στον υπολογιστή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "22. Έλεγξα πρώτα ότι λειτουργεί σωστά ο ίδιος ο client"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έτρεξα τέσσερις τοπικές δοκιμές στον PC:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Απαντήσεις που στέλνονται σε μικρότερα τμήματα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πολλές επανασυνδέσεις."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εσκεμμένα αλλοιωμένα δεδομένα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πρόωρο κλείσιμο σύνδεσης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στις δύο τελευταίες περιπτώσεις ελέγχθηκε ότι ο client εντοπίζει την αποτυχία, αντί να εμφανίζει ψευδώς PASS."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτές οι δοκιμές ελέγχουν τον client. Δεν αντικαθιστούν τις δοκιμές στο πραγματικό board."
+  },
+  {
+    "kind": "paragraph",
+    "text": "23. Μετά έκανα τις πραγματικές δοκιμές στο Eclypse"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η πρώτη απλή μεταφορά ήταν:"
+  },
+  {
+    "kind": "code",
+    "text": "Hello Eclypse Z7!\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επέστρεψε σωστά."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έπειτα εκτέλεσα έξι περιπτώσεις επί δώδεκα επαναλήψεις:"
+  },
+  {
+    "kind": "cell",
+    "text": "Περίπτωση"
+  },
+  {
+    "kind": "cell",
+    "text": "Payload"
+  },
+  {
+    "kind": "cell",
+    "text": "Κενή ροή"
+  },
+  {
+    "kind": "cell",
+    "text": "0 bytes"
+  },
+  {
+    "kind": "cell",
+    "text": "Ελάχιστη μεταφορά"
+  },
+  {
+    "kind": "cell",
+    "text": "a"
+  },
+  {
+    "kind": "cell",
+    "text": "Σύντομο κείμενο"
+  },
+  {
+    "kind": "cell",
+    "text": "Hi"
+  },
+  {
+    "kind": "cell",
+    "text": "Παλιά ειδική εντολή"
+  },
+  {
+    "kind": "cell",
+    "text": "quit"
+  },
+  {
+    "kind": "cell",
+    "text": "Δυαδικά δεδομένα"
+  },
+  {
+    "kind": "cell",
+    "text": "00 FF 00 80"
+  },
+  {
+    "kind": "cell",
+    "text": "Μεγαλύτερο payload"
+  },
+  {
+    "kind": "cell",
+    "text": "65.792 bytes"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πέρασαν και οι 72 περιπτώσεις."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Οι περιπτώσεις με 0 bytes ελέγχουν σύνδεση και καθαρό κλείσιμο, όχι μεταφορά μη κενού payload."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μετά έτρεξα τέσσερις ταυτόχρονους workers. Καθένας έκανε δύο συνδέσεις των 262.144 bytes."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πέρασαν οκτώ επιπλέον ανταλλαγές, συνολικά 2 MiB payload, και το αντίστοιχο echo πίσω."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έτσι προέκυψαν οι 80 καταγεγραμμένες περιπτώσεις: 72 διαδοχικές και 8 από τους ταυτόχρονους workers."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επιπλέον επιβεβαίωσα:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Απάντηση στο ping."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Σωστή αντιστοίχιση IP–MAC στον ARP πίνακα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επιτυχημένο build από το Vitis GUI."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επιτυχημένη επαναφόρτωση με το τελικό script και νέα μεταφορά δεδομένων."
+  },
+  {
+    "kind": "paragraph",
+    "text": "24. Τι σημαίνει αυτό για τη διπλωματική σου"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έχουμε πλέον επιβεβαιωμένη επικοινωνία:"
+  },
+  {
+    "kind": "code",
+    "text": "PC → Ethernet → board → Ethernet → PC\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν έχουμε ακόμη υλοποιήσει διαμόρφωση, αποδιαμόρφωση, RF μετάδοση ή μέτρηση BER καναλιού."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το σωστό TCP echo δεν μετρά από μόνο του τα ακατέργαστα σφάλματα ενός καναλιού, επειδή το TCP χρησιμοποιεί μηχανισμούς όπως οι αναμεταδόσεις."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επίσης δεν δοκιμάσαμε ακόμη hotplug καλωδίου, λειτουργία πολλών ωρών, μέγιστο throughput ή αυτόνομη εκκίνηση από SD/flash."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το επόμενο χρήσιμο βήμα για εσένα είναι να αναπαράγεις τη λειτουργία μόνος σου:"
+  },
+  {
+    "kind": "code",
+    "text": "cd C:\\Users\\plevri\\VitisWorkspace\\VitisWorkspace_first\\echo_tools\n\n.\\run_board.cmd\n\n.\\echo_client.cmd 10.10.10.110 --message \"Hello\" --timeout 40\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν αλλάξεις κώδικα, προηγείται:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\build_echo.cmd\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η πλήρης καταγραφή, μαζί με το διάγραμμα, το γλωσσάρι και τον χάρτη των αρχείων, βρίσκεται στον οδηγό PDF."
+  },
+  {
+    "kind": "question",
+    "text": "αρα το pdf περιέχει όλα όλα οσα μπυ εξηγησες παραπάνω αναλυτικα?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ναι. Το PDF των 18 σελίδων καλύπτει όλα τα βήματα που εξήγησα παραπάνω, σε 24 ενότητες, με περισσότερες λεπτομέρειες σε αρκετά σημεία."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Περιλαμβάνει τις συνδέσεις, τη ρύθμιση του Vitis, FreeRTOS/lwIP, τη λειτουργία server και client, τα προβλήματα και τις διορθώσεις, τις δοκιμές και τις εντολές επανάληψης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν είναι λέξη προς λέξη αντίγραφο της συνομιλίας ούτε περιέχει ολόκληρο τον πηγαίο κώδικα· περιέχει την αναλυτική εξήγηση και παραπομπές στα αντίστοιχα αρχεία."
+  },
+  {
+    "kind": "question",
+    "text": "μην κανεις καμι ααλλαγη προς το παρον σε οτι εχεις φτιάξει. Πάμε να με βοηθήσεις να καταλάβω λίγο. Εδώ πέρα ήθελα να σε ρωτήσω, έχεις φτιάξει ένα applicaion project tcp_echo_server και εχεις χρησιμοποιήσει το base_project platform με το design_1_wrapper.xsa ? εξηγησε μου εδώ στην φωτογραφία τι πρεπει να καταλαβαινω απο αυτα που βλέπω."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ναι, σωστά: δημιούργησα το Application Project tcp_echo_server, το οποίο χρησιμοποιεί το platform base_project, και το platform βασίζεται στο hardware που περιγράφει το design_1_wrapper.xsa. Η εφαρμογή χρησιμοποιεί συγκεκριμένα το freertos_domain αυτού του platform."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν κάνω καμία αλλαγή. Πάμε να διαβάσουμε την εικόνα από πάνω προς τα κάτω."
+  },
+  {
+    "kind": "paragraph",
+    "text": "1. Το base_project πάνω αριστερά είναι το Platform Project"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό περιγράφει πάνω σε ποιο hardware μπορεί να εκτελεστεί το λογισμικό μας και ποια περιβάλλοντα λογισμικού διαθέτουμε."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το βασικό περιεχόμενό του προέρχεται από το XSA που εξήγαγες από το Vivado."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το XSA μεταφέρει πληροφορίες όπως:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ποιος επεξεργαστής υπάρχει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ποια περιφερειακά υπάρχουν, π.χ. Ethernet και UART."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ποιες διευθύνσεις μνήμης χρησιμοποιούν."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πώς έχει διαμορφωθεί το Processing System."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το Vitis χρειάζεται αυτές τις πληροφορίες για να δημιουργήσει τους κατάλληλους οδηγούς και τις ρυθμίσεις του λογισμικού."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το platform επομένως δεν είναι ο echo server. Είναι η βάση πάνω στην οποία κατασκευάζεται ο echo server."
+  },
+  {
+    "kind": "paragraph",
+    "text": "2. Στο κέντρο βλέπεις τις ρυθμίσεις αυτού του platform"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έχεις ανοιχτό το platform.spr."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γι’ αυτό δεξιά γράφει:"
+  },
+  {
+    "kind": "code",
+    "text": "Platform: base_project\nName: base_project\nHardware Specification: design_1_wrapper.xsa\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το Hardware Specification επιβεβαιώνει ότι αυτό το platform χρησιμοποιεί το συγκεκριμένο XSA."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν σημαίνει ότι το XSA εκτελείται στο board. Είναι η περιγραφή του hardware που χρησιμοποιεί το Vitis για την ανάπτυξη του λογισμικού."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Σε αυτή τη φωτογραφία λοιπόν δεν κοιτάς τον κώδικα του server. Κοιτάς τις ρυθμίσεις της πλατφόρμας του."
+  },
+  {
+    "kind": "paragraph",
+    "text": "3. Το ps7_cortexa9_0 είναι ο επεξεργαστής που χρησιμοποιούμε"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο μικρό δέντρο στο κέντρο βλέπεις:"
+  },
+  {
+    "kind": "code",
+    "text": "base_project\n    ps7_cortexa9_0\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το ps7_cortexa9_0 είναι ο πρώτος ARM Cortex-A9 πυρήνας του Zynq."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εκεί εκτελείται το πρόγραμμα C του TCP Echo Server."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το Zynq συνδυάζει:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "PS — Processing System: τους ARM επεξεργαστές και τα περιφερειακά τους."
+  },
+  {
+    "kind": "paragraph",
+    "text": "PL — Programmable Logic: το προγραμματιζόμενο λογικό τμήμα, δηλαδή το FPGA."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η εφαρμογή μας εκτελείται στον ARM του PS."
+  },
+  {
+    "kind": "paragraph",
+    "text": "4. Κάτω από τον επεξεργαστή βλέπεις τα domains"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στη φωτογραφία υπάρχουν τρία:"
+  },
+  {
+    "kind": "code",
+    "text": "zynq_fsbl\nstandalone on ps7_cortexa9_0\nfreertos_domain\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ένα domain είναι οι ρυθμίσεις ενός συγκεκριμένου περιβάλλοντος λογισμικού για έναν επεξεργαστή. Περιλαμβάνει, μεταξύ άλλων, την επιλογή λειτουργικού συστήματος και το BSP."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τα συγκεκριμένα σημαίνουν:"
+  },
+  {
+    "kind": "cell",
+    "text": "Αυτό που βλέπεις"
+  },
+  {
+    "kind": "cell",
+    "text": "Τι είναι"
+  },
+  {
+    "kind": "cell",
+    "text": "zynq_fsbl"
+  },
+  {
+    "kind": "cell",
+    "text": "Περιβάλλον για το First Stage Boot Loader, δηλαδή λογισμικό αρχικής εκκίνησης του συστήματος."
+  },
+  {
+    "kind": "cell",
+    "text": "standalone on ps7_cortexa9_0"
+  },
+  {
+    "kind": "cell",
+    "text": "Το υπάρχον περιβάλλον χωρίς RTOS, για εφαρμογές bare-metal."
+  },
+  {
+    "kind": "cell",
+    "text": "freertos_domain"
+  },
+  {
+    "kind": "cell",
+    "text": "Το περιβάλλον με FreeRTOS που πρόσθεσα για την εφαρμογή μας."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η ύπαρξη πολλών domains δεν σημαίνει ότι εκτελούνται όλα ταυτόχρονα στο board. Είναι διαθέσιμες επιλογές για την κατασκευή εφαρμογών."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για τον echo server επιλέξαμε το freertos_domain."
+  },
+  {
+    "kind": "paragraph",
+    "text": "5. Το Board Support Package κάτω από κάθε domain είναι το BSP του"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το BSP περιλαμβάνει τους οδηγούς, τα headers και τις βασικές ρυθμίσεις που χρειάζεται το λογισμικό για αυτό το hardware και αυτό το λειτουργικό."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για παράδειγμα, επιτρέπει στο πρόγραμμά μας να χρησιμοποιεί:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Την UART για μηνύματα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τον Ethernet controller."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Timers και interrupts."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τις υπηρεσίες του FreeRTOS, στο αντίστοιχο domain."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Κάθε domain έχει δικό του BSP, επειδή οι ανάγκες μιας standalone εφαρμογής και μιας εφαρμογής FreeRTOS διαφέρουν."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο δικό μας FreeRTOS BSP προσθέσαμε και ρυθμίσαμε τη βιβλιοθήκη lwIP για το TCP/IP."
+  },
+  {
+    "kind": "paragraph",
+    "text": "6. Το tcp_echo_server_system [base_project] είναι το System Project"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Κάτω από το platform, στο Explorer, βλέπεις:"
+  },
+  {
+    "kind": "code",
+    "text": "tcp_echo_server_system [base_project]\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό είναι ένα project που οργανώνει τη σύνδεση της εφαρμογής με το platform και τα σχετικά στοιχεία του συστήματος."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το [base_project] δίπλα του σου λέει:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "«Αυτό το system project χρησιμοποιεί το platform base_project»."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μέσα του βρίσκεται η εφαρμογή μας."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν είναι δεύτερος echo server και δεν είναι δεύτερο λειτουργικό σύστημα. Είναι το οργανωτικό επίπεδο του Vitis για το συγκεκριμένο σύστημα εφαρμογής."
+  },
+  {
+    "kind": "paragraph",
+    "text": "7. Το tcp_echo_server [freertos_domain] είναι το Application Project"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό είναι το πρόγραμμα που δημιουργήσαμε:"
+  },
+  {
+    "kind": "code",
+    "text": "tcp_echo_server [freertos_domain]\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το [freertos_domain] σου λέει:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "«Αυτή η εφαρμογή χτίζεται για το FreeRTOS domain»."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εδώ βρίσκονται τα αρχεία C της εφαρμογής, όπως:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "main.c: αρχικοποίηση και εκκίνηση δικτύου/εργασιών."
+  },
+  {
+    "kind": "paragraph",
+    "text": "echo.c: αποδοχή TCP συνδέσεων και επιστροφή δεδομένων."
+  },
+  {
+    "kind": "paragraph",
+    "text": "network_config.h: IP, μάσκα, MAC και θύρα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στη φωτογραφία η εφαρμογή είναι συμπτυγμένη. Αν ανοίξεις το βελάκι δίπλα της και μετά τον φάκελο src, θα δεις τον κώδικα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "8. Τα Debug και Release είναι επιλογές build"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Κάτω αριστερά, στο Assistant, βλέπεις ξανά τα ίδια projects, μαζί με:"
+  },
+  {
+    "kind": "code",
+    "text": "Debug\nRelease\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το Assistant προσφέρει ενέργειες πάνω στα projects· δεν δείχνει διαφορετικά αντίγραφα των εφαρμογών."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τα Debug και Release είναι διαφορετικές ρυθμίσεις μεταγλώττισης:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Debug: για ανάπτυξη και debugging, με πληροφορίες που βοηθούν να εξετάζουμε τον κώδικα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Release: συνήθως για πιο βελτιστοποιημένη τελική εκτέλεση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εμείς χρησιμοποιήσαμε το Debug build."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η ένδειξη Debug δεν σημαίνει από μόνη της ότι το πρόγραμμα τρέχει τώρα ή ότι υπάρχει ενεργή σύνδεση debugging."
+  },
+  {
+    "kind": "paragraph",
+    "text": "9. Οι υπόλοιποι φάκελοι του platform είναι υποστηρικτικά αρχεία"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο πάνω αριστερό δέντρο:"
+  },
+  {
+    "kind": "cell",
+    "text": "Φάκελος"
+  },
+  {
+    "kind": "cell",
+    "text": "Βασικός ρόλος"
+  },
+  {
+    "kind": "cell",
+    "text": "hw"
+  },
+  {
+    "kind": "cell",
+    "text": "Hardware αρχεία που χρησιμοποιεί το platform."
+  },
+  {
+    "kind": "cell",
+    "text": "ps7_cortexa9_0"
+  },
+  {
+    "kind": "cell",
+    "text": "Παραγόμενα στοιχεία λογισμικού/BSP για τον επεξεργαστή και τα domains."
+  },
+  {
+    "kind": "cell",
+    "text": "export"
+  },
+  {
+    "kind": "cell",
+    "text": "Εξαγόμενα στοιχεία του platform που χρησιμοποιούν οι εφαρμογές."
+  },
+  {
+    "kind": "cell",
+    "text": "zynq_fsbl"
+  },
+  {
+    "kind": "cell",
+    "text": "Αρχεία του boot component."
+  },
+  {
+    "kind": "cell",
+    "text": "logs"
+  },
+  {
+    "kind": "cell",
+    "text": "Καταγραφές ενεργειών και παραγωγής."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για να καταλάβεις τον echo server, ξεκίνα από τον κώδικα της εφαρμογής. Δεν χρειάζεται να ανοίξεις πρώτα όλους αυτούς τους παραγόμενους φακέλους."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το επιλεγμένο Generate boot components στο κέντρο αφορά την παραγωγή boot components. Δεν αποδεικνύει ότι γράψαμε κάτι σε SD ή flash."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η σχέση που πρέπει να διαβάζεις από τη συγκεκριμένη εικόνα είναι:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "design_1_wrapper.xsa → platform base_project → domain freertos_domain → εφαρμογή tcp_echo_server."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Και το tcp_echo_server_system οργανώνει την εφαρμογή μαζί με το platform που χρησιμοποιεί."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το επιλεγμένο Generate boot components στο κέντρο αφορά την παραγωγή boot components. Δεν αποδεικνύει ότι γράψαμε κάτι σε SD ή flash."
+  },
+  {
+    "kind": "question",
+    "text": "δηλαδη?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δηλαδή, το Generate boot components λέει στο Vitis:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "«Δημιούργησε τα βοηθητικά προγράμματα που χρειάζονται για την εκκίνηση του συστήματος, όπως το FSBL»."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το FSBL — First Stage Boot Loader εκτελεί την αρχική προετοιμασία του συστήματος, όπως την αρχικοποίηση της DDR, πριν ξεκινήσει η κύρια εφαρμογή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Χρειάζεται όμως να ξεχωρίσεις δύο ενέργειες:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δημιουργία αρχείων στον υπολογιστή: το Vitis παράγει τα απαραίτητα αρχεία."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αποθήκευση στο board για αυτόνομη εκκίνηση: τα κατάλληλα αρχεία γράφονται σε SD ή flash και επιλέγεται ο αντίστοιχος τρόπος εκκίνησης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το συγκεκριμένο checkbox αφορά την πρώτη ενέργεια. Το τσεκάρισμά του δεν γράφει αυτόματα κάτι στο board."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στη δική μας δοκιμή, φορτώσαμε το πρόγραμμα μέσω JTAG και αρχικοποιήσαμε το PS/DDR μέσω script. Δεν εγκαταστήσαμε τον server για αυτόματη εκκίνηση από SD ή flash."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γι’ αυτό, αν κλείσεις και ξανανοίξεις το board, χρειάζεται να φορτώσεις ξανά τον server μέσω JTAG."
+  },
+  {
+    "kind": "question",
+    "text": "εάν το έκανα με flash θα παρέμενε αποθηκευμένο που?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Θα παρέμενε αποθηκευμένο στη μη πτητική μνήμη QSPI Flash που βρίσκεται πάνω στην πλακέτα Eclypse Z7. Η flash διατηρεί τα δεδομένα της ακόμη κι όταν κλείσεις την τροφοδοσία."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Συνήθως αποθηκεύουμε εκεί μια εικόνα εκκίνησης, το BOOT.BIN, που περιλαμβάνει τα απαραίτητα στοιχεία, όπως:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το FSBL, για την αρχική προετοιμασία του συστήματος."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το bitstream, για τη διαμόρφωση του FPGA."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Την εφαρμογή TCP Echo Server."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Όταν ανοίγεις το board, εφόσον έχει ρυθμιστεί να εκκινεί από QSPI Flash, διαβάζει αυτά τα στοιχεία και ξεκινά την εφαρμογή. Το πρόγραμμα αποθηκεύεται στη flash, αλλά κατά την εκκίνηση φορτώνεται στη RAM για να εκτελεστεί."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έτσι δεν θα χρειαζόταν να το φορτώνεις κάθε φορά μέσω JTAG. Εμείς προς το παρόν δεν έχουμε γράψει κάτι στη flash."
+  },
+  {
+    "kind": "question",
+    "text": "μην κανεις κατι, αλλα εξηγησε μου ποια θα ηταν η διαδικασια γιανα γινει για να καταλαβω"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν θα αλλάξω τίποτα στο project ή στο board. Θα ελέγξω μόνο την τεκμηρίωση, ώστε να σου εξηγήσω σωστά τα βήματα για εκκίνηση από τη flash του Eclypse Z7."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν θα κάνω καμία αλλαγή. Η διαδικασία θα ήταν να ετοιμάσουμε ένα πλήρες πακέτο εκκίνησης, να το γράψουμε στη flash και να ρυθμίσουμε το board να ξεκινά από εκεί."
+  },
+  {
+    "kind": "paragraph",
+    "text": "1. Θα ελέγχαμε ότι το hardware και το πρόγραμμα είναι κατάλληλα"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Θα επιβεβαιώναμε ότι το hardware design υποστηρίζει σωστά τη συγκεκριμένη QSPI flash και ότι το πρόγραμμα λειτουργεί μέσω JTAG — όπως ήδη δοκιμάσαμε."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Θα χρειαζόμασταν τρία βασικά στοιχεία:"
+  },
+  {
+    "kind": "cell",
+    "text": "Στοιχείο"
+  },
+  {
+    "kind": "cell",
+    "text": "Ρόλος"
+  },
+  {
+    "kind": "cell",
+    "text": "FSBL"
+  },
+  {
+    "kind": "cell",
+    "text": "Αρχικοποιεί το σύστημα, όπως τη DDR, και φορτώνει τα επόμενα στοιχεία."
+  },
+  {
+    "kind": "cell",
+    "text": "Bitstream .bit"
+  },
+  {
+    "kind": "cell",
+    "text": "Διαμορφώνει το FPGA με το hardware design μας."
+  },
+  {
+    "kind": "cell",
+    "text": "Εφαρμογή .elf"
+  },
+  {
+    "kind": "cell",
+    "text": "Είναι το πρόγραμμα του TCP Echo Server για τον ARM."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το FSBL θα έπρεπε να αντιστοιχεί στο ίδιο hardware export που χρησιμοποιούμε."
+  },
+  {
+    "kind": "paragraph",
+    "text": "2. Θα δημιουργούσαμε το BOOT.BIN"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το Vitis, μέσω του εργαλείου Bootgen, συνδυάζει τα παραπάνω σε μία εικόνα εκκίνησης:"
+  },
+  {
+    "kind": "code",
+    "text": "FSBL + bitstream + εφαρμογή → BOOT.BIN\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το αρχείο περιλαμβάνει και πληροφορίες για το τι περιέχει και πώς πρέπει να φορτωθούν τα επιμέρους στοιχεία. Δεν είναι απλώς τρία αρχεία κολλημένα μεταξύ τους."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στη δική μας εργασία το system build έχει ήδη δημιουργήσει ένα τέτοιο αρχείο στον υπολογιστή. Πριν το χρησιμοποιούσαμε για flash boot, θα ελέγχαμε ότι περιέχει τις σωστές και τελευταίες εκδόσεις. Η δημιουργία boot image από το system project περιγράφεται και στην τεκμηρίωση AMD."
+  },
+  {
+    "kind": "paragraph",
+    "text": "3. Θα συνδέαμε το board στον υπολογιστή μέσω JTAG"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το JTAG θα χρησιμοποιούνταν αυτή τη φορά για να γράψουμε τη μη πτητική flash, αντί να φορτώσουμε μόνο προσωρινά το πρόγραμμα στη RAM."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πριν από την εγγραφή θα ελέγχαμε αν υπάρχει ήδη κάτι στη flash που θέλουμε να διατηρήσουμε, επειδή η νέα εγγραφή μπορεί να αντικαταστήσει προηγούμενο περιεχόμενο."
+  },
+  {
+    "kind": "paragraph",
+    "text": "4. Θα χρησιμοποιούσαμε το “Program Flash” του Vitis"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο Vitis Classic η λειτουργία βρίσκεται στο:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Vitis → Program Flash"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εκεί θα επιλέγαμε:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το BOOT.BIN που θέλουμε να γράψουμε."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τον σωστό τύπο QSPI flash."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τη θέση εγγραφής για την εικόνα εκκίνησης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τη σύνδεση προς το συγκεκριμένο Eclypse."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το κατάλληλο αρχείο αρχικοποίησης/FSBL, όπου απαιτείται."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έπειτα θα ξεκινούσαμε την εγγραφή και θα κάναμε verify, δηλαδή έλεγχο ότι τα δεδομένα γράφτηκαν σωστά. Αυτή είναι η λειτουργία που περιγράφει η AMD για τον προγραμματισμό flash."
+  },
+  {
+    "kind": "paragraph",
+    "text": "5. Θα επιλέγαμε εκκίνηση από QSPI στο board"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η εγγραφή στη flash και η επιλογή του τρόπου εκκίνησης είναι δύο διαφορετικά βήματα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το Eclypse Z7 έχει jumper επιλογής boot mode, το JP5. Με κλειστή την τροφοδοσία, θα το τοποθετούσαμε στη θέση που επισημαίνεται QSPI, αντί για JTAG. Στο εγχειρίδιο αυτή αντιστοιχεί στο κεντρικό ζεύγος ακίδων. Εγχειρίδιο Eclypse Z7, ενότητα Quad SPI Boot Mode"
+  },
+  {
+    "kind": "paragraph",
+    "text": "6. Θα κλείναμε και θα ξανανοίγαμε την τροφοδοσία"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τότε η εκκίνηση θα γινόταν αυτόματα:"
+  },
+  {
+    "kind": "code",
+    "text": "Άνοιγμα τροφοδοσίας\n        ↓\nΗ εσωτερική BootROM του Zynq διαβάζει το boot mode\n        ↓\nΦορτώνει το FSBL από τη QSPI flash\n        ↓\nΤο FSBL αρχικοποιεί το σύστημα\n        ↓\nΔιαμορφώνει το FPGA και φορτώνει την εφαρμογή\n        ↓\nΞεκινά ο TCP Echo Server στον ARM\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η BootROM είναι ήδη ενσωματωμένη στον Zynq. Δεν τη γράφουμε εμείς. Εμείς γράφουμε στη flash την εικόνα που θα χρησιμοποιήσει για την εκκίνηση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "7. Θα ελέγχαμε την αυτόνομη λειτουργία"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Θα παρακολουθούσαμε τα μηνύματα στο UART και θα στέλναμε δεδομένα με τον Python client."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το ουσιαστικό τεστ θα ήταν: μετά από πλήρες κλείσιμο και άνοιγμα, ο server ξεκινά χωρίς να εκτελέσουμε το run_board.cmd;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το JTAG δεν θα χρειαζόταν πλέον για κάθε εκκίνηση. Το Ethernet θα εξακολουθούσε να χρειάζεται για την επικοινωνία με τον PC."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Και όταν αλλάζαμε τον κώδικα; Θα κάναμε νέο build, νέο BOOT.BIN και νέα εγγραφή στη flash. Η flash δεν ενημερώνεται αυτόματα επειδή αλλάξαμε ή χτίσαμε το project στο Vitis."
+  },
+  {
+    "kind": "paragraph",
+    "text": "BOOT.BIN κ"
+  },
+  {
+    "kind": "question",
+    "text": "και αυτο πως το δημιουργουμε?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το BOOT.BIN δημιουργείται στον υπολογιστή από το εργαλείο Bootgen, το οποίο καλεί το Vitis. Στο δικό μας project μπορεί να παραχθεί μέσω του System Project."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν κάνω κάποια αλλαγή· σου εξηγώ τη διαδικασία."
+  },
+  {
+    "kind": "paragraph",
+    "text": "1. Κάνουμε build την εφαρμογή και το platform"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έτσι έχουμε έτοιμα:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το FSBL, ως εκτελέσιμο .elf."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το bitstream .bit από το υπάρχον hardware design."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το εκτελέσιμο .elf του TCP Echo Server."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το FreeRTOS και οι βιβλιοθήκες που χρησιμοποιεί η εφαρμογή συνδέονται μέσα στο εκτελέσιμό της. Δεν προσθέτουμε ξεχωριστά ένα αρχείο «FreeRTOS» στο boot image."
+  },
+  {
+    "kind": "paragraph",
+    "text": "2. Κάνουμε build το tcp_echo_server_system"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό είναι το System Project που βλέπεις στο Vitis."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στη δική μας υλοποίηση, το build του system project δημιουργεί την περιγραφή της εικόνας εκκίνησης και καλεί το Bootgen για να παράγει το τελικό αρχείο. Εναλλακτικά, η αντίστοιχη εντολή XSCT είναι:"
+  },
+  {
+    "kind": "code",
+    "text": "sysproj build -name tcp_echo_server_system\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "3. Το Bootgen διαβάζει ένα αρχείο .bif"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το .bif είναι ένα μικρό αρχείο κειμένου που περιγράφει ποια αρχεία θα μπουν στην εικόνα και με ποιον ρόλο."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η βασική του μορφή για την περίπτωσή μας θα ήταν:"
+  },
+  {
+    "kind": "code",
+    "text": "the_ROM_image:\n{\n    [bootloader] fsbl.elf\n    design_1_wrapper.bit\n    tcp_echo_server.elf\n}\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό είναι επεξηγηματικό παράδειγμα· στο πραγματικό αρχείο χρησιμοποιούνται οι σωστές διαδρομές και τα πραγματικά ονόματα των αρχείων."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το [bootloader] δηλώνει ότι το συγκεκριμένο ELF είναι ο αρχικός bootloader."
+  },
+  {
+    "kind": "paragraph",
+    "text": "4. Παράγεται το τελικό BOOT.BIN"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το Bootgen συσκευάζει τα παραπάνω, μαζί με τις απαραίτητες πληροφορίες φόρτωσης, σε ένα αρχείο."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο δικό μας system build είχε δημιουργηθεί εδώ:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "BOOT.BIN"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο φάκελος ονομάζεται sd_card, αλλά αυτό δεν σημαίνει ότι το αρχείο έχει ήδη γραφτεί σε κάρτα SD. Είναι ακόμη αρχείο στον δίσκο του υπολογιστή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η διαδικασία λοιπόν έχει δύο ξεχωριστά στάδια:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Build του System Project → δημιουργία BOOT.BIN στον PC."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Program Flash → εγγραφή της επιλεγμένης εικόνας στη flash του board."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το πρώτο το έχουμε ήδη κάνει. Το δεύτερο δεν το έχουμε κάνει."
+  },
+  {
+    "kind": "question",
+    "text": "ωραια πριν προχωρησουμαι σε παιρετείρω εξηγηση, μπορείς να μου πεις πως θα δοκιμάσω να τεσταρω τον free rtos tcp echo  server μόνη μου, χωρίς εσυ να κανεις τιποτα? θελω να μου πεις τα βηματα ενα ενα και να μου εξηγησεις οως γινεται και γιατι"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ναι. Δεν θα εκτελέσω τίποτα ούτε θα αλλάξω κάποιο αρχείο. Θα κάνεις εσύ τη δοκιμή, χρησιμοποιώντας τα scripts που έχουμε ήδη ετοιμάσει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Θα δοκιμάσουμε πρώτα ένα μικρό μήνυμα και μετά περισσότερα δεδομένα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "1. Σύνδεσε και άνοιξε το board"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Χρειάζεσαι:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Την τροφοδοσία του Eclypse Z7."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το USB–JTAG προς τον υπολογιστή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το Ethernet του board προς το switch."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το Ethernet του υπολογιστή προς το ίδιο εργαστηριακό δίκτυο."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Άνοιξε την τροφοδοσία του board και έλεγξε ότι υπάρχουν ενδείξεις σύνδεσης στις θύρες Ethernet."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γιατί: το JTAG θα χρησιμοποιηθεί για να φορτώσεις το πρόγραμμα, ενώ τα δεδομένα του echo θα περάσουν από το Ethernet. Είναι δύο διαφορετικές συνδέσεις."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν χρειάζεται να αλλάξεις jumpers για αυτή τη δοκιμή, εφόσον παραμένουν όπως στην προηγούμενη επιτυχημένη δοκιμή μας."
+  },
+  {
+    "kind": "paragraph",
+    "text": "2. Έλεγξε την IP του υπολογιστή"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Άνοιξε PowerShell και γράψε:"
+  },
+  {
+    "kind": "code",
+    "text": "ipconfig\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στον adapter του TP-LINK USB Ethernet, που χρησιμοποιούσαμε ως Ethernet 2, περιμένουμε:"
+  },
+  {
+    "kind": "code",
+    "text": "IPv4 Address: 10.10.10.101\nSubnet Mask:  255.255.255.0\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο υπολογιστής μπορεί να εμφανίζει και άλλους adapters. Κοίτα αυτόν που συνδέεται στο εργαστηριακό switch."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γιατί: ο server έχει ρυθμιστεί στη διεύθυνση 10.10.10.110. Με αυτές τις ρυθμίσεις, PC και board βρίσκονται στο ίδιο subnet και μπορούν να επικοινωνήσουν τοπικά."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν βλέπεις διαφορετική IP ή μάσκα στον συγκεκριμένο adapter, σταμάτησε εδώ και κράτησε το αποτέλεσμα. Μην αλλάξεις τυχαία κάποια ρύθμιση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "3. Πήγαινε στον φάκελο των εργαλείων μας"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο ίδιο PowerShell γράψε:"
+  },
+  {
+    "kind": "code",
+    "text": "cd C:\\Users\\plevri\\VitisWorkspace\\VitisWorkspace_first\\echo_tools\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Προαιρετικά, γράψε:"
+  },
+  {
+    "kind": "code",
+    "text": "dir\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Θα πρέπει να βλέπεις, μεταξύ άλλων:"
+  },
+  {
+    "kind": "code",
+    "text": "run_board.cmd\necho_client.cmd\nbuild_echo.cmd\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γιατί: από αυτόν τον φάκελο θα εκτελέσεις τα έτοιμα scripts."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το .\\ μπροστά από ένα όνομα, όπως .\\run_board.cmd, σημαίνει «εκτέλεσε αυτό το αρχείο από τον τρέχοντα φάκελο»."
+  },
+  {
+    "kind": "paragraph",
+    "text": "4. Προαιρετικά, άνοιξε το UART για να βλέπεις την εκκίνηση"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν έχεις ήδη διαθέσιμο serial terminal, σύνδεσέ το με:"
+  },
+  {
+    "kind": "code",
+    "text": "Port:         COM7\nBaud rate:    115200\nData bits:    8\nParity:       None\nStop bits:    1\nFlow control: None\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στον συγκεκριμένο υπολογιστή είχαμε αναγνωρίσει το UART του board ως COM7. Αν δεν εμφανίζεται, έλεγξε τη θύρα στον Device Manager."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γιατί: το UART θα σου δείξει τι κάνει το πρόγραμμα πριν ακόμη λειτουργήσει το δίκτυο."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό το βήμα είναι προαιρετικό για την αποστολή δεδομένων, αλλά πολύ χρήσιμο για διάγνωση. Μόνο ένα πρόγραμμα μπορεί να έχει ανοιχτή τη συγκεκριμένη COM κάθε φορά."
+  },
+  {
+    "kind": "paragraph",
+    "text": "5. Φόρτωσε και ξεκίνησε τον server"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο PowerShell εκτέλεσε:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\run_board.cmd\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το script θα:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Συνδεθεί στο συγκεκριμένο Eclypse μέσω JTAG."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Κάνει reset του συστήματος."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Φορτώσει το υπάρχον bitstream."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αρχικοποιήσει το PS και τη DDR."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Φορτώσει το έτοιμο εκτελέσιμο του server."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ξεκινήσει τον ARM."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γιατί: δεν έχουμε εγκαταστήσει τον server στη flash. Μετά από κλείσιμο της τροφοδοσίας χρειάζεται ξανά αυτή η φόρτωση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το script χρησιμοποιεί το ήδη χτισμένο πρόγραμμα. Δεν χρειάζεται να κάνεις νέο build για μια απλή δοκιμή, εφόσον δεν έχεις αλλάξει κώδικα ή ρυθμίσεις."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Περίμενε περίπου 30–40 δευτερόλεπτα για την εκκίνηση και τη διαπραγμάτευση Ethernet."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο PowerShell μπορεί να εμφανιστεί:"
+  },
+  {
+    "kind": "code",
+    "text": "ECHO_STARTED: Wait for the READY message on UART COM7, 115200 8N1.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό σημαίνει ότι ξεκίνησε το πρόγραμμα, όχι ότι έχει ήδη ολοκληρωθεί όλη η δικτυακή αρχικοποίηση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν παρακολουθείς το UART, περιμένεις τελικά μήνυμα όπως:"
+  },
+  {
+    "kind": "code",
+    "text": "READY: TCP echo server listening on 10.10.10.110:7\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "6. Έλεγξε πρώτα την επικοινωνία IP"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γράψε:"
+  },
+  {
+    "kind": "code",
+    "text": "ping -n 4 10.10.10.110\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν λειτουργεί, θα δεις απαντήσεις που αρχίζουν με:"
+  },
+  {
+    "kind": "code",
+    "text": "Reply from 10.10.10.110:\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γιατί: το ping είναι ένας πρώτος έλεγχος ότι ο υπολογιστής μπορεί να επικοινωνήσει με την IP του board."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν αποδεικνύει μόνο του ότι λειτουργεί ο TCP Echo Server. Για αυτό χρειάζεται το επόμενο βήμα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν έχεις μόνο Request timed out, έλεγξε πρώτα αν εμφανίστηκε READY στο UART και αν ολοκληρώθηκε η εκκίνηση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "7. Στείλε το πρώτο μικρό μήνυμα"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εκτέλεσε:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Hello\"\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό σημαίνει:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Σύνδεση στο board με IP 10.10.10.110."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Χρήση της προεπιλεγμένης θύρας TCP 7."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αποστολή του μηνύματος Hello."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Παραλαβή και σύγκριση της απάντησης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το αναμενόμενο αποτέλεσμα έχει τη μορφή:"
+  },
+  {
+    "kind": "code",
+    "text": "PASS connection 1: 5 bytes, ... s\nAll sent bytes were echoed correctly.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο πραγματικός χρόνος θα διαφέρει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τι αποδεικνύει το PASS: ο client έστειλε τα πέντε bytes του Hello, έλαβε πίσω πέντε ίδια bytes και ολοκλήρωσε σωστά τη σύνδεση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο client δεν τυπώνει το ίδιο το Hello ως απάντηση στην οθόνη. Τυπώνει το αποτέλεσμα της σύγκρισης. Επομένως το PASS είναι το ζητούμενο."
+  },
+  {
+    "kind": "paragraph",
+    "text": "8. Δοκίμασε δικό σου μήνυμα"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για παράδειγμα:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Testing my TCP echo server\"\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μπορείς επίσης να ελέγξεις τη λέξη που στο αρχικό demo είχε ειδική σημασία:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"quit\"\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στη δική μας υλοποίηση πρέπει να επιστραφεί κανονικά και να εμφανιστεί PASS."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γιατί: ο server μας πρέπει να επιστρέφει το περιεχόμενο που λαμβάνει, χωρίς να αντιμετωπίζει αυτή τη λέξη ως εντολή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "9. Έλεγξε τις επανασυνδέσεις"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εκτέλεσε:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Hello\" --repeat 12\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γιατί: αυτό ανοίγει και κλείνει νέα TCP σύνδεση σε κάθε επανάληψη. Ελέγχει ότι ο server συνεχίζει να δέχεται clients μετά τις προηγούμενες αποσυνδέσεις."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Περιμένεις δώδεκα επιτυχημένα αποτελέσματα και στο τέλος:"
+  },
+  {
+    "kind": "code",
+    "text": "All sent bytes were echoed correctly.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "10. Εκτέλεσε τον εκτενέστερο έλεγχο"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γράψε:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --test\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό εκτελεί έξι περιπτώσεις επί δώδεκα επαναλήψεις:"
+  },
+  {
+    "kind": "cell",
+    "text": "Περίπτωση"
+  },
+  {
+    "kind": "cell",
+    "text": "Τι ελέγχει"
+  },
+  {
+    "kind": "cell",
+    "text": "Κενή ροή"
+  },
+  {
+    "kind": "cell",
+    "text": "Σύνδεση και καθαρό κλείσιμο χωρίς payload."
+  },
+  {
+    "kind": "cell",
+    "text": "Ένα byte"
+  },
+  {
+    "kind": "cell",
+    "text": "Πολύ μικρή μεταφορά."
+  },
+  {
+    "kind": "cell",
+    "text": "Σύντομο κείμενο"
+  },
+  {
+    "kind": "cell",
+    "text": "Απλή ανταλλαγή δεδομένων."
+  },
+  {
+    "kind": "cell",
+    "text": "quit"
+  },
+  {
+    "kind": "cell",
+    "text": "Ότι επιστρέφεται ως κανονικό περιεχόμενο."
+  },
+  {
+    "kind": "cell",
+    "text": "Δυαδικά bytes"
+  },
+  {
+    "kind": "cell",
+    "text": "Ότι υποστηρίζονται και μη κειμενικά δεδομένα."
+  },
+  {
+    "kind": "cell",
+    "text": "65.792 bytes"
+  },
+  {
+    "kind": "cell",
+    "text": "Μεταφορά μεγαλύτερη από τα buffers της εφαρμογής."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Περιμένεις 72 αποτελέσματα PASS και το τελικό μήνυμα επιτυχίας."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Οι αριθμοί connection 1, connection 2 κ.λπ. που εμφανίζονται εδώ αντιστοιχούν στις επαναλήψεις του εργαλείου· μέσα σε κάθε επανάληψη ανοίγονται ξεχωριστές συνδέσεις για τις έξι περιπτώσεις."
+  },
+  {
+    "kind": "paragraph",
+    "text": "11. Αν εμφανιστεί αποτυχία, διάβασέ την πριν αλλάξεις κάτι"
+  },
+  {
+    "kind": "cell",
+    "text": "Αποτέλεσμα"
+  },
+  {
+    "kind": "cell",
+    "text": "Τι σημαίνει"
+  },
+  {
+    "kind": "cell",
+    "text": "PASS"
+  },
+  {
+    "kind": "cell",
+    "text": "Η συγκεκριμένη δοκιμή ολοκληρώθηκε σωστά."
+  },
+  {
+    "kind": "cell",
+    "text": "FAIL: timed out"
+  },
+  {
+    "kind": "cell",
+    "text": "Δεν ολοκληρώθηκε κάποια δικτυακή ενέργεια μέσα στο χρονικό όριο."
+  },
+  {
+    "kind": "cell",
+    "text": "Connection refused"
+  },
+  {
+    "kind": "cell",
+    "text": "Η σύνδεση απορρίφθηκε· μπορεί να μην υπάρχει ενεργός listener στη συγκεκριμένη θύρα."
+  },
+  {
+    "kind": "cell",
+    "text": "Echo mismatch"
+  },
+  {
+    "kind": "cell",
+    "text": "Επέστρεψαν διαφορετικά δεδομένα από αυτά που στάλθηκαν."
+  },
+  {
+    "kind": "cell",
+    "text": "Server closed before returning all bytes"
+  },
+  {
+    "kind": "cell",
+    "text": "Η σύνδεση έκλεισε πριν επιστραφούν όλα τα αναμενόμενα bytes."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Σε αποτυχία, κράτησε ολόκληρο το μήνυμα του PowerShell και, αν είναι διαθέσιμα, τα μηνύματα του UART."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μην ξεκινήσεις αμέσως αλλαγές στις IP ή νέο build. Πρώτα ξεχώρισε αν το πρόβλημα αφορά εκκίνηση, Ethernet link, IP επικοινωνία ή την ίδια την ανταλλαγή δεδομένων."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για την πρώτη δική σου προσπάθεια, ο στόχος είναι να ολοκληρώσεις με τη σειρά: φόρτωση → ping → Hello → --test."
+  },
+  {
+    "kind": "paragraph",
+    "text": "3. Πήγαινε στον φάκελο των εργαλείων μας"
+  },
+  {
+    "kind": "question",
+    "text": "δε το καταλαβαινω αυτο. δηλαδη τι να κανω"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εννοώ να ανοίξεις το PowerShell και να του πεις σε ποιον φάκελο βρίσκονται τα αρχεία μας."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Κάνε ακριβώς αυτά:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πάτησε το κουμπί Έναρξη των Windows."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γράψε PowerShell και άνοιξε το Windows PowerShell. Δεν χρειάζεται «Εκτέλεση ως διαχειριστής»."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αντέγραψε την παρακάτω γραμμή, επικόλλησέ την στο παράθυρο και πάτησε Enter:"
+  },
+  {
+    "kind": "code",
+    "text": "cd C:\\Users\\plevri\\VitisWorkspace\\VitisWorkspace_first\\echo_tools\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η εντολή cd σημαίνει «άλλαξε φάκελο». Δεν αλλάζει κανένα αρχείο και δεν φορτώνει ακόμη τίποτα στο board."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μετά θα πρέπει η γραμμή του PowerShell να γράφει περίπου:"
+  },
+  {
+    "kind": "code",
+    "text": "PS C:\\Users\\plevri\\VitisWorkspace\\VitisWorkspace_first\\echo_tools>\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό σημαίνει ότι βρίσκεσαι στον σωστό φάκελο. Κάνε μέχρι εδώ πρώτα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "4. Προαιρετικά, άνοιξε το UART για να βλέπεις την εκκίνηση"
+  },
+  {
+    "kind": "question",
+    "text": "εννοεις να ανοιξω το serial terminal sto vitis?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ναι, εννοώ να ανοίξεις το Serial Terminal μέσα στο Vitis."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δημιούργησε μια σύνδεση τύπου Serial και βάλε:"
+  },
+  {
+    "kind": "cell",
+    "text": "Ρύθμιση"
+  },
+  {
+    "kind": "cell",
+    "text": "Τιμή"
+  },
+  {
+    "kind": "cell",
+    "text": "Port"
+  },
+  {
+    "kind": "cell",
+    "text": "COM7, εφόσον παραμένει η θύρα του board"
+  },
+  {
+    "kind": "cell",
+    "text": "Baud rate"
+  },
+  {
+    "kind": "cell",
+    "text": "115200"
+  },
+  {
+    "kind": "cell",
+    "text": "Data bits"
+  },
+  {
+    "kind": "cell",
+    "text": "8"
+  },
+  {
+    "kind": "cell",
+    "text": "Parity"
+  },
+  {
+    "kind": "cell",
+    "text": "None"
+  },
+  {
+    "kind": "cell",
+    "text": "Stop bits"
+  },
+  {
+    "kind": "cell",
+    "text": "1"
+  },
+  {
+    "kind": "cell",
+    "text": "Flow control"
+  },
+  {
+    "kind": "cell",
+    "text": "None"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μετά πάτησε Connect/Open, ανάλογα με το παράθυρο."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Άνοιξέ το πριν εκτελέσεις το run_board.cmd, ώστε να δεις τα μηνύματα από την αρχή της εκκίνησης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν αρχικά είναι κενό, είναι φυσιολογικό: περιμένει να στείλει μηνύματα το πρόγραμμα του board. Το Serial Terminal εμφανίζει τα διαγνωστικά· τα δεδομένα του TCP echo μεταφέρονται ξεχωριστά μέσω Ethernet."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Φορτώσει το υπάρχον bitstream."
+  },
+  {
+    "kind": "question",
+    "text": "Το οποίο bitstream υποθέτω προκύπτει από το vivado αλλά πως ? και κατι ακόμη, τι ακριβώς είναι και γιατί το χρειάζομαι"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Θα ξεχωρίσω το bitstream από το πρόγραμμα του ARM και θα εξηγήσω πώς το παράγει το Vivado. Θα διευκρινίσω επίσης αν χρειάζεται για τον ίδιο τον TCP server ή για το υπόλοιπο hardware design σου."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ναι, το bitstream παράγεται από το Vivado. Είναι το αρχείο που διαμορφώνει το προγραμματιζόμενο λογικό τμήμα του FPGA, ώστε να υλοποιήσει το hardware design σου."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Χρειάζεται όμως να το ξεχωρίσουμε από το πρόγραμμα του TCP server."
+  },
+  {
+    "kind": "paragraph",
+    "text": "1. Το Zynq έχει δύο διαφορετικά μέρη"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο Eclypse Z7 έχουμε:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "PS — Processing System: τους ARM επεξεργαστές και περιφερειακά, όπως τον Ethernet controller."
+  },
+  {
+    "kind": "paragraph",
+    "text": "PL — Programmable Logic: το προγραμματιζόμενο λογικό τμήμα, δηλαδή το FPGA."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το πρόγραμμα C του echo server εκτελείται στον ARM του PS."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το bitstream διαμορφώνει το PL."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Άρα είναι δύο διαφορετικά αρχεία για δύο διαφορετικούς ρόλους:"
+  },
+  {
+    "kind": "cell",
+    "text": "Αρχείο"
+  },
+  {
+    "kind": "cell",
+    "text": "Τι κάνει"
+  },
+  {
+    "kind": "cell",
+    "text": ".bit — bitstream"
+  },
+  {
+    "kind": "cell",
+    "text": "Διαμορφώνει το FPGA, ώστε να υλοποιεί συγκεκριμένα κυκλώματα."
+  },
+  {
+    "kind": "cell",
+    "text": ".elf — εκτελέσιμο"
+  },
+  {
+    "kind": "cell",
+    "text": "Περιέχει το πρόγραμμα που εκτελεί ο ARM."
+  },
+  {
+    "kind": "paragraph",
+    "text": "2. Τι σημαίνει «διαμορφώνει το FPGA»;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το FPGA διαθέτει προγραμματιζόμενους λογικούς πόρους και συνδέσεις."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Με το hardware design περιγράφεις, για παράδειγμα:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "«Θέλω έναν μετρητή, ένα φίλτρο και μια διεπαφή ελέγχου συνδεδεμένα με αυτόν τον τρόπο»."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το bitstream περιέχει τις πληροφορίες διαμόρφωσης που απαιτούνται για να υλοποιηθούν αυτά στους διαθέσιμους πόρους του FPGA."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν είναι πρόγραμμα C που το FPGA διαβάζει και εκτελεί γραμμή προς γραμμή. Ρυθμίζει το ίδιο το ψηφιακό κύκλωμα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "3. Πώς το παράγει το Vivado;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η βασική διαδικασία είναι η εξής:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Περιγράφεις το hardware.\nΧρησιμοποιείς VHDL/Verilog, έτοιμα IP blocks και το Block Design."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τρέχεις Synthesis.\nΤο Vivado μετατρέπει την περιγραφή σε ένα δίκτυο λογικών στοιχείων και συνδέσεων."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τρέχεις Implementation.\nΑποφασίζει πού θα τοποθετηθούν τα στοιχεία μέσα στο συγκεκριμένο FPGA και πώς θα συνδεθούν. Ελέγχει επίσης τις απαιτήσεις χρονισμού."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επιλέγεις Generate Bitstream.\nΠαράγεται το αρχείο διαμόρφωσης .bit, το οποίο μπορεί να φορτωθεί στο FPGA. Αυτή είναι η τυπική ροή που περιγράφει η τεκμηρίωση του Vivado."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο δικό σου platform υπήρχε ήδη το design_1_wrapper.bit. Εγώ χρησιμοποίησα αυτό το υπάρχον αρχείο· δεν δημιούργησα νέο bitstream."
+  },
+  {
+    "kind": "paragraph",
+    "text": "4. Πώς σχετίζεται με το XSA;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το XSA είναι το αρχείο παράδοσης του hardware από το Vivado προς το Vitis."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Περιγράφει το hardware, ώστε το Vitis να γνωρίζει επεξεργαστές, περιφερειακά, διευθύνσεις και άλλες ρυθμίσεις."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Κατά το hardware export υπάρχει δυνατότητα Include bitstream. Τότε το XSA περιλαμβάνει και το παραγόμενο bitstream. Το XSA και το bitstream όμως εξακολουθούν να έχουν διαφορετικό ρόλο. AMD: εξαγωγή hardware και επιλογή include_bit"
+  },
+  {
+    "kind": "paragraph",
+    "text": "5. Γιατί θα το χρειαστείς στη διπλωματική;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν υλοποιήσεις στο FPGA, για παράδειγμα:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "ψηφιακό φίλτρο,"
+  },
+  {
+    "kind": "paragraph",
+    "text": "διαμορφωτή ή αποδιαμορφωτή,"
+  },
+  {
+    "kind": "paragraph",
+    "text": "επεξεργασία δειγμάτων,"
+  },
+  {
+    "kind": "paragraph",
+    "text": "διεπαφές προς ADC/DAC,"
+  },
+  {
+    "kind": "paragraph",
+    "text": "αυτά τα κυκλώματα θα πρέπει να διαμορφωθούν στο PL μέσω του κατάλληλου bitstream."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Όταν αλλάξεις αυτό το hardware design, θα χρειαστείς νέο bitstream."
+  },
+  {
+    "kind": "paragraph",
+    "text": "6. Είναι απαραίτητο για τον ίδιο τον TCP Echo Server;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Όχι απαραίτητα — εδώ χρειάζεται μια διευκρίνιση στην προηγούμενη εξήγησή μου."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο δικός μας echo server εκτελείται στον ARM και χρησιμοποιεί το Ethernet του PS. Μια εφαρμογή που χρησιμοποιεί μόνο περιφερειακά του PS μέσω των διαθέσιμων MIO μπορεί να λειτουργεί χωρίς διαμόρφωση του PL. Το αναφέρει ρητά και το παράδειγμα της AMD για σύστημα μόνο με PS."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το script μας φορτώνει το υπάρχον bitstream για να διαμορφώσει και το PL σύμφωνα με το υπάρχον hardware design σου. Δεν σημαίνει ότι το TCP ή το FreeRTOS υλοποιούνται μέσα σε αυτό το bitstream. Επίσης, δεν δοκιμάσαμε ξεχωριστά τον server παραλείποντας τη φόρτωσή του."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Όταν αλλάζεις μόνο τον κώδικα C του echo server, συνήθως αρκεί νέο ELF. Όταν αλλάζεις τα κυκλώματα του FPGA, χρειάζεται νέο bitstream και, όπου επηρεάζεται η περιγραφή του hardware, ενημερωμένο XSA."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο PowerShell εκτέλεσε:"
+  },
+  {
+    "kind": "paragraph",
+    "text": ".\\run_board.cmd"
+  },
+  {
+    "kind": "question",
+    "text": "Γιατί πρέπει να τρέξω αυτό το αρχείο για να τρεξει το προγραμμα μου?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επειδή το ότι το πρόγραμμα υπάρχει στον υπολογιστή και φαίνεται στο Vitis δεν σημαίνει ότι έχει φορτωθεί και εκτελείται στο board."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Υπάρχουν τρία ξεχωριστά βήματα:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γράφουμε τον κώδικα C στον υπολογιστή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Κάνουμε build, ώστε να παραχθεί το εκτελέσιμο .elf."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Φορτώνουμε το εκτελέσιμο στον ARM του board και το ξεκινάμε."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το run_board.cmd αυτοματοποιεί το τρίτο βήμα, μαζί με την απαραίτητη προετοιμασία του hardware."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Όταν το εκτελείς στον υπολογιστή, αυτό καλεί τα εργαλεία της Xilinx και, μέσω JTAG:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Κάνει reset του board."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Φορτώνει το υπάρχον bitstream."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αρχικοποιεί το PS και τη DDR."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Φορτώνει το έτοιμο ELF στη μνήμη."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δίνει εντολή στον ARM να αρχίσει την εκτέλεσή του."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το .cmd δεν είναι ο TCP Echo Server. Είναι το βοηθητικό αρχείο που έγραψα για να τον φορτώνεις και να τον ξεκινάς με μία εντολή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν είναι υποχρεωτικό να χρησιμοποιήσεις αυτό το αρχείο: η ίδια διαδικασία μπορεί να γίνει από το Vitis με κατάλληλη ρύθμιση Run/Debug. Το script απλώς συγκεντρώνει τις ενέργειες που δοκιμάσαμε."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επειδή δεν έχουμε εγκαταστήσει την εφαρμογή στη flash, μετά από κλείσιμο της τροφοδοσίας χρειάζεται ξανά φόρτωση. Αν ο server ήδη τρέχει, μπορείς να δοκιμάσεις απευθείας τον client, χωρίς να ξανατρέξεις το run_board.cmd."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο PowerShell μπορεί να εμφανιστεί:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "text"
+  },
+  {
+    "kind": "paragraph",
+    "text": "ECHO_STARTED: Wait for the READY message on UART COM7, 115200 8N1."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό σημαίνει ότι ξεκίνησε το πρόγραμμα, όχι ότι έχει ήδη ολοκληρωθεί όλη η δικτυακή αρχικοποίηση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν παρακολουθείς το UART, περιμένεις τελικά μήνυμα όπως:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "text"
+  },
+  {
+    "kind": "paragraph",
+    "text": "READY: TCP echo server listening on 10.10.10.110:7"
+  },
+  {
+    "kind": "question",
+    "text": "αυτά τα μηνυματα τα εχοευμε ορισει εμεις κάκπουε μεσα στον κωδικα μας να εμφανίζονται?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ναι, τα συγκεκριμένα μηνύματα τα πρόσθεσα στον κώδικά μας. Δεν εμφανίζονται αυτόματα από το Vitis ή το TCP."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το ECHO_STARTED εμφανίζεται από το script στον υπολογιστή"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο run_board.tcl υπάρχει:"
+  },
+  {
+    "kind": "code",
+    "text": "puts \"ECHO_STARTED: Wait for the READY message on UART COM7, 115200 8N1.\"\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η puts τυπώνει το κείμενο στο PowerShell. Αυτή η γραμμή βρίσκεται μετά την εντολή εκκίνησης του ARM και μας ενημερώνει ότι το script έφτασε μέχρι εκεί."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το READY εμφανίζεται από την εφαρμογή που τρέχει στο board"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο echo.c υπάρχει:"
+  },
+  {
+    "kind": "code",
+    "text": "xil_printf(\n    \"READY: TCP echo server listening on %s:%d (up to %d clients).\\r\\n\",\n    ECHO_BOARD_IP, ECHO_PORT, MAX_CLIENTS\n);\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η xil_printf() στέλνει το μήνυμα στο UART, οπότε το βλέπεις στο Serial Terminal."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τα %s και %d αντικαθίστανται με τις τιμές των μεταβλητών/σταθερών:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "%s → IP του board: 10.10.10.110"
+  },
+  {
+    "kind": "paragraph",
+    "text": "πρώτο %d → θύρα: 7"
+  },
+  {
+    "kind": "paragraph",
+    "text": "δεύτερο %d → μέγιστοι ενεργοί clients: 4"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η γραμμή αυτή εκτελείται αφού πετύχουν οι εντολές bind και listen."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Άρα δεν μετρά μόνο τι γράφει το μήνυμα, αλλά σε ποιο σημείο του προγράμματος το τοποθετούμε. Το READY μας δίνει μια ένδειξη προόδου· η πραγματική δοκιμή με τον client επιβεβαιώνει ότι η επικοινωνία λειτουργεί."
+  },
+  {
+    "kind": "paragraph",
+    "text": "7. Στείλε το πρώτο μικρό μήνυμα"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εκτέλεσε:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Hello\""
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό σημαίνει:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Σύνδεση στο board με IP 10.10.10.110."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Χρήση της προεπιλεγμένης θύρας TCP 7."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αποστολή του μηνύματος Hello."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Παραλαβή και σύγκριση της απάντησης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το αναμενόμενο αποτέλεσμα έχει τη μορφή:"
+  },
+  {
+    "kind": "code",
+    "text": "PASS connection 1: 5 bytes, ... s\nAll sent bytes were echoed correctly."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο πραγματικός χρόνος θα διαφέρει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τι αποδεικνύει το PASS: ο client έστειλε τα πέντε bytes του Hello, έλαβε πίσω πέντε ίδια bytes και ολοκλήρωσε σωστά τη σύνδεση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο client δεν τυπώνει το ίδιο το Hello ως απάντηση στην οθόνη. Τυπώνει το αποτέλεσμα της σύγκρισης. Επομένως το PASS είναι το ζητούμενο."
+  },
+  {
+    "kind": "question",
+    "text": "μπορεί να εμφανιστεί κάπου κάπως το hello, για να δειξυμε ότι λαφθηκε απο το boara η οτι εστειλε και το έλαβε πίσω ο υπολογιστης?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ναι, μπορούμε να εμφανίζουμε και τι στέλνει ο υπολογιστής και τι πραγματικά λαμβάνει πίσω από το board."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Με μια μικρή αλλαγή στον Python client, το PowerShell θα μπορούσε να δείχνει:"
+  },
+  {
+    "kind": "code",
+    "text": "Σύνδεση στο board 10.10.10.110:7\nΕστάλη προς το board:       Hello\nΕλήφθη πίσω από το board:   Hello\nPASS: Τα δεδομένα είναι ίδια.\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το σημαντικό είναι η γραμμή «Ελήφθη πίσω» να εμφανίζει τα bytes που επέστρεψε η λήψη από το socket, όχι να ξανατυπώνει απλώς το αρχικό μήνυμα που στείλαμε."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό απαιτεί αλλαγή μόνο στον client του υπολογιστή. Δεν χρειάζεται νέο build ή φόρτωση της εφαρμογής στο board."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μπορούμε επιπλέον να εμφανίζουμε στο Serial Terminal του Vitis, από την πλευρά του board:"
+  },
+  {
+    "kind": "code",
+    "text": "RX από PC: Hello\nTX προς PC: Hello\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτή η δεύτερη επιλογή χρειάζεται αλλαγή στον κώδικα C του server, νέο build και επαναφόρτωση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για την πρώτη επίδειξη, η εμφάνιση «Εστάλη / Ελήφθη / PASS» στο PowerShell είναι αρκετή και πιο εύκολη να παρακολουθήσεις. Ο υπάρχων client ήδη συγκρίνει την πραγματική απάντηση· απλώς δεν εμφανίζει το περιεχόμενό της."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν αλλάζω κάτι προς το παρόν."
+  },
+  {
+    "kind": "paragraph",
+    "text": "7. Στείλε το πρώτο μικρό μήνυμα"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εκτέλεσε:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Hello\""
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό σημαίνει:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Σύνδεση στο board με IP 10.10.10.110."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Χρήση της προεπιλεγμένης θύρας TCP 7."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αποστολή του μηνύματος Hello."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Παραλαβή και σύγκριση της απάντησης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το αναμενόμενο αποτέλεσμα έχει τη μορφή:"
+  },
+  {
+    "kind": "code",
+    "text": "PASS connection 1: 5 bytes, ... s\nAll sent bytes were echoed correctly."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο πραγματικός χρόνος θα διαφέρει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τι αποδεικνύει το PASS: ο client έστειλε τα πέντε bytes του Hello, έλαβε πίσω πέντε ίδια bytes και ολοκλήρωσε σωστά τη σύνδεση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο client δεν τυπώνει το ίδιο το Hello ως απάντηση στην οθόνη. Τυπώνει το αποτέλεσμα της σύγκρισης. Επομένως το PASS είναι το ζητούμενο."
+  },
+  {
+    "kind": "question",
+    "text": "τι σημαινει ο πραγματικός χρόνος θα διαφέρει? τι ειναι ο πραγαμτικός χρόνος και τι αυτός ο χρονος που βλεπουμε?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Με τη φράση «ο πραγματικός χρόνος θα διαφέρει» εννοούσα ότι στη δική σου εκτέλεση θα εμφανιστεί ο χρόνος που μέτρησε ο client, όχι κάποια προκαθορισμένη τιμή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το ... s στο παράδειγμα ήταν απλώς θέση για αυτόν τον αριθμό."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για παράδειγμα, μπορεί να δεις:"
+  },
+  {
+    "kind": "code",
+    "text": "PASS connection 1: 5 bytes, 0.003 s\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό σημαίνει:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στάλθηκαν και επιστράφηκαν σωστά 5 bytes."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η διαδικασία που χρονομέτρησε ο client διήρκεσε περίπου 0,003 δευτερόλεπτα, δηλαδή 3 milliseconds."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τι ακριβώς χρονομετρά ο δικός μας client;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η μέτρηση ξεκινά αφού έχει ήδη δημιουργηθεί η TCP σύνδεση. Περιλαμβάνει:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Την αποστολή των δεδομένων από τον υπολογιστή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τη μεταφορά τους στο board."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τη λήψη και επιστροφή τους από τον server."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Την παραλαβή και σύγκριση στον υπολογιστή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Την ολοκλήρωση της σύνδεσης, αφού ο client δηλώσει ότι δεν θα στείλει άλλα δεδομένα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν περιλαμβάνει τον χρόνο εκκίνησης του board ή δημιουργίας της αρχικής TCP σύνδεσης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επομένως, δεν είναι μόνο ο χρόνος εκτέλεσης του κώδικα στο board, ούτε καθαρή μέτρηση της καθυστέρησης του καλωδίου. Είναι ο συνολικός χρόνος αυτού του ελέγχου από την πλευρά του client."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η τιμή μπορεί να αλλάζει από δοκιμή σε δοκιμή λόγω του δικτύου, της εκτέλεσης των εργασιών στο board και του προγραμματισμού των διεργασιών στα Windows."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επίσης, η λέξη «πραγματικός» εδώ δεν σχετίζεται με το “real-time” του FreeRTOS. Εννοούσα απλώς «ο χρόνος που θα μετρηθεί όταν το εκτελέσεις»."
+  },
+  {
+    "kind": "paragraph",
+    "text": "7. Στείλε το πρώτο μικρό μήνυμα"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εκτέλεσε:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Hello\""
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό σημαίνει:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Σύνδεση στο board με IP 10.10.10.110."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Χρήση της προεπιλεγμένης θύρας TCP 7."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αποστολή του μηνύματος Hello."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Παραλαβή και σύγκριση της απάντησης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το αναμενόμενο αποτέλεσμα έχει τη μορφή:"
+  },
+  {
+    "kind": "code",
+    "text": "PASS connection 1: 5 bytes, ... s\nAll sent bytes were echoed correctly."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο πραγματικός χρόνος θα διαφέρει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τι αποδεικνύει το PASS: ο client έστειλε τα πέντε bytes του Hello, έλαβε πίσω πέντε ίδια bytes και ολοκλήρωσε σωστά τη σύνδεση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο client δεν τυπώνει το ίδιο το Hello ως απάντηση στην οθόνη. Τυπώνει το αποτέλεσμα της σύγκρισης. Επομένως το PASS είναι το ζητούμενο."
+  },
+  {
+    "kind": "question",
+    "text": "και τι παει να πει το hello στέλενται σαν bytes? και γιατι bytes? και πως το κείμενο μετατρεπεται σε bytes? Αμα στέλναμε αριθμούς? και τους αριθμούς θα τους στελναμε σε τι μορφή binary, hex decimal?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ναι — και το κείμενο και οι αριθμοί πρέπει να αναπαρασταθούν ως bytes για να σταλούν μέσω TCP. Πάμε από την αρχή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "1. Τι είναι ένα byte;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ένα bit μπορεί να έχει τιμή 0 ή 1."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ένα byte αποτελείται από 8 bits, για παράδειγμα:"
+  },
+  {
+    "kind": "code",
+    "text": "01001000\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτά τα 8 bits μπορούν να ερμηνευτούν ως αριθμός, χαρακτήρας ή μέρος κάποιου άλλου δεδομένου. Η ερμηνεία εξαρτάται από τη συμφωνία μεταξύ αποστολέα και παραλήπτη."
+  },
+  {
+    "kind": "paragraph",
+    "text": "2. Πώς γίνεται το Hello bytes;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Χρησιμοποιούμε μια κωδικοποίηση χαρακτήρων: κανόνες που αντιστοιχίζουν τους χαρακτήρες σε bytes."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο δικός μας Python client χρησιμοποιεί UTF-8:"
+  },
+  {
+    "kind": "code",
+    "text": "payload = \"Hello\".encode(\"utf-8\")\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για τους συγκεκριμένους αγγλικούς χαρακτήρες, κάθε χαρακτήρας αντιστοιχεί σε ένα byte:"
+  },
+  {
+    "kind": "cell",
+    "text": "Χαρακτήρας"
+  },
+  {
+    "kind": "cell",
+    "text": "Τιμή byte σε δεκαδικό"
+  },
+  {
+    "kind": "cell",
+    "text": "Σε δεκαεξαδικό"
+  },
+  {
+    "kind": "cell",
+    "text": "Σε δυαδικό"
+  },
+  {
+    "kind": "cell",
+    "text": "H"
+  },
+  {
+    "kind": "cell",
+    "text": "72"
+  },
+  {
+    "kind": "cell",
+    "text": "48"
+  },
+  {
+    "kind": "cell",
+    "text": "01001000"
+  },
+  {
+    "kind": "cell",
+    "text": "e"
+  },
+  {
+    "kind": "cell",
+    "text": "101"
+  },
+  {
+    "kind": "cell",
+    "text": "65"
+  },
+  {
+    "kind": "cell",
+    "text": "01100101"
+  },
+  {
+    "kind": "cell",
+    "text": "l"
+  },
+  {
+    "kind": "cell",
+    "text": "108"
+  },
+  {
+    "kind": "cell",
+    "text": "6C"
+  },
+  {
+    "kind": "cell",
+    "text": "01101100"
+  },
+  {
+    "kind": "cell",
+    "text": "l"
+  },
+  {
+    "kind": "cell",
+    "text": "108"
+  },
+  {
+    "kind": "cell",
+    "text": "6C"
+  },
+  {
+    "kind": "cell",
+    "text": "01101100"
+  },
+  {
+    "kind": "cell",
+    "text": "o"
+  },
+  {
+    "kind": "cell",
+    "text": "111"
+  },
+  {
+    "kind": "cell",
+    "text": "6F"
+  },
+  {
+    "kind": "cell",
+    "text": "01101111"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επομένως το μήνυμα είναι 5 bytes, τα οποία μπορούμε να γράψουμε συνοπτικά ως:"
+  },
+  {
+    "kind": "code",
+    "text": "48 65 6C 6C 6F\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτή είναι η δεκαεξαδική εμφάνιση των bytes. Το Hello αντιστοιχεί σε 40 bits ωφέλιμων δεδομένων· η δικτυακή επικοινωνία περιλαμβάνει επιπλέον πληροφορίες πρωτοκόλλων."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Προσοχή: ένας χαρακτήρας δεν είναι πάντα ένα byte. Για παράδειγμα, οι ελληνικοί χαρακτήρες συνήθως χρειάζονται δύο bytes ο καθένας στην UTF-8."
+  },
+  {
+    "kind": "paragraph",
+    "text": "3. Γιατί μιλάμε για bytes και όχι για γράμματα;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επειδή το TCP μεταφέρει ροή bytes. Δεν γνωρίζει αν αυτά σημαίνουν:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Κείμενο."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αριθμούς."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δείγματα ενός σήματος."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Περιεχόμενο ενός αρχείου."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο αποστολέας αποφασίζει την αναπαράσταση και ο παραλήπτης πρέπει να γνωρίζει πώς να την ερμηνεύσει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο echo server μας δεν χρειάζεται να καταλαβαίνει το Hello. Λαμβάνει τα bytes και επιστρέφει τα ίδια. Αν θέλουμε να εμφανίσουμε ξανά το κείμενο, κάνουμε την αντίστροφη μετατροπή:"
+  },
+  {
+    "kind": "code",
+    "text": "text = received_bytes.decode(\"utf-8\")\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "4. Αν στέλναμε αριθμούς, τι θα γινόταν;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Υπάρχουν δύο βασικές επιλογές."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Α. Στέλνουμε τον αριθμό ως κείμενο"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν γράψεις:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"300\"\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "ο σημερινός client στέλνει τους χαρακτήρες 3, 0, 0, όχι τον αριθμό 300 ως δυαδικό ακέραιο."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στην UTF-8 αυτοί γίνονται:"
+  },
+  {
+    "kind": "code",
+    "text": "Κείμενο:              3  0  0\nBytes σε hex:        33 30 30\nΣυνολικό μέγεθος:    3 bytes\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο παραλήπτης, αν θέλει να κάνει αριθμητικές πράξεις, πρέπει πρώτα να μετατρέψει το κείμενο \"300\" στον ακέραιο αριθμό 300."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Β. Στέλνουμε τον αριθμό ως δυαδικό ακέραιο"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μπορούμε να συμφωνήσουμε ότι ο αριθμός θα αποθηκεύεται σε δύο bytes, χωρίς πρόσημο, με το σημαντικότερο byte πρώτο."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στην Python:"
+  },
+  {
+    "kind": "code",
+    "text": "payload = (300).to_bytes(2, byteorder=\"big\")\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το αποτέλεσμα είναι:"
+  },
+  {
+    "kind": "code",
+    "text": "01 2C\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δηλαδή 2 bytes, επειδή:"
+  },
+  {
+    "kind": "code",
+    "text": "1 × 256 + 44 = 300\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο παραλήπτης μπορεί να ανακτήσει τον αριθμό με:"
+  },
+  {
+    "kind": "code",
+    "text": "number = int.from_bytes(received_bytes, byteorder=\"big\")\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό είναι παράδειγμα για κατανόηση· δεν αλλάζουμε τώρα τον client μας."
+  },
+  {
+    "kind": "paragraph",
+    "text": "5. Άρα επιλέγουμε binary, hex ή decimal;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Χρειάζεται να ξεχωρίσουμε την τιμή από τον τρόπο που τη γράφουμε στην οθόνη."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για παράδειγμα:"
+  },
+  {
+    "kind": "code",
+    "text": "10         σε δεκαδικό\n0A         σε δεκαεξαδικό\n00001010   σε δυαδικό\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Είναι η ίδια τιμή ενός byte, γραμμένη με τρεις διαφορετικούς τρόπους."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν όμως στείλεις το κείμενο \"10\", στέλνεις δύο χαρακτήρες και επομένως δύο bytes: 31 30 σε hex."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η ουσιαστική επιλογή λοιπόν είναι:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Θα στείλουμε τον αριθμό ως κείμενο ή ως δυαδικά κωδικοποιημένο αριθμό;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στη δεύτερη περίπτωση πρέπει να συμφωνήσουμε μέγεθος, πρόσημο και σειρά bytes. Για τα μελλοντικά δείγματα σημάτων της διπλωματικής σου, αυτή η συμφωνία θα είναι μέρος της μορφής δεδομένων που θα σχεδιάσουμε."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μπορείς επίσης να ελέγξεις τη λέξη που στο αρχικό demo είχε ειδική σημασία:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"quit\""
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στη δική μας υλοποίηση πρέπει να επιστραφεί κανονικά και να εμφανιστεί PASS."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γιατί: ο server μας πρέπει να επιστρέφει το περιεχόμενο που λαμβάνει, χωρίς να αντιμετωπίζει αυτή τη λέξη ως εντολή."
+  },
+  {
+    "kind": "question",
+    "text": "Δεν το καταλαβαινω Γιατί: ο server μας πρέπει να επιστρέφει το περιεχόμενο που λαμβάνει, χωρίς να αντιμετωπίζει αυτή τη λέξη ως εντολή. Επίσης ο client είναι το pc? με την εντολή .\\echo_client ο υπολογιστής καλει το board και του στέλνει ? Και πως καταλαβαίνω ότι το board εστειλε πισω το ίδιο?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "7. Στείλε το πρώτο μικρό μήνυμα"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εκτέλεσε:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Hello\""
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό σημαίνει:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Σύνδεση στο board με IP 10.10.10.110."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Χρήση της προεπιλεγμένης θύρας TCP 7."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αποστολή του μηνύματος Hello."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Παραλαβή και σύγκριση της απάντησης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το αναμενόμενο αποτέλεσμα έχει τη μορφή:"
+  },
+  {
+    "kind": "code",
+    "text": "PASS connection 1: 5 bytes, ... s\nAll sent bytes were echoed correctly."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο πραγματικός χρόνος θα διαφέρει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τι αποδεικνύει το PASS: ο client έστειλε τα πέντε bytes του Hello, έλαβε πίσω πέντε ίδια bytes και ολοκλήρωσε σωστά τη σύνδεση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο client δεν τυπώνει το ίδιο το Hello ως απάντηση στην οθόνη. Τυπώνει το αποτέλεσμα της σύγκρισης. Επομένως το PASS είναι το ζητούμενο."
+  },
+  {
+    "kind": "question",
+    "text": "τι σημαινει ο πραγματικός χρόνος θα διαφέρει? τι ειναι ο πραγαμτικός χρόνος και τι αυτός ο χρονος που βλεπουμε?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ναι, έχεις καταλάβει σωστά τη βασική διαδρομή. Ας ξεχωρίσουμε τους ρόλους και το τι ακριβώς ελέγχουμε."
+  },
+  {
+    "kind": "paragraph",
+    "text": "1. Ο client είναι ο υπολογιστής;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πιο συγκεκριμένα, client είναι το πρόγραμμα που τρέχει στον υπολογιστή σου."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αντίστοιχα, server είναι το πρόγραμμα που τρέχει στον ARM του board."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Όταν γράφεις στο PowerShell:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Hello\"\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "ξεκινάς το πρόγραμμα του client. Αυτό ζητά σύνδεση TCP με τον server στη διεύθυνση 10.10.10.110, στη θύρα 7, και στέλνει το Hello."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το PowerShell είναι απλώς το παράθυρο από το οποίο εκκινείς τον client."
+  },
+  {
+    "kind": "paragraph",
+    "text": "2. Τι κάνει το board όταν λάβει το μήνυμα;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο δικός μας server έχει προγραμματιστεί να:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Λαμβάνει δεδομένα από τη σύνδεση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επιστρέφει τα ίδια δεδομένα στην ίδια σύνδεση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτός είναι ο ορισμός της λειτουργίας echo, δηλαδή «ηχώ»."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν αποφασίζει μόνο του το board ότι πρέπει να επιστρέψει το μήνυμα. Αυτή τη συμπεριφορά την έχουμε γράψει στον κώδικά του."
+  },
+  {
+    "kind": "paragraph",
+    "text": "3. Τι εννοούσα με τη λέξη quit;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η λέξη quit από μόνη της δεν έχει κάποια ειδική σημασία για το TCP."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο αρχικό παράδειγμα της Xilinx υπήρχε όμως κώδικας που ουσιαστικά έλεγε:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "«Αν λάβεις δεδομένα που αρχίζουν με quit, κλείσε τη σύνδεση»."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εμείς αφαιρέσαμε αυτόν τον ειδικό χειρισμό. Θέλουμε η συγκεκριμένη εφαρμογή να επιστρέφει οποιοδήποτε περιεχόμενο λάβει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Άρα τώρα:"
+  },
+  {
+    "kind": "code",
+    "text": "PC στέλνει Hello → board επιστρέφει Hello\nPC στέλνει quit  → board επιστρέφει quit\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το τεστ με το quit ελέγχει ότι δεν έχει παραμείνει εκείνος ο ειδικός χειρισμός του αρχικού demo."
+  },
+  {
+    "kind": "paragraph",
+    "text": "4. Πώς ξέρεις ότι το board επέστρεψε το ίδιο μήνυμα;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο client κρατά τα bytes που έστειλε και, ξεχωριστά, διαβάζει τα bytes που φτάνουν πίσω από τη δικτυακή σύνδεση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μετά τα συγκρίνει:"
+  },
+  {
+    "kind": "code",
+    "text": "Αρχικά δεδομένα:    Hello\nΛηφθέντα δεδομένα:  Hello\nΣύγκριση:          ίδια → PASS\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν λάμβανε:"
+  },
+  {
+    "kind": "code",
+    "text": "Αρχικά δεδομένα:    Hello\nΛηφθέντα δεδομένα:  Hallo\nΣύγκριση:          διαφορετικά → FAIL\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Θα αποτύγχανε παρότι και τα δύο έχουν πέντε bytes. Ελέγχουμε το περιεχόμενο, όχι μόνο το μήκος."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν δεν επέστρεφε τίποτα, ο client θα περίμενε μέχρι το χρονικό όριο ή μέχρι να κλείσει η σύνδεση και θα ανέφερε αποτυχία. Δεν εμφανίζει PASS απλώς επειδή κατάφερε να στείλει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο έλεγχος αυτός βρίσκεται στο πρόγραμμα του client. Προς το παρόν εμφανίζει το αποτέλεσμα της σύγκρισης, χωρίς να τυπώνει το ίδιο το ληφθέν Hello."
+  },
+  {
+    "kind": "paragraph",
+    "text": "5. Και ο χρόνος δίπλα στο PASS;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Είναι η διάρκεια του συγκεκριμένου ελέγχου από τον client: αποστολή, επιστροφή, σύγκριση και ολοκλήρωση της σύνδεσης, αφού έχει ήδη δημιουργηθεί η TCP σύνδεση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το ... s ήταν θέση για τον αριθμό που θα μετρηθεί στη δική σου εκτέλεση. Δεν υπάρχει δεύτερος, διαφορετικός «πραγματικός χρόνος» που πρέπει να αναζητήσεις."
+  },
+  {
+    "kind": "paragraph",
+    "text": "7. Στείλε το πρώτο μικρό μήνυμα"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εκτέλεσε:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Hello\""
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό σημαίνει:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Σύνδεση στο board με IP 10.10.10.110."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Χρήση της προεπιλεγμένης θύρας TCP 7."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αποστολή του μηνύματος Hello."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Παραλαβή και σύγκριση της απάντησης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το αναμενόμενο αποτέλεσμα έχει τη μορφή:"
+  },
+  {
+    "kind": "code",
+    "text": "PASS connection 1: 5 bytes, ... s\nAll sent bytes were echoed correctly."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο πραγματικός χρόνος θα διαφέρει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τι αποδεικνύει το PASS: ο client έστειλε τα πέντε bytes του Hello, έλαβε πίσω πέντε ίδια bytes και ολοκλήρωσε σωστά τη σύνδεση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο client δεν τυπώνει το ίδιο το Hello ως απάντηση στην οθόνη. Τυπώνει το αποτέλεσμα της σύγκρισης. Επομένως το PASS είναι το ζητούμενο."
+  },
+  {
+    "kind": "paragraph",
+    "text": "8. Δοκίμασε δικό σου μήνυμα"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για παράδειγμα:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Testing my TCP echo server\""
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μπορείς επίσης να ελέγξεις τη λέξη που στο αρχικό demo είχε ειδική σημασία:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"quit\""
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στη δική μας υλοποίηση πρέπει να επιστραφεί κανονικά και να εμφανιστεί PASS."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γιατί: ο server μας πρέπει να επιστρέφει το περιεχόμενο που λαμβάνει, χωρίς να αντιμετωπίζει αυτή τη λέξη ως εντολή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "9. Έλεγξε τις επανασυνδέσεις"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Εκτέλεσε:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Hello\" --repeat 12"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γιατί: αυτό ανοίγει και κλείνει νέα TCP σύνδεση σε κάθε επανάληψη. Ελέγχει ότι ο server συνεχίζει να δέχεται clients μετά τις προηγούμενες αποσυνδέσεις."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Περιμένεις δώδεκα επιτυχημένα αποτελέσματα και στο τέλος:"
+  },
+  {
+    "kind": "code",
+    "text": "All sent bytes were echoed correctly."
+  },
+  {
+    "kind": "paragraph",
+    "text": "10. Εκτέλεσε τον εκτενέστερο έλεγχο"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γράψε:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --test"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό εκτελεί έξι περιπτώσεις επί δώδεκα επαναλήψεις:"
+  },
+  {
+    "kind": "cell",
+    "text": "Περίπτωση"
+  },
+  {
+    "kind": "cell",
+    "text": "Τι ελέγχει"
+  },
+  {
+    "kind": "cell",
+    "text": "Κενή ροή"
+  },
+  {
+    "kind": "cell",
+    "text": "Σύνδεση και καθαρό κλείσιμο χωρίς payload."
+  },
+  {
+    "kind": "cell",
+    "text": "Ένα byte"
+  },
+  {
+    "kind": "cell",
+    "text": "Πολύ μικρή μεταφορά."
+  },
+  {
+    "kind": "cell",
+    "text": "Σύντομο κείμενο"
+  },
+  {
+    "kind": "cell",
+    "text": "Απλή ανταλλαγή δεδομένων."
+  },
+  {
+    "kind": "cell",
+    "text": "quit"
+  },
+  {
+    "kind": "cell",
+    "text": "Ότι επιστρέφεται ως κανονικό περιεχόμενο."
+  },
+  {
+    "kind": "cell",
+    "text": "Δυαδικά bytes"
+  },
+  {
+    "kind": "cell",
+    "text": "Ότι υποστηρίζονται και μη κειμενικά δεδομένα."
+  },
+  {
+    "kind": "cell",
+    "text": "65.792 bytes"
+  },
+  {
+    "kind": "cell",
+    "text": "Μεταφορά μεγαλύτερη από τα buffers της εφαρμογής."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Περιμένεις 72 αποτελέσματα PASS και το τελικό μήνυμα επιτυχίας."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Οι αριθμοί connection 1, connection 2 κ.λπ. που εμφανίζονται εδώ αντιστοιχούν στις επαναλήψεις του εργαλείου· μέσα σε κάθε επανάληψη ανοίγονται ξεχωριστές συνδέσεις για τις έξι περιπτώσεις."
+  },
+  {
+    "kind": "question",
+    "text": "όλες αυτες οι εντολές το τι θα κάνουν έχψεις γράψει κάποιο πρόγραμμα μέσα στον κώδικα που περιλαμβάνει αυτες τις λειτουργίες?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ναι. Έγραψα ένα πρόγραμμα client στον υπολογιστή σου, το οποίο αναγνωρίζει αυτές τις επιλογές και εκτελεί τις αντίστοιχες λειτουργίες. Δεν είναι έτοιμες εντολές των Windows ή του Vitis."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Υπάρχουν δύο σχετικά αρχεία:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "echo_client.cmd: ξεκινά την Python και της περνά τις επιλογές που έγραψες."
+  },
+  {
+    "kind": "paragraph",
+    "text": "echo_client.py: είναι το πραγματικό πρόγραμμα που συνδέεται στο board, στέλνει, λαμβάνει και συγκρίνει δεδομένα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για παράδειγμα:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Hello\" --repeat 12\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το πρόγραμμα διαβάζει τα παρακάτω:"
+  },
+  {
+    "kind": "cell",
+    "text": "Αυτό που γράφεις"
+  },
+  {
+    "kind": "cell",
+    "text": "Τι ζητάς από το πρόγραμμα"
+  },
+  {
+    "kind": "cell",
+    "text": "10.10.10.110"
+  },
+  {
+    "kind": "cell",
+    "text": "Να συνδεθεί σε αυτή την IP."
+  },
+  {
+    "kind": "cell",
+    "text": "--message \"Hello\""
+  },
+  {
+    "kind": "cell",
+    "text": "Να χρησιμοποιήσει το Hello ως δεδομένα αποστολής."
+  },
+  {
+    "kind": "cell",
+    "text": "--repeat 12"
+  },
+  {
+    "kind": "cell",
+    "text": "Να επαναλάβει τη δοκιμή 12 φορές, με νέα σύνδεση κάθε φορά."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πώς ορίζονται αυτές οι επιλογές στον κώδικα;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στην Python χρησιμοποιείται η βιβλιοθήκη argparse. Για παράδειγμα, υπάρχουν γραμμές όπως:"
+  },
+  {
+    "kind": "code",
+    "text": "parser.add_argument(\"host\", help=\"Board IPv4 address\")\nparser.add_argument(\"--repeat\", type=int, default=1)\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτές ορίζουν πώς διαβάζει το πρόγραμμα όσα πληκτρολογείς. Μετά ο υπόλοιπος κώδικας χρησιμοποιεί τις τιμές τους για να κάνει τη δουλειά."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το --test επίσης το ορίσαμε εμείς: επιλέγει τις έξι προκαθορισμένες περιπτώσεις και τις δώδεκα επαναλήψεις. Το PASS είναι μήνυμα που τυπώνει ο κώδικάς μας μετά την επιτυχημένη σύγκριση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το board δεν λαμβάνει την εντολή --message ή --repeat. Αυτές τις διαβάζει ο client στον PC. Το board λαμβάνει τα ίδια τα δεδομένα — για παράδειγμα τα bytes του Hello — και ο δικός του server τα επιστρέφει."
+  },
+  {
+    "kind": "question",
+    "text": "θα μπορτούσα να τρέξω τον tcp echo server απο το vitis κατεθειαν και όχιι από το cmd? Επίσηε αυτές τις εντολές για να τιςς τρέξω από το cmd εγώ πως θα μπορόυσα να τις ξερω? τι εντολες ιεναι ?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Θα ελέγξω τα βήματα εκκίνησης μέσα από το Vitis Classic 2023.1, χωρίς να αλλάξω ή να εκτελέσω κάτι στο board. Θα ξεχωρίσω επίσης τις έτοιμες λειτουργίες του Vitis από τις επιλογές που έγραψα στον δικό μας client."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ναι, μπορείς να φορτώσεις και να ξεκινήσεις τον TCP Echo Server απευθείας από το Vitis, χωρίς το run_board.cmd."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Και για τις εντολές: δεν θα μπορούσες να γνωρίζεις από μόνη σου τα ονόματα και τις επιλογές των εργαλείων που έγραψα εγώ. Χρειάζεται να σου δοθούν οδηγίες ή να διαβάσεις τη βοήθειά τους."
+  },
+  {
+    "kind": "paragraph",
+    "text": "1. Πώς γίνεται η εκκίνηση από το Vitis;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο Vitis Classic 2023.1 η βασική διαδρομή είναι:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επιλέγεις το Application Project tcp_echo_server."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Κάνεις δεξί κλικ → Run As."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επιλέγεις Launch on Hardware (Single Application Debug)."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτή είναι η προβλεπόμενη λειτουργία εκκίνησης εφαρμογής στο hardware. Οδηγίες AMD"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πρέπει όμως η Launch Configuration, δηλαδή η αποθηκευμένη ρύθμιση εκκίνησης, να δείχνει σωστά:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο συγκεκριμένο board μέσω JTAG."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στον επεξεργαστή ps7_cortexa9_0."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο εκτελέσιμο της εφαρμογής."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο κατάλληλο bitstream και στην αρχικοποίηση του PS."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το Vitis έχει τις αντίστοιχες επιλογές στο Target Setup. Περιγραφή των ρυθμίσεων"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μέχρι τώρα δοκιμάσαμε τη φόρτωση με το script μας. Δεν έχουμε ακόμη ελέγξει μαζί μια αντίστοιχη GUI Launch Configuration. Επομένως δεν θέλω να σου πω ότι αρκεί οποιοδήποτε πράσινο κουμπί Run χωρίς να ελέγξουμε τι εκκινεί."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν χρησιμοποιήσεις Debug As και σταματήσει στη main(), θα χρειάζεται Resume για να συνεχίσει μέχρι την εκκίνηση του server."
+  },
+  {
+    "kind": "paragraph",
+    "text": "2. Τότε γιατί έγραψα το run_board.cmd;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για να συγκεντρώσω την προετοιμασία και τη φόρτωση σε μία επαναλήψιμη διαδικασία."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μπορείς να πετύχεις τον ίδιο στόχο:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Από το γραφικό περιβάλλον του Vitis, με σωστή ρύθμιση εκκίνησης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Από το script, με μία εντολή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν είναι υποχρεωτικό να χρησιμοποιήσεις το script."
+  },
+  {
+    "kind": "paragraph",
+    "text": "3. Από πού προέρχονται οι εντολές που σου έδωσα;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν ανήκουν όλες στην ίδια κατηγορία:"
+  },
+  {
+    "kind": "cell",
+    "text": "Παράδειγμα"
+  },
+  {
+    "kind": "cell",
+    "text": "Τι είναι"
+  },
+  {
+    "kind": "cell",
+    "text": "cd ..."
+  },
+  {
+    "kind": "cell",
+    "text": "Εντολή του PowerShell για αλλαγή φακέλου."
+  },
+  {
+    "kind": "cell",
+    "text": "ping ..."
+  },
+  {
+    "kind": "cell",
+    "text": "Εργαλείο των Windows για έλεγχο IP επικοινωνίας."
+  },
+  {
+    "kind": "cell",
+    "text": ".\\run_board.cmd"
+  },
+  {
+    "kind": "cell",
+    "text": "Δικό μας αρχείο που αυτοματοποιεί τη φόρτωση στο board."
+  },
+  {
+    "kind": "cell",
+    "text": ".\\echo_client.cmd"
+  },
+  {
+    "kind": "cell",
+    "text": "Δικό μας αρχείο που εκκινεί τον Python client στον PC."
+  },
+  {
+    "kind": "cell",
+    "text": "--message, --repeat, --test"
+  },
+  {
+    "kind": "cell",
+    "text": "Επιλογές που ορίσαμε στο πρόγραμμα του client."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για παράδειγμα:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Hello\"\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "σημαίνει:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "«Εκτέλεσε αυτό το πρόγραμμα, με προορισμό αυτή την IP και μήνυμα το Hello»."
+  },
+  {
+    "kind": "paragraph",
+    "text": "4. Πώς θα μάθαινες τις διαθέσιμες επιλογές;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Από τις οδηγίες του προγράμματος ή από τη βοήθειά του. Στον φάκελο echo_tools μπορείς να γράψεις:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd --help\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό εμφανίζει τις επιλογές και τις περιγραφές τους. Δεν συνδέεται στο board και δεν στέλνει δεδομένα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τέλος, ξεχώρισε τα δύο προγράμματα: το Vitis μπορεί να ξεκινήσει τον server στο board, αλλά για να τον δοκιμάσεις χρειάζεσαι και έναν client στον PC. Το Serial Terminal του Vitis εμφανίζει τα μηνύματα UART· δεν αντικαθιστά τον TCP client."
+  },
+  {
+    "kind": "question",
+    "text": "Πρώτον τι είνιαι ο tcp client γιατί τον χρειάζομαι και γιατί. Πως δουλευει εδω και πως τον φτιαξαμε"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο TCP client είναι ένα πρόγραμμα που ξεκινά μια σύνδεση TCP με έναν server, για να στείλει και να λάβει δεδομένα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στη δική μας περίπτωση υπάρχουν δύο προγράμματα, σε δύο διαφορετικές συσκευές:"
+  },
+  {
+    "kind": "cell",
+    "text": "Πού εκτελείται"
+  },
+  {
+    "kind": "cell",
+    "text": "Πρόγραμμα"
+  },
+  {
+    "kind": "cell",
+    "text": "Ρόλος"
+  },
+  {
+    "kind": "cell",
+    "text": "Στον υπολογιστή σου"
+  },
+  {
+    "kind": "cell",
+    "text": "TCP client, γραμμένος σε Python"
+  },
+  {
+    "kind": "cell",
+    "text": "Ξεκινά τη σύνδεση, στέλνει δεδομένα και ελέγχει την απάντηση."
+  },
+  {
+    "kind": "cell",
+    "text": "Στο board"
+  },
+  {
+    "kind": "cell",
+    "text": "TCP Echo Server, γραμμένος σε C με FreeRTOS/lwIP"
+  },
+  {
+    "kind": "cell",
+    "text": "Περιμένει συνδέσεις και επιστρέφει τα δεδομένα που λαμβάνει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "1. Γιατί χρειάζεσαι τον client;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο server, όταν ξεκινήσει, περιμένει κάποιον να συνδεθεί."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το μήνυμα:"
+  },
+  {
+    "kind": "code",
+    "text": "READY: TCP echo server listening on 10.10.10.110:7\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "σημαίνει ουσιαστικά:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "«Είμαι διαθέσιμος σε αυτή την IP και σε αυτή τη θύρα και περιμένω σύνδεση»."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για να τον δοκιμάσουμε, χρειαζόμαστε ένα άλλο πρόγραμμα που θα ζητήσει τη σύνδεση και θα στείλει δεδομένα. Αυτός είναι ο client."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η θύρα 7 είναι αριθμός θύρας λογισμικού TCP, όχι φυσική υποδοχή του board."
+  },
+  {
+    "kind": "paragraph",
+    "text": "2. Πώς λειτουργεί εδώ, με το Hello;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Όταν εκτελείς:"
+  },
+  {
+    "kind": "code",
+    "text": ".\\echo_client.cmd 10.10.10.110 --message \"Hello\"\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "γίνονται τα εξής:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ξεκινά ο Python client στον υπολογιστή."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ζητά σύνδεση TCP με το board στη διεύθυνση 10.10.10.110:7."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μετατρέπει το Hello σε bytes."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στέλνει αυτά τα bytes μέσω Ethernet."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο server στο board τα λαμβάνει και τα επιστρέφει."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο client διαβάζει την απάντηση και τη συγκρίνει με τα αρχικά δεδομένα."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν είναι ίδια και η δοκιμή ολοκληρωθεί σωστά, εμφανίζει PASS και κλείνει τη σύνδεση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επομένως ο client μας κάνει δύο δουλειές: επικοινωνεί με τον server και ελέγχει ότι ο server απάντησε σωστά."
+  },
+  {
+    "kind": "paragraph",
+    "text": "3. Πώς τον φτιάξαμε;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έγραψα το echo_client.py σε Python, χρησιμοποιώντας έτοιμες βιβλιοθήκες της Python."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Δεν γράψαμε από την αρχή το ίδιο το πρωτόκολλο TCP. Στον υπολογιστή, η υλοποίησή του παρέχεται από το λειτουργικό σύστημα. Η Python μάς δίνει πρόσβαση σε αυτή μέσω της βιβλιοθήκης socket."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ο δικός μας κώδικας προσθέτει τη συμπεριφορά που θέλουμε:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "argparse: διαβάζει την IP και επιλογές όπως --message, --repeat και --test."
+  },
+  {
+    "kind": "paragraph",
+    "text": "socket: δημιουργεί τη σύνδεση και επιτρέπει αποστολή/λήψη bytes."
+  },
+  {
+    "kind": "paragraph",
+    "text": "receive_exact(): συγκεντρώνει τις λήψεις μέχρι να επιστραφούν όλα τα αναμενόμενα bytes."
+  },
+  {
+    "kind": "paragraph",
+    "text": "check_echo(): εκτελεί την ανταλλαγή και συγκρίνει την απάντηση."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μηνύματα αποτελέσματος: εμφανίζουν PASS ή την αιτία αποτυχίας."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η receive_exact() χρειάζεται επειδή το TCP είναι ροή bytes: δεν εγγυάται ότι ένα recv() θα μας δώσει ολόκληρο το μήνυμα με μία φορά."
+  },
+  {
+    "kind": "paragraph",
+    "text": "4. Τότε τι είναι το echo_client.cmd;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το echo_client.cmd είναι ένα μικρό βοηθητικό αρχείο εκκίνησης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Λέει στα Windows:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "«Χρησιμοποίησε την Python που υπάρχει στην εγκατάσταση του Vitis, άνοιξε το πρόγραμμα echo_client.py και δώσε του τις επιλογές που πληκτρολόγησε η χρήστρια»."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Άρα:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το .cmd ξεκινά το πρόγραμμα. Το .py περιέχει τη λειτουργία του client."
+  },
+  {
+    "kind": "paragraph",
+    "text": "5. Χρειάζεται πάντα ο συγκεκριμένος δικός μας client;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Χρειάζεται κάποιο πρόγραμμα TCP client, αλλά δεν είναι υποχρεωτικό να είναι αυτό που γράψαμε."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Γράψαμε δικό μας για να επιλέγουμε εύκολα δεδομένα, να κάνουμε επαναλήψεις και —κυρίως— να ελέγχουμε αυτόματα ότι επέστρεψαν ακριβώς τα ίδια bytes."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το Serial Terminal του Vitis εξυπηρετεί άλλη σύνδεση: εμφανίζει τα μηνύματα UART του board. Η δοκιμή TCP γίνεται μέσω του client και του Ethernet."
+  },
+  {
+    "kind": "paragraph",
+    "text": "1. Πώς γίνεται η εκκίνηση από το Vitis;"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο Vitis Classic 2023.1 η βασική διαδρομή είναι:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επιλέγεις το Application Project tcp_echo_server."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Κάνεις δεξί κλικ → Run As."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επιλέγεις Launch on Hardware (Single Application Debug)."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτή είναι η προβλεπόμενη λειτουργία εκκίνησης εφαρμογής στο hardware. Οδηγίες AMD"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Πρέπει όμως η Launch Configuration, δηλαδή η αποθηκευμένη ρύθμιση εκκίνησης, να δείχνει σωστά:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο συγκεκριμένο board μέσω JTAG."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στον επεξεργαστή ps7_cortexa9_0."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο εκτελέσιμο της εφαρμογής."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο κατάλληλο bitstream και στην αρχικοποίηση του PS."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το Vitis έχει τις αντίστοιχες επιλογές στο Target Setup. Περιγραφή των ρυθμίσεων"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Μέχρι τώρα δοκιμάσαμε τη φόρτωση με το script μας. Δεν έχουμε ακόμη ελέγξει μαζί μια αντίστοιχη GUI Launch Configuration. Επομένως δεν θέλω να σου πω ότι αρκεί οποιοδήποτε πράσινο κουμπί Run χωρίς να ελέγξουμε τι εκκινεί."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν χρησιμοποιήσεις Debug As και σταματήσει στη main(), θα χρειάζεται Resume για να συνεχίσει μέχρι την εκκίνηση του server."
+  },
+  {
+    "kind": "question",
+    "text": "to project ετσι όπως το έχεις κανει μπορεί να τρεξει από το vitis? και ποιες ειναι οι ρυθμίσεις μπο μπορώ ν κάνω στο vitis για να τρέχει?"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Θα ελέγξω μόνο τα υπάρχοντα αρχεία και τις ρυθμίσεις εκκίνησης, χωρίς να αλλάξω ή να εκτελέσω κάτι, ώστε να σου δώσω τις σωστές τιμές για το δικό σου project."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ναι. Το project όπως είναι μπορεί να εκτελεστεί από το Vitis, χωρίς αλλαγή στον κώδικα C. Χρειάζεται να δημιουργήσεις μια Launch Configuration που να κάνει την προετοιμασία και τη φόρτωση που κάνει τώρα το script μας."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έλεγξα μόνο τα αρχεία: το ELF, το bitstream και το αρχείο αρχικοποίησης υπάρχουν. Δεν άλλαξα ούτε εκτέλεσα κάτι."
+  },
+  {
+    "kind": "paragraph",
+    "text": "1. Άνοιξε τις ρυθμίσεις εκκίνησης"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο Explorer επίλεξε το tcp_echo_server, δηλαδή την εφαρμογή — όχι το platform ή το system project."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Άνοιξε:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Run → Run Configurations…"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο παράθυρο βρες το Launch on Hardware (Single Application Debug) και δημιούργησε νέα configuration, π.χ. με όνομα:"
+  },
+  {
+    "kind": "code",
+    "text": "tcp_echo_server_hardware\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Παρά το όνομα που περιέχει τη λέξη Debug, αυτός ο τύπος configuration χρησιμοποιείται και από το Run As στο Vitis Classic. Τεκμηρίωση AMD"
+  },
+  {
+    "kind": "paragraph",
+    "text": "2. Επίλεξε το hardware και τη σύνδεση"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στα αντίστοιχα πεδία της configuration θέλεις:"
+  },
+  {
+    "kind": "cell",
+    "text": "Πεδίο"
+  },
+  {
+    "kind": "cell",
+    "text": "Τι να επιλέξεις"
+  },
+  {
+    "kind": "cell",
+    "text": "Hardware platform"
+  },
+  {
+    "kind": "cell",
+    "text": "base_project"
+  },
+  {
+    "kind": "cell",
+    "text": "Σύνδεση hardware server"
+  },
+  {
+    "kind": "cell",
+    "text": "Τοπική σύνδεση, localhost:3121"
+  },
+  {
+    "kind": "cell",
+    "text": "Board/cable, όπου προσφέρεται επιλογή"
+  },
+  {
+    "kind": "cell",
+    "text": "Digilent Eclypse Z7 210393AD763CA"
+  },
+  {
+    "kind": "cell",
+    "text": "Επεξεργαστής εφαρμογής"
+  },
+  {
+    "kind": "cell",
+    "text": "ps7_cortexa9_0, δηλαδή Cortex-A9 #0"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Η IP 10.10.10.110 δεν μπαίνει στη σύνδεση προγραμματισμού. Εκεί επικοινωνούμε με το board μέσω JTAG. Η IP χρησιμοποιείται αργότερα από τον TCP client."
+  },
+  {
+    "kind": "paragraph",
+    "text": "3. Στην καρτέλα Application επίλεξε το εκτελέσιμο"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έλεγξε ότι το application είναι το tcp_echo_server και το ELF είναι:"
+  },
+  {
+    "kind": "code",
+    "text": "C:\\Users\\plevri\\VitisWorkspace\\VitisWorkspace_first\\tcp_echo_server\\Debug\\tcp_echo_server.elf\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό είναι το πρόγραμμα που θα φορτωθεί στον ARM. Η επιλογή του ELF γίνεται στην καρτέλα Application. Τεκμηρίωση AMD"
+  },
+  {
+    "kind": "paragraph",
+    "text": "4. Στο Target Setup ρύθμισε την προετοιμασία"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για να ακολουθήσεις τη διαδικασία που έχουμε δοκιμάσει με το script:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ενεργοποίησε Reset Entire System."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Ενεργοποίησε Program FPGA."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Επίλεξε το παρακάτω bitstream:"
+  },
+  {
+    "kind": "code",
+    "text": "C:\\Users\\plevri\\VitisWorkspace\\VitisWorkspace_first\\base_project\\hw\\design_1_wrapper.bit\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για την αρχικοποίηση του PS, επίλεξε τη ροή με Initialization File. Αν είναι τσεκαρισμένο το Use FSBL Flow for Initialization, αποεπίλεξέ το ώστε να χρησιμοποιήσεις το αρχείο αρχικοποίησης:"
+  },
+  {
+    "kind": "code",
+    "text": "C:\\Users\\plevri\\VitisWorkspace\\VitisWorkspace_first\\base_project\\hw\\ps7_init.tcl\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αυτό αντιστοιχεί στην αρχικοποίηση PS/DDR που εκτελεί το script μας. Το Vitis διαθέτει επιλογή μεταξύ FSBL και initialization file, καθώς και επιλογές reset και προγραμματισμού FPGA. Περιγραφή Target Setup"
+  },
+  {
+    "kind": "paragraph",
+    "text": "5. Ρύθμισε αν θέλεις να σταματά στην αρχή"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Για απλή εκτέλεση του server, δεν θέλεις να μείνει σταματημένος στη main()."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Αν χρησιμοποιήσεις Debug και είναι ενεργό το Stop At Main, το πρόγραμμα θα φορτωθεί αλλά θα περιμένει εκεί. Θα πρέπει να πατήσεις Resume για να ξεκινήσει η αρχικοποίηση του δικτύου."
+  },
+  {
+    "kind": "paragraph",
+    "text": "6. Αποθήκευσε και εκκίνησε"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Άνοιξε πρώτα το Serial Terminal στη COM7 / 115200 / 8N1, μετά πάτησε:"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Apply → Run"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Περίμενε στο UART το:"
+  },
+  {
+    "kind": "code",
+    "text": "READY: TCP echo server listening on 10.10.10.110:7\n"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τότε μπορείς να δοκιμάσεις τον Python client από τον υπο"
+  },
+  {
+    "kind": "paragraph",
+    "text": "Και για τις εντολές: δεν θα μπορούσες να γνωρίζεις από μόνη σου τα ονόματα και τις επιλογές των εργαλείων που έγραψα εγώ. Χρειάζεται να σου δοθούν οδηγίες ή να διαβάσεις τη βοήθειά τους."
+  },
+  {
+    "kind": "question",
+    "text": "και εάν δεν μου τις ειχες δωσει εσύ εγω τι θα μπορούσα ν ακναω για να μπορέσω να σκεςφτω οτι τις χρειάζομια και πως θ; εψαχνα; για να τιε βρω"
+  },
+  {
+    "kind": "question",
+    "text": "pasted-text.txt όλα αυτα εδώ μπορείς σε παρακαλώ να τα περάσεις σε ενα pdf με ακριβως το ίδο κειμενο και δομή οπυ μου τα εχις δώσει? Θέλω να τα γράψεις έτσι όπως είναι, όου έχει κώδικα να τον αφηνεις ετσι μεσα σε κουτακι με τα χρωματα που εχει οπως εινια, και να κρατησεις και τις ερωτησεις που εχω κανει στο chat εγω. οπως ακριβως ειναι η δομη κρατα την."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Θα χρησιμοποιήσω το συνημμένο ως πηγή και θα κρατήσω το κείμενο, τη σειρά, τις ερωτήσεις σου και τη δομή χωρίς αναδιατύπωση. Θα ελέγξω πώς έχουν αποθηκευτεί οι πίνακες και τα κομμάτια κώδικα και θα τα μορφοποιήσω στο PDF, με τον κώδικα σε χρωματιστά πλαίσια. Αν το αρχείο απλού κειμένου δεν περιέχει τις αρχικές χρωματικές πληροφορίες, θα αναπαράγω τη μορφή όσο γίνεται πιστά."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Στο αρχείο οι ερωτήσεις σου βρίσκονται και μέσα στους συνδέσμους των παραθέσεων· τις εξάγω αυτούσιες, μαζί με τα αποσπάσματα στα οποία αναφέρονται. Επίσης, το συνημμένο τελειώνει κομμένο στη φράση «από τον υπο». Θα το διατηρήσω όπως είναι, χωρίς να συμπληρώσω κείμενο που δεν περιλαμβάνεται στο αρχείο."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Το PDF δημιουργήθηκε με τις 9 ερωτήσεις και τα παραθέματα που περιέχει το συνημμένο, στην ίδια σειρά. Περιλαμβάνει 24 πλαίσια κώδικα και εξόδου, καθώς και τους πίνακες. Ο έλεγχος του εξαγόμενου κειμένου δεν βρήκε παραλείψεις ή αλλαγές στη σειρά του περιεχομένου. Ολοκληρώνω τώρα τον οπτικό έλεγχο της σελιδοποίησης."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Έτοιμο: Κατέβασε το PDF."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Διατήρησα το κείμενο, τις ερωτήσεις σου, τη σειρά και τη δομή του συνημμένου, με τον κώδικα σε χρωματιστά πλαίσια. Έλεγξα ότι δεν λείπει κείμενο."
+  },
+  {
+    "kind": "paragraph",
+    "text": "Τα χρώματα αναπαράχθηκαν, επειδή το TXT δεν αποθηκεύει την αρχική μορφοποίηση. Το κομμένο τέλος του συνημμένου διατηρήθηκε όπως είναι."
+  },
+  {
+    "kind": "question",
+    "text": "δεν θελω μονο τις ερωτησεις μου. θελω ολη ολη την συνολια"
+  }
+]
